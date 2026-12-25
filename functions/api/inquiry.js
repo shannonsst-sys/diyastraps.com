@@ -31,7 +31,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     }
   }
   waitUntil(deliver(payload, env).catch((e) => console.error('inquiry delivery failed', e)));
-  return json({ ok: true, v: 3 });
+  return json({ ok: true, v: 4 });
 }
 
 function buildMessage(data) {
