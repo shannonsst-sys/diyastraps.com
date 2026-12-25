@@ -1,11 +1,10 @@
 // Cloudflare Pages Function: POST /api/inquiry
-// Receives the inquiry form JSON and forwards it to a webhook / mail relay.
-//
-// Configure ONE of these in Cloudflare Pages > Settings > Environment variables:
-//   INQUIRY_WEBHOOK_URL  - any endpoint that accepts a JSON POST
-//                          (e.g. a mail-relay Worker, Formspree, Zapier/Make hook)
-// Until it is set this returns 501 so the form shows an honest failure
-// instead of silently dropping inquiries. See README "Inquiry form backend".
+// Receives the inquiry form JSON and emails it to sales@diyastraps.com
+// via FormSubmit's AJAX endpoint (one-time activation click in the sales
+// inbox is required before the first delivery). Set INQUIRY_WEBHOOK_URL
+// in Pages environment variables to override with another relay later.
+
+const INBOX = 'sales@diyastraps.com';
 
 export async function onRequestPost({ request, env }) {
   let data;
@@ -19,15 +18,46 @@ export async function onRequestPost({ request, env }) {
   const missing = required.filter((k) => !String(data[k] || '').trim());
   if (missing.length) return json({ ok: false, error: 'missing: ' + missing.join(',') }, 422);
 
-  if (!env.INQUIRY_WEBHOOK_URL) {
-    return json({ ok: false, error: 'inquiry backend not configured' }, 501);
+  const payload = { ...data, receivedAt: new Date().toISOString() };
+
+  if (env.INQUIRY_WEBHOOK_URL) {
+    const res = await fetch(env.INQUIRY_WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) return json({ ok: false, error: 'forward failed: ' + res.status }, 502);
+    return json({ ok: true });
   }
-  const res = await fetch(env.INQUIRY_WEBHOOK_URL, {
+
+  const subject = `[Diya Inquiry] ${data.product} x ${data.quantity} — ${data.country}${data.lang && data.lang !== 'en' ? ' (' + data.lang + ')' : ''}`;
+  const fields = {
+    _subject: subject,
+    _template: 'table',
+    _captcha: 'false',
+    Product: data.product,
+    Quantity: data.quantity,
+    Process: data.process || '-',
+    Country: data.country,
+    City: data.city || '-',
+    'Postal code': data.postalCode || '-',
+    Name: data.name,
+    'Email or WhatsApp': data.contact,
+    Message: data.message || '-',
+    Language: data.lang || 'en',
+    Source: data.source || '-',
+    'Received at': payload.receivedAt,
+  };
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(data.contact).trim())) {
+    fields._replyto = String(data.contact).trim();
+  }
+  const res = await fetch(`https://formsubmit.co/ajax/${INBOX}`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ...data, receivedAt: new Date().toISOString() }),
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify(fields),
   });
-  if (!res.ok) return json({ ok: false, error: 'forward failed: ' + res.status }, 502);
+  const body = await res.text().catch(() => '');
+  if (!res.ok) return json({ ok: false, error: 'mail relay failed: ' + res.status, detail: body.slice(0, 200) }, 502);
   return json({ ok: true });
 }
 
