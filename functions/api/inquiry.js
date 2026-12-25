@@ -1,6 +1,6 @@
 // Cloudflare Pages Function: POST /api/inquiry
 // Emails the inquiry to sales@diyastraps.com through the mailbox's own
-// SMTP server (NameCrane / SmarterMail, us1.workspace.org:587 STARTTLS).
+// SMTP server (NameCrane / SmarterMail, us1.workspace.org:465 implicit TLS).
 // Requires Pages environment variables SMTP_USER and SMTP_PASS
 // (Production). Falls back to FormSubmit if SMTP is not configured.
 // Delivery runs in waitUntil; add ?debug=1 to await and see the result.
@@ -88,8 +88,8 @@ const encSubject = (s) => `=?UTF-8?B?${b64(s)}?=`;
 
 async function smtpSend({ user, pass, subject, body, replyTo }) {
   let socket = connect(
-    { hostname: SMTP_HOST, port: 587 },
-    { secureTransport: 'starttls', allowHalfOpen: false },
+    { hostname: SMTP_HOST, port: 465 },
+    { secureTransport: 'on', allowHalfOpen: false },
   );
   const timeout = new Promise((_, rej) => setTimeout(() => rej(new Error('smtp timeout')), 25000));
   const run = (async () => {
@@ -125,11 +125,6 @@ async function smtpSend({ user, pass, subject, body, replyTo }) {
     };
 
     await cmd(null, ['220']);
-    await cmd('EHLO diyastraps.com', ['250']);
-    await cmd('STARTTLS', ['220']);
-    reader.releaseLock(); writer.releaseLock();
-    socket = socket.startTls();
-    setup();
     await cmd('EHLO diyastraps.com', ['250']);
     await cmd('AUTH LOGIN', ['334']);
     await cmd(b64(user), ['334']);
