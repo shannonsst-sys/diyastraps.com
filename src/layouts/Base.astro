@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+import { SITE, CATEGORIES } from '../data/site.js';
+const { title, description, image = '/images/hero-premium.jpg', jsonLd = null } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.domain).href;
+const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom Lanyards, Wristbands & Straps Wholesale`;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={SITE.name} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={new URL(image, SITE.domain).href} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314202B'/%3E%3Cpath d='M20 12v22a12 12 0 0 0 24 0V12' stroke='%230F766E' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='50' r='5' fill='%23F7F5F1'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="logo" href="/">Diya <span>Custom Straps</span></a>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <nav id="mainnav">
+        <a href="/products/">Products</a>
+        <a href="/products/?cat=lanyards">Lanyards</a>
+        <a href="/products/?cat=wristbands">Wristbands</a>
+        <a href="/products/?cat=luggage">Luggage Straps</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <a class="btn" href="/contact/">Request a Quote</a>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h4>Diya Custom Straps</h4>
+          <p style="max-width:380px;font-size:15px">Custom lanyards, event wristbands, luggage straps and phone lanyards, manufactured to order in Dongguan, China. Wholesale &amp; OEM from 100 pieces.</p>
+          <p style="margin-top:14px;font-size:15px">Email: {SITE.email}<br />WhatsApp: {SITE.whatsapp}</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          {CATEGORIES.map(c => <a href={`/products/?cat=${c.id}`}>{c.name}</a>)}
+        </div>
+        <div>
+          <h4>Ordering</h4>
+          <a href="/products/">All products &amp; pricing</a>
+          <a href="/contact/">Request a factory quote</a>
+          <a href="/#process">How custom orders work</a>
+          <a href="/#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© {new Date().getFullYear()} Diya Custom Straps · Dongguan, China</span>
+        <span>Prices are ex-works USD. Shipping is quoted by destination address.</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('burger')?.addEventListener('click', () =>
+      document.getElementById('mainnav')?.classList.toggle('open'));
+  </script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import InquiryForm from '../components/InquiryForm.astro';
+import { PRODUCTS, money } from '../data/products.js';
+
+const cats = [
+  { id: 'lanyards', name: 'Custom Lanyards', img: '/images/custom-printed-lanyards-clean.jpg', text: 'Put your branding on lanyards for staff IDs, conference badges, and event passes.' },
+  { id: 'wristbands', name: 'Custom Event Wristbands', img: '/images/elastic-event-wristbands.jpg', text: 'Create branded wristbands for admission, guest identification, and event promotions.' },
+  { id: 'luggage', name: 'Custom Luggage Straps', img: '/images/tsa-lock-luggage-strap.jpg', text: 'Make bags easier to spot with branded straps for travel programs, retail, and promotional kits.' },
+  { id: 'phone', name: 'Custom Phone Lanyards', img: '/images/crossbody-phone-lanyard.jpg', text: 'Keep phones close with branded lanyards for retail, events, and giveaways.' },
+];
+const rail = [...PRODUCTS.filter(p => p.featured), ...PRODUCTS.filter(p => !p.featured && p.tiers)].slice(0, 12);
+const example = ['custom-printed-lanyards', 'tsa-lock-luggage-straps'].map(s => PRODUCTS.find(p => p.slug === s));
+const why = [
+  ['100 pcs', '100-piece minimum', 'Start with a smaller order for an event, a product launch, or a new design — no need to commit to thousands.'],
+  ['$0', 'No setup fee', 'On standard designs there is no setup fee. If your design is nonstandard, we confirm any charges in your quote first.'],
+  ['Free', 'Free artwork mockup', 'Review exactly how your design will look before you approve production.'],
+  ['EN', 'English-speaking service', 'Discuss specifications, artwork, and order details directly with our team — no middleman.'],
+  ['QC', 'Checked before shipping', 'We inspect your order before dispatch and quote shipping from your actual delivery address.'],
+];
+const steps = [
+  ['Send your requirements', 'Share the product type, quantity, artwork, and delivery address.'],
+  ['Review your quote', 'Confirm the specifications, product pricing, and shipping cost for your address.'],
+  ['Approve your mockup', 'Review the free artwork mockup and confirm the final design.'],
+  ['Start production', 'We manufacture your order to the approved specifications.'],
+  ['Inspect and ship', 'We check your order before dispatch and send tracking details.'],
+];
+const crafts = [
+  ['Heat-transfer sublimation', 'Full-color, photo-quality artwork edge to edge. Best for gradients, patterns and detailed logos.'],
+  ['Silk screen printing', 'Crisp single- or multi-color logos with a classic promotional finish.'],
+  ['Jacquard weaving', 'Your logo woven into the strap itself — the most durable, premium option.'],
+  ['Woven label & chips', 'Woven-label branding for wristbands, with optional RFID/NFC chips for access and cashless systems.'],
+];
+const faqs = [
+  ['What is your minimum order quantity?', 'Most products start at 100 pieces (elastic event wristbands at 300). If you need multiple designs, ask us to confirm how the minimum applies to your order.'],
+  ['Do you charge a setup fee?', 'There is no setup fee on standard designs. For nonstandard designs, we confirm any setup charges in your quote before you commit.'],
+  ['Can I see my design before production?', 'Yes. We provide a free artwork mockup for your approval before production starts. Physical sample terms are confirmed in your quotation.'],
+  ['Can I order directly without using Alibaba?', 'Yes. Contact our English-speaking team directly for a wholesale or OEM quote from our Dongguan factory — same products, direct communication, and pricing published on this site.'],
+  ['How do you calculate shipping costs?', 'Prices on this site are ex-works. Send us your delivery address (country, city and postal code) with your inquiry and we quote shipping for your exact destination, so your reply contains one total price.'],
+  ['What artwork files do you need?', 'Vector files (AI, EPS, PDF, SVG) give the sharpest result. High-resolution PNG also works — send what you have and we will advise in the mockup stage.'],
+];
+---
+<Base description="Factory-direct custom lanyards, event wristbands, luggage straps and phone lanyards from Dongguan. Wholesale & OEM from 100 pieces, no setup fee on standard designs, free artwork mockup, published tiered pricing.">
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Wholesale &amp; OEM · Dongguan, China</p>
+        <h1>Custom Lanyards, Wristbands &amp; Straps — Direct from Our Dongguan Factory</h1>
+        <p class="sub">Diya Custom Straps manufactures custom lanyards, event wristbands, luggage straps, and phone lanyards for wholesale and OEM buyers. Order from 100 pieces, with a free artwork mockup and no setup fee on standard designs.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="/contact/">Request a Factory Quote</a>
+          <a class="textlink" href="/contact/">Request a Free Artwork Mockup</a>
+        </div>
+        <div class="hero-points">
+          <span><b>No setup fee</b> · standard designs</span>
+          <span><b>Free mockup</b> before production</span>
+          <span><b>QC before shipping</b></span>
+        </div>
+      </div>
+      <div class="hero-img"><img src="/images/hero-premium.jpg" alt="Custom lanyards, event wristbands and a TSA luggage strap" fetchpriority="high" /></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Product Lines</p>
+        <h2>Four core lines, made to order</h2>
+        <p>Every product is customized with your logo, colors and hardware. Published tiered pricing on each product page — no need to ask for a price list.</p>
+      </div>
+      <div class="cat-grid">
+        {cats.map(c => (
+          <a class="cat-card" href={`/products/?cat=${c.id}`}>
+            <div class="ph"><img src={c.img} alt={c.name} loading="lazy" /></div>
+            <div class="bd"><h3>{c.name}</h3><p>{c.text}</p><span class="go">View products &amp; pricing →</span></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" style="padding-top:56px;padding-bottom:40px">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:22px">
+        <p class="eyebrow">Catalog</p>
+        <h2>Popular products &amp; starting prices</h2>
+        <p>Ex-works USD per piece. Shipping is quoted by destination address. <a href="/products/" style="color:var(--accent);font-weight:650">See all 23 products →</a></p>
+      </div>
+      <div class="rail">{rail.map(p => <ProductCard p={p} />)}</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Why Diya</p>
+        <h2>Work directly with the factory</h2>
+        <p>Compare us with any marketplace listing: the difference is a 100-piece minimum, published prices, and a team that answers in English with a mockup — not a price list PDF.</p>
+      </div>
+      <div class="why-grid">
+        {why.map(([n, h, t]) => <div class="why"><div class="n num">{n}</div><h3>{h}</h3><p>{t}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Ordering</p>
+        <h2>How a custom order works</h2>
+      </div>
+      <div class="steps">
+        {steps.map(([h, t]) => <div class="step"><h3>{h}</h3><p>{t}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Transparent Pricing</p>
+        <h2>Published tiered prices, no hidden fees</h2>
+        <p>Two examples from the catalog. Every product page shows the same 100 / 500 / 1,000-piece tiers. Final pricing is confirmed in your quotation by design and specification.</p>
+      </div>
+      <div class="two-col">
+        {example.map(p => (
+          <div>
+            <h3 style="margin-bottom:12px"><a href={`/products/${p.slug}/`}>{p.name}</a></h3>
+            <table class="price-table num">
+              <thead><tr><th>Quantity</th><th>Unit price (ex-works)</th></tr></thead>
+              <tbody>{p.tiers.map(([q, price]) => <tr><td>{q.toLocaleString()}+ pcs</td><td class="price">{money(price)} / {p.unit}</td></tr>)}</tbody>
+            </table>
+          </div>
+        ))}
+      </div>
+      <p class="note">Shipping is not included and is quoted from your delivery address — send country, city and postal code with your inquiry for one total price.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Craft &amp; Quality</p>
+        <h2>Four customization processes</h2>
+        <p>Not sure which fits your artwork? Send the design and we will recommend the process in your free mockup.</p>
+      </div>
+      <div class="craft-grid">
+        {crafts.map(([h, t]) => <div class="craft"><h3>{h}</h3><p>{t}</p></div>)}
+      </div>
+      <h3 style="margin:40px 0 6px;font-size:20px">Quality checks before dispatch</h3>
+      <ul class="qc-list">
+        <li>Artwork position and print registration against the approved mockup</li>
+        <li>Color comparison against the confirmed design</li>
+        <li>Hardware function — clasps, buckles, breakaways and locks</li>
+        <li>Stitching and webbing edge inspection</li>
+        <li>Quantity count and packing check before sealing cartons</li>
+        <li>Chip readability spot-checks on RFID/NFC orders</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions buyers ask first</h2>
+      </div>
+      <div class="faq" style="max-width:860px">
+        {faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="quote">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Get a Quote</p>
+        <h2>Send product, quantity and address — get one total price</h2>
+        <p>Tell us what you need and where it ships. We reply with product pricing, a free artwork mockup, and shipping to your address.</p>
+      </div>
+      <InquiryForm />
+    </div>
+  </section>
+</Base>
