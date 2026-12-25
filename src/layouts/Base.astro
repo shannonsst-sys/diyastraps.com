@@ -48,7 +48,7 @@ const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom L
         <div>
           <h4>Diya Custom Straps</h4>
           <p style="max-width:380px;font-size:15px">Custom lanyards, event wristbands, luggage straps and phone lanyards, manufactured to order in Dongguan, China. Wholesale &amp; OEM from 100 pieces.</p>
-          <p style="margin-top:14px;font-size:15px">Email: {SITE.email}<br />WhatsApp: {SITE.whatsapp}</p>
+          <p style="margin-top:14px;font-size:15px">Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a><br />WhatsApp: <a href={SITE.whatsappLink} target="_blank" rel="noopener">{SITE.whatsapp}</a></p>
         </div>
         <div>
           <h4>Products</h4>

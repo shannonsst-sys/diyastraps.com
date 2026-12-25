@@ -3,9 +3,9 @@ export const SITE = {
   name: 'Diya Custom Straps',
   domain: 'https://diyastraps.com',
   tagline: 'Custom lanyards, wristbands & straps — direct from our Dongguan factory.',
-  // TODO before launch: replace with the real sales email / WhatsApp number.
-  email: 'To be configured',
-  whatsapp: 'To be configured',
+  email: 'sales@diyastraps.com',
+  whatsapp: '+86 187 0262 0038',
+  whatsappLink: 'https://wa.me/8618702620038',
   // Inquiry form endpoint. Set PUBLIC_INQUIRY_ENDPOINT at build/deploy time
   // (e.g. a Cloudflare Pages Function at /api/inquiry). See README.
   inquiryEndpoint: import.meta.env.PUBLIC_INQUIRY_ENDPOINT || '/api/inquiry',

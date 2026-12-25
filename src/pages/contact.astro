@@ -8,7 +8,7 @@ import { SITE } from '../data/site.js';
     <div class="page-head">
       <h1>Request a factory quote</h1>
       <p>Send product + quantity + delivery address and we reply with one total price including shipping, plus a free artwork mockup. No setup fee on standard designs.</p>
-      <p style="margin-top:16px">Email: <b>{SITE.email}</b> · WhatsApp: <b>{SITE.whatsapp}</b> · Dongguan, China</p>
+      <p style="margin-top:16px">Email: <a href={`mailto:${SITE.email}`}><b>{SITE.email}</b></a> · WhatsApp: <a href={SITE.whatsappLink} target="_blank" rel="noopener"><b>{SITE.whatsapp}</b></a> · Dongguan, China</p>
     </div>
     <section style="padding-top:34px;max-width:880px">
       <InquiryForm />
