@@ -1,0 +1,571 @@
+{
+ "card": {
+  "atPcs": "at {moq}+ pcs · ex-works",
+  "from": "From",
+  "priceOnRequest": "Price on request",
+  "quotedBySpec": "Quoted by specification · ex-works",
+  "viewDetails": "View details",
+  "getQuote": "Get a quote",
+  "whatsapp": "Chat on WhatsApp"
+ },
+ "categories": {
+  "lanyards": {
+   "blurb": "Put your branding on lanyards for staff IDs, conference badges, and event passes.",
+   "name": "Custom Lanyards",
+   "short": "Lanyards"
+  },
+  "luggage": {
+   "blurb": "Make bags easier to spot with branded straps for travel programs, retail, and promotional kits.",
+   "name": "Custom Luggage Straps",
+   "short": "Luggage Straps"
+  },
+  "more": {
+   "blurb": "Camera straps, dog collars and leashes, shoelaces, ribbons, and webbing belts made to order.",
+   "name": "More Custom Straps",
+   "short": "More Straps"
+  },
+  "phone": {
+   "blurb": "Keep phones close with branded lanyards for retail, events, and giveaways.",
+   "name": "Custom Phone Lanyards",
+   "short": "Phone Lanyards"
+  },
+  "wristbands": {
+   "blurb": "Create branded wristbands for admission, guest identification, and event promotions.",
+   "name": "Custom Event Wristbands",
+   "short": "Event Wristbands"
+  }
+ },
+ "contact": {
+  "h1": "Request a factory quote",
+  "intro": "Send product + quantity + delivery address and we reply with one total price including shipping, plus a free artwork mockup. No setup fee on standard designs."
+ },
+ "detail": {
+  "artwork": "Artwork",
+  "artworkVal": "Free mockup before production; no setup fee on standard designs",
+  "atPcs": "at {moq}+ pcs",
+  "backCatalog": "Back to Catalog",
+  "confirmedInQuote": "Confirmed in quotation",
+  "descFrom": "{name} wholesale from {price}/{unit} at {moq}+ pcs.",
+  "descQuote": "{name} — factory-direct pricing.",
+  "exworksNote": "Ex-works price. Shipping is quoted by destination address — include country, city and postal code in your inquiry for one total price.",
+  "from": "From",
+  "minOrder": "Minimum order",
+  "moreIn": "More in {cat}",
+  "offerDesc": "Tiered ex-works wholesale pricing from {price}/{unit} at {moq}+ pcs. Shipping quoted by destination address.",
+  "options": "Options",
+  "pcs": "pcs",
+  "priceOnRequest": "Price on request",
+  "processes": "Processes",
+  "quantity": "Quantity",
+  "quoteThis": "Request a Quote for This Product",
+  "specs": "Specifications",
+  "specsVal": "Exact size, material and hardware confirmed in quotation",
+  "unitPrice": "Unit price (ex-works)",
+  "viewImage": "View image {n}"
+ },
+ "footer": {
+  "about": "Custom lanyards, event wristbands, luggage straps and phone lanyards, manufactured to order in Dongguan, China. Wholesale & OEM from 100 pieces.",
+  "allGuides": "All guides →",
+  "allProducts": "All products & pricing",
+  "guides": "Buying Guides",
+  "howItWorks": "How custom orders work",
+  "ordering": "Ordering",
+  "pricesNote": "Prices are ex-works USD. Shipping is quoted by destination address.",
+  "products": "Products",
+  "requestQuote": "Request a factory quote"
+ },
+ "form": {
+  "city": "City",
+  "cityPh": "Delivery city",
+  "contact": "Email or WhatsApp",
+  "contactPh": "you@company.com or +1 …",
+  "country": "Destination country",
+  "countryPh": "e.g. United States",
+  "errRequired": "Please complete the required fields: product, quantity, destination country, your name, and email or WhatsApp.",
+  "fail": "Sending failed. Please try again in a moment, or contact us directly by email or WhatsApp.",
+  "message": "Message",
+  "messagePh": "Size, colors, logo details, target date — anything that helps us quote accurately. Shipping is quoted from your delivery address, so the more complete it is, the more accurate the total.",
+  "name": "Your name",
+  "note": "Send product + quantity + delivery address and we reply with a total price including shipping. No setup fee on standard designs; free artwork mockup before production.",
+  "other": "Other / not sure yet",
+  "postal": "Postal code",
+  "postalPh": "ZIP / postal code",
+  "process": "Customization process",
+  "processAdvise": "Not sure — advise me",
+  "processes": [
+   "Heat-transfer sublimation",
+   "Silk screen printing",
+   "Jacquard weaving",
+   "Woven label",
+   "RFID / NFC chip",
+   "Other"
+  ],
+  "product": "Product",
+  "quantity": "Quantity (pcs)",
+  "quantityPh": "e.g. 500",
+  "selectProduct": "Select a product…",
+  "sending": "Sending…",
+  "submit": "Request a Factory Quote",
+  "success": "Thank you — your inquiry has been sent. We will reply with pricing and a shipping quote for your address."
+ },
+ "home": {
+  "allGuides": "All buying guides →",
+  "catalogEyebrow": "Catalog",
+  "catalogH2": "Popular products & starting prices",
+  "catalogP": "Ex-works USD per piece. Shipping is quoted by destination address.",
+  "craftEyebrow": "Craft & Quality",
+  "craftH2": "Four customization processes",
+  "craftP": "Not sure which fits your artwork? Send the design and we will recommend the process in your free mockup.",
+  "crafts": [
+   [
+    "Heat-transfer sublimation",
+    "Full-color, photo-quality artwork edge to edge. Best for gradients, patterns and detailed logos."
+   ],
+   [
+    "Silk screen printing",
+    "Crisp single- or multi-color logos with a classic promotional finish."
+   ],
+   [
+    "Jacquard weaving",
+    "Your logo woven into the strap itself — the most durable, premium option."
+   ],
+   [
+    "Woven label & chips",
+    "Woven-label branding for wristbands, with optional RFID/NFC chips for access and cashless systems."
+   ]
+  ],
+  "ctaMockup": "Request a Free Artwork Mockup",
+  "ctaQuote": "Request a Factory Quote",
+  "eyebrow": "Wholesale & OEM · Dongguan, China",
+  "faqEyebrow": "FAQ",
+  "faqH2": "Questions buyers ask first",
+  "faqs": [
+   [
+    "What is your minimum order quantity?",
+    "Most products start at 100 pieces (elastic event wristbands at 300). If you need multiple designs, ask us to confirm how the minimum applies to your order."
+   ],
+   [
+    "Do you charge a setup fee?",
+    "There is no setup fee on standard designs. For nonstandard designs, we confirm any setup charges in your quote before you commit."
+   ],
+   [
+    "Can I see my design before production?",
+    "Yes. We provide a free artwork mockup for your approval before production starts. Physical sample terms are confirmed in your quotation."
+   ],
+   [
+    "Can I order directly without using Alibaba?",
+    "Yes. Contact our team directly for a wholesale or OEM quote from our Dongguan factory — same products, direct communication, and pricing published on this site."
+   ],
+   [
+    "How do you calculate shipping costs?",
+    "Prices on this site are ex-works. Send us your delivery address (country, city and postal code) with your inquiry and we quote shipping for your exact destination, so your reply contains one total price."
+   ],
+   [
+    "What artwork files do you need?",
+    "Vector files (AI, EPS, PDF, SVG) give the sharpest result. High-resolution PNG also works — send what you have and we will advise in the mockup stage."
+   ]
+  ],
+  "guidesEyebrow": "Buying Guides",
+  "guidesH2": "Before you order, read this",
+  "guidesP": "Materials, printing methods, MOQs and factory pricing — written for wholesale buyers comparing suppliers.",
+  "h1": "Custom Lanyards, Wristbands & Straps — Direct from Our Dongguan Factory",
+  "heroAlt": "Custom lanyards, event wristbands and a TSA luggage strap",
+  "linesEyebrow": "Product Lines",
+  "linesH2": "Four core lines, made to order",
+  "linesP": "Every product is customized with your logo, colors and hardware. Published tiered pricing on each product page — no need to ask for a price list.",
+  "pcs": "pcs",
+  "point1a": "No setup fee",
+  "point1b": "standard designs",
+  "point2a": "Free mockup",
+  "point2b": "before production",
+  "point3": "QC before shipping",
+  "pricingEyebrow": "Transparent Pricing",
+  "pricingH2": "Published tiered prices, no hidden fees",
+  "pricingP": "Two examples from the catalog. Every product page shows the same 100 / 500 / 1,000-piece tiers. Final pricing is confirmed in your quotation by design and specification.",
+  "processEyebrow": "Ordering",
+  "processH2": "How a custom order works",
+  "qc": [
+   "Artwork position and print registration against the approved mockup",
+   "Color comparison against the confirmed design",
+   "Hardware function — clasps, buckles, breakaways and locks",
+   "Stitching and webbing edge inspection",
+   "Quantity count and packing check before sealing cartons",
+   "Chip readability spot-checks on RFID/NFC orders"
+  ],
+  "qcH3": "Quality checks before dispatch",
+  "quantity": "Quantity",
+  "quoteEyebrow": "Get a Quote",
+  "quoteH2": "Send product, quantity and address — get one total price",
+  "quoteP": "Tell us what you need and where it ships. We reply with product pricing, a free artwork mockup, and shipping to your address.",
+  "readGuide": "Read guide →",
+  "seeAll": "See all 23 products →",
+  "shippingNote": "Shipping is not included and is quoted from your delivery address — send country, city and postal code with your inquiry for one total price.",
+  "steps": [
+   [
+    "Send your requirements",
+    "Share the product type, quantity, artwork, and delivery address."
+   ],
+   [
+    "Review your quote",
+    "Confirm the specifications, product pricing, and shipping cost for your address."
+   ],
+   [
+    "Approve your mockup",
+    "Review the free artwork mockup and confirm the final design."
+   ],
+   [
+    "Start production",
+    "We manufacture your order to the approved specifications."
+   ],
+   [
+    "Inspect and ship",
+    "We check your order before dispatch and send tracking details."
+   ]
+  ],
+  "sub": "Diya Custom Straps manufactures custom lanyards, event wristbands, luggage straps, and phone lanyards for wholesale and OEM buyers. Order from 100 pieces, with a free artwork mockup and no setup fee on standard designs.",
+  "unitPrice": "Unit price (ex-works)",
+  "viewProducts": "View products & pricing →",
+  "why": [
+   [
+    "100 pcs",
+    "100-piece minimum",
+    "Start with a smaller order for an event, a product launch, or a new design — no need to commit to thousands."
+   ],
+   [
+    "$0",
+    "No setup fee",
+    "On standard designs there is no setup fee. If your design is nonstandard, we confirm any charges in your quote first."
+   ],
+   [
+    "Free",
+    "Free artwork mockup",
+    "Review exactly how your design will look before you approve production."
+   ],
+   [
+    "EN",
+    "English-speaking service",
+    "Discuss specifications, artwork, and order details directly with our team — no middleman."
+   ],
+   [
+    "QC",
+    "Checked before shipping",
+    "We inspect your order before dispatch and quote shipping from your actual delivery address."
+   ]
+  ],
+  "whyEyebrow": "Why Diya",
+  "whyH2": "Work directly with the factory",
+  "whyP": "Compare us with any marketplace listing: the difference is a 100-piece minimum, published prices, and a team that answers in English with a mockup — not a price list PDF."
+ },
+ "meta": {
+  "contactDesc": "Request a factory quote for custom lanyards, wristbands and straps. Send product, quantity and delivery address — we reply with pricing, a free artwork mockup, and shipping to your address.",
+  "contactTitle": "Contact & Request a Quote",
+  "defaultTitle": "Diya Custom Straps — Custom Lanyards, Wristbands & Straps Wholesale",
+  "homeDesc": "Factory-direct custom lanyards, event wristbands, luggage straps and phone lanyards from Dongguan. Wholesale & OEM from 100 pieces, no setup fee on standard designs, free artwork mockup, published tiered pricing.",
+  "productsDesc": "23 custom strap products with published tiered wholesale pricing: lanyards, event wristbands, luggage straps, phone lanyards, camera straps, dog collars, shoelaces and ribbons. From 100 pieces, ex-works.",
+  "productsTitle": "Products & Wholesale Pricing"
+ },
+ "nav": {
+  "blog": "Blog",
+  "contact": "Contact",
+  "lanyards": "Lanyards",
+  "luggage": "Luggage Straps",
+  "menu": "Menu",
+  "products": "Products",
+  "quote": "Request a Quote",
+  "wristbands": "Wristbands"
+ },
+ "productsPage": {
+  "all": "All products",
+  "h1": "Products & wholesale pricing",
+  "intro": "All prices are ex-works USD per piece at the stated quantity. Shipping is quoted by destination address. Premium or wide specifications are quoted individually — see each product page.",
+  "showing": "Showing {n} of {total} products"
+ },
+ "units": {
+  "pair": "pair",
+  "pc": "pc",
+  "set": "set"
+ },
+ "products": {
+  "custom-printed-lanyards": {
+   "name": "Custom Printed Lanyards",
+   "short": "Full-color heat-transfer or silk-screen printing on polyester webbing, with metal hook, safety breakaway and buckle options.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Silk screen printing"
+   ],
+   "options": [
+    "Widths 15 / 20 / 25 mm (confirmed in quotation)",
+    "Metal lobster hook / swivel hook",
+    "Safety breakaway buckle",
+    "Detachable buckle"
+   ]
+  },
+  "jacquard-woven-lanyards": {
+   "name": "Jacquard Woven Lanyards",
+   "short": "Your logo woven into the strap itself — a durable, premium finish for staff and conference lanyards.",
+   "processes": [
+    "Jacquard weaving"
+   ],
+   "options": [
+    "Widths 20 / 25 mm standard",
+    "Wide 32 mm version quoted by specification",
+    "Eagle-beak or lobster clasp"
+   ],
+   "premiumNote": "Wide 32 mm jacquard is quoted by specification."
+  },
+  "keychain-wrist-lanyards": {
+   "name": "Keychain Wrist Lanyards",
+   "short": "Short printed wrist straps with D-ring carabiner or key ring — a proven promotional giveaway.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Silk screen printing",
+    "Jacquard weaving"
+   ],
+   "options": [
+    "Width 20 / 25 mm",
+    "D-ring carabiner / lobster clasp / split key ring"
+   ]
+  },
+  "clear-pvc-id-card-holders": {
+   "name": "Clear PVC ID Card Holders",
+   "short": "Transparent PVC badge holders for standard ID and access cards, horizontal or vertical.",
+   "processes": [
+    "Stock item",
+    "Optional printed logo (see printed version)"
+   ],
+   "options": [
+    "Horizontal / vertical",
+    "Fits standard ID cards (exact size confirmed in quotation)"
+   ]
+  },
+  "printed-pvc-id-card-holders": {
+   "name": "Printed PVC ID Card Holders",
+   "short": "PVC card holders with your logo printed on the frame — pairs with custom lanyards as a complete badge set.",
+   "processes": [
+    "Logo printing on frame"
+   ],
+   "options": [
+    "Horizontal / vertical",
+    "Frame color options confirmed in quotation"
+   ]
+  },
+  "pu-leather-id-card-holders": {
+   "name": "PU Leather ID Card Holders",
+   "short": "PU leather badge holders in stock colors for a more formal staff and visitor look.",
+   "processes": [
+    "Stock item"
+   ],
+   "options": [
+    "Stock colors confirmed in quotation",
+    "Optional lanyard pairing"
+   ],
+   "premiumNote": "Genuine leather versions are quoted by specification."
+  },
+  "custom-pu-leather-id-holders": {
+   "name": "Custom PU Leather ID Holders",
+   "short": "PU leather holders with your logo printed or debossed — corporate gifts, hotels and premium events.",
+   "processes": [
+    "UV / digital printing",
+    "Debossing (confirmed in quotation)"
+   ],
+   "options": [
+    "Color and card-slot layout confirmed in quotation"
+   ],
+   "premiumNote": "Genuine leather versions are quoted by specification."
+  },
+  "elastic-event-wristbands": {
+   "name": "Elastic Event Wristbands",
+   "short": "Stretch fabric wristbands with printed or woven branding and a secure sliding closure — festivals, venues and VIP access.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Jacquard weaving",
+    "Woven label"
+   ],
+   "options": [
+    "Widths 13 / 15 / 20 / 25 mm",
+    "One-size stretch fit",
+    "Sliding bead closure"
+   ]
+  },
+  "rfid-nfc-wristbands": {
+   "name": "RFID / NFC Wristbands",
+   "short": "Elastic or woven wristbands with an embedded RFID/NFC chip for access control, cashless payment and check-in.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Jacquard weaving",
+    "Chip encapsulation"
+   ],
+   "options": [
+    "Chip type confirmed in quotation (e.g. NTAG / MIFARE class)",
+    "Printed numbering or QR code on request"
+   ],
+   "premiumNote": "Premium chip options are quoted by specification — tell us your system and chip requirement."
+  },
+  "disposable-woven-wristbands": {
+   "name": "Disposable Woven Wristbands",
+   "short": "Low-cost single-use woven-label wristbands for one-day events, pools, parks and promotions.",
+   "processes": [
+    "Woven label",
+    "Heat-transfer printing"
+   ],
+   "options": [
+    "Adhesive or bead closure confirmed in quotation"
+   ]
+  },
+  "printed-luggage-straps": {
+   "name": "Printed Luggage Straps",
+   "short": "Wide printed webbing straps that make bags instantly recognizable — travel brands, airlines and promotional kits.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Silk screen printing"
+   ],
+   "options": [
+    "Width 50 mm standard (confirmed in quotation)",
+    "Quick-release buckle"
+   ]
+  },
+  "tsa-lock-luggage-straps": {
+   "name": "TSA Lock Luggage Straps",
+   "short": "Custom printed luggage straps with a TSA-accepted combination lock — security and branding in one strap.",
+   "processes": [
+    "Heat-transfer sublimation"
+   ],
+   "options": [
+    "Width 50 mm, length confirmed in quotation",
+    "TSA combination lock",
+    "Adjustable length"
+   ]
+  },
+  "tsa-cross-luggage-straps": {
+   "name": "TSA Cross Luggage Straps",
+   "short": "Cross-style double straps with TSA lock for maximum hold on large suitcases.",
+   "processes": [
+    "Heat-transfer sublimation"
+   ],
+   "options": [
+    "Cross (X) configuration",
+    "TSA combination lock"
+   ]
+  },
+  "combination-lock-luggage-straps": {
+   "name": "Combination Lock Luggage Straps",
+   "short": "Printed luggage straps with a standard 3-digit combination lock buckle.",
+   "processes": [
+    "Heat-transfer sublimation"
+   ],
+   "options": [
+    "3-digit combination lock",
+    "Width and length confirmed in quotation"
+   ]
+  },
+  "crossbody-phone-lanyards": {
+   "name": "Crossbody Phone Lanyards",
+   "short": "Adjustable crossbody phone straps with tether tab — hands-free carry for retail, events and travel.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Silk screen printing"
+   ],
+   "options": [
+    "Adjustable length",
+    "Phone tether tab included",
+    "Metal or plastic hardware"
+   ],
+   "premiumNote": "Wide woven shoulder-strap versions and pouch combos are quoted by specification."
+  },
+  "flat-phone-straps": {
+   "name": "Flat Phone Straps",
+   "short": "Simple flat webbing phone straps with printed branding and tether tab.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Silk screen printing"
+   ],
+   "options": [
+    "Single or dual adjustment confirmed in quotation"
+   ]
+  },
+  "adjustable-phone-straps": {
+   "name": "Adjustable Phone Straps",
+   "short": "Length-adjustable phone straps that work as neck or crossbody carry.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Jacquard weaving"
+   ],
+   "options": [
+    "Adjustable slider",
+    "Detachable buckle options"
+   ],
+   "premiumNote": "Wide woven shoulder-strap versions are quoted by specification."
+  },
+  "custom-camera-straps": {
+   "name": "Custom Camera Straps",
+   "short": "Printed or woven camera neck straps with quick-release connectors for camera brands, studios and retail.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Jacquard weaving"
+   ],
+   "options": [
+    "Width and padding confirmed in quotation",
+    "Quick-release buckles"
+   ]
+  },
+  "custom-dog-collars": {
+   "name": "Custom Dog Collars",
+   "short": "Printed polyester dog collars with your pattern or logo, sized XS–L.",
+   "processes": [
+    "Heat-transfer sublimation"
+   ],
+   "options": [
+    "Sizes XS / S / M / L",
+    "Side-release buckle and D-ring"
+   ]
+  },
+  "dog-collar-leash-sets": {
+   "name": "Dog Collar & Leash Sets",
+   "short": "Matching printed collar and leash sets for pet brands and retail programs.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Jacquard weaving"
+   ],
+   "options": [
+    "Matching print across collar and leash",
+    "Harness sets quoted by specification"
+   ],
+   "premiumNote": "Harness sets are quoted by specification."
+  },
+  "custom-printed-shoelaces": {
+   "name": "Custom Printed Shoelaces",
+   "short": "Flat printed shoelaces with logos, gradients or patterns for brands, teams and promotions.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Digital printing"
+   ],
+   "options": [
+    "Lengths confirmed in quotation",
+    "Metal or plastic aglets"
+   ]
+  },
+  "custom-ribbons": {
+   "name": "Custom Ribbons",
+   "short": "Printed ribbon streamers and award ribbons with hooks — ceremonies, packaging and promotions.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Silk screen printing"
+   ],
+   "options": [
+    "Width and length confirmed in quotation",
+    "Hook or clip fitting"
+   ]
+  },
+  "webbing-belts": {
+   "name": "Webbing Belts",
+   "short": "Custom webbing belts with printed or woven branding and metal buckle options.",
+   "processes": [
+    "Heat-transfer sublimation",
+    "Jacquard weaving"
+   ],
+   "options": [
+    "Buckle styles confirmed in quotation"
+   ]
+  }
+ }
+}

@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductCard from './ProductCard.astro';
+import { PRODUCTS } from '../data/products.js';
+import { CATEGORIES } from '../data/site.js';
+import { dict } from '../i18n/index.js';
+const { lang = 'en' } = Astro.props;
+const t = dict(lang);
+---
+<Base lang={lang} title={t.meta.productsTitle} description={t.meta.productsDesc}>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>{t.productsPage.h1}</h1>
+      <p>{t.productsPage.intro}</p>
+    </div>
+    <section style="padding-top:34px">
+      <div class="chips" id="chips">
+        <button class="chip active" data-filter="all">{t.productsPage.all}</button>
+        {CATEGORIES.map(c => <button class="chip" data-filter={c.id}>{t.categories[c.id].name}</button>)}
+      </div>
+      <div class="grid" id="grid">
+        {PRODUCTS.map(p => <ProductCard p={p} lang={lang} />)}
+      </div>
+      <p class="note" id="count" style="margin-top:18px" data-template={t.productsPage.showing}></p>
+    </section>
+  </div>
+  <script>
+    const chips = document.querySelectorAll('#chips .chip');
+    const cards = document.querySelectorAll('#grid .pcard');
+    const count = document.getElementById('count');
+    function apply(f) {
+      let n = 0;
+      cards.forEach(c => { const show = f === 'all' || c.dataset.cat === f; c.style.display = show ? '' : 'none'; if (show) n++; });
+      chips.forEach(c => c.classList.toggle('active', c.dataset.filter === f));
+      count.textContent = count.dataset.template.replace('{n}', n).replace('{total}', cards.length);
+    }
+    chips.forEach(c => c.addEventListener('click', () => {
+      apply(c.dataset.filter);
+      const url = new URL(location.href);
+      c.dataset.filter === 'all' ? url.searchParams.delete('cat') : url.searchParams.set('cat', c.dataset.filter);
+      history.replaceState(null, '', url);
+    }));
+    const initial = new URLSearchParams(location.search).get('cat');
+    apply([...chips].some(c => c.dataset.filter === initial) ? initial : 'all');
+  </script>
+</Base>

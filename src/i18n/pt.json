@@ -1,0 +1,571 @@
+{
+ "card": {
+  "atPcs": "a partir de {moq} un. · na fábrica (EXW)",
+  "from": "A partir de",
+  "priceOnRequest": "Preço sob consulta",
+  "quotedBySpec": "Cotação conforme as especificações · na fábrica (EXW)",
+  "viewDetails": "Ver detalhes",
+  "getQuote": "Pedir orçamento",
+  "whatsapp": "Conversar no WhatsApp"
+ },
+ "categories": {
+  "lanyards": {
+   "blurb": "Aplique sua marca em cordões para crachás de funcionários, credenciais de congressos e passes de eventos.",
+   "name": "Cordões Personalizados para Crachá",
+   "short": "Cordões para Crachá"
+  },
+  "luggage": {
+   "blurb": "Facilite a identificação de malas com cintas personalizadas para programas de viagens, varejo e kits promocionais.",
+   "name": "Cintas Personalizadas para Malas",
+   "short": "Cintas para Malas"
+  },
+  "more": {
+   "blurb": "Alças para câmeras, coleiras e guias para cães, cadarços, fitas e cintos de fita têxtil feitos sob encomenda.",
+   "name": "Mais Alças e Acessórios Personalizados",
+   "short": "Mais Alças e Acessórios"
+  },
+  "phone": {
+   "blurb": "Mantenha o celular sempre à mão com cordões personalizados para varejo, eventos e brindes.",
+   "name": "Cordões Personalizados para Celular",
+   "short": "Cordões para Celular"
+  },
+  "wristbands": {
+   "blurb": "Crie pulseiras com sua marca para controle de acesso, identificação de convidados e ações promocionais em eventos.",
+   "name": "Pulseiras Personalizadas para Eventos",
+   "short": "Pulseiras para Eventos"
+  }
+ },
+ "contact": {
+  "h1": "Solicite uma cotação direto da fábrica",
+  "intro": "Envie o produto, a quantidade e o endereço de entrega. Respondemos com um valor total com frete incluso e uma prévia gratuita da arte. Não cobramos taxa de preparação para artes padrão."
+ },
+ "detail": {
+  "artwork": "Arte",
+  "artworkVal": "Prévia gratuita da arte antes da produção; sem taxa de preparação para artes padrão",
+  "atPcs": "a partir de {moq} un.",
+  "backCatalog": "Voltar ao catálogo",
+  "confirmedInQuote": "Confirmado na cotação",
+  "descFrom": "{name} no atacado a partir de {price}/{unit}, em pedidos de {moq} un. ou mais.",
+  "descQuote": "{name} — preço direto da fábrica.",
+  "exworksNote": "Preço na fábrica (EXW). O frete é cotado conforme o endereço de entrega. Informe país, cidade e CEP na solicitação para receber um valor total.",
+  "from": "A partir de",
+  "minOrder": "Pedido mínimo",
+  "moreIn": "Mais produtos em {cat}",
+  "offerDesc": "Preços de atacado na fábrica (EXW) por faixa de quantidade, a partir de {price}/{unit} em pedidos de {moq} un. ou mais. Frete cotado conforme o endereço de entrega.",
+  "options": "Opções",
+  "pcs": "un.",
+  "priceOnRequest": "Preço sob consulta",
+  "processes": "Processos",
+  "quantity": "Quantidade",
+  "quoteThis": "Solicitar Cotação para Este Produto",
+  "specs": "Especificações",
+  "specsVal": "Medidas exatas, material e ferragens confirmados na cotação",
+  "unitPrice": "Preço unitário na fábrica (EXW)",
+  "viewImage": "Ver imagem {n}"
+ },
+ "footer": {
+  "about": "Cordões para crachá, pulseiras para eventos, cintas para malas e cordões para celular personalizados, fabricados sob encomenda em Dongguan, China. Atacado e OEM a partir de 100 unidades.",
+  "allGuides": "Todos os guias →",
+  "allProducts": "Todos os produtos e preços",
+  "guides": "Guias de Compra",
+  "howItWorks": "Como funcionam os pedidos personalizados",
+  "ordering": "Pedidos",
+  "pricesNote": "Preços em USD na fábrica (EXW). O frete é cotado conforme o endereço de entrega.",
+  "products": "Produtos",
+  "requestQuote": "Solicitar cotação direto da fábrica"
+ },
+ "form": {
+  "city": "Cidade",
+  "cityPh": "Cidade de entrega",
+  "contact": "E-mail ou WhatsApp",
+  "contactPh": "voce@empresa.com ou +1 …",
+  "country": "País de destino",
+  "countryPh": "Ex.: Brasil",
+  "errRequired": "Preencha os campos obrigatórios: produto, quantidade, país de destino, seu nome e e-mail ou WhatsApp.",
+  "fail": "Não foi possível enviar sua solicitação. Tente novamente em instantes ou fale conosco diretamente por e-mail ou WhatsApp.",
+  "message": "Mensagem",
+  "messagePh": "Medidas, cores, detalhes do logotipo, data desejada — inclua tudo o que ajude a preparar a cotação. O frete é calculado com base no endereço de entrega: quanto mais completo o endereço, mais preciso será o valor total.",
+  "name": "Seu nome",
+  "note": "Envie o produto, a quantidade e o endereço de entrega. Respondemos com um valor total com frete incluso. Sem taxa de preparação para artes padrão e com prévia gratuita da arte antes da produção.",
+  "other": "Outro / ainda não sei",
+  "postal": "CEP / código postal",
+  "postalPh": "CEP / código postal",
+  "process": "Processo de personalização",
+  "processAdvise": "Não sei — quero uma recomendação",
+  "processes": [
+   "Sublimação por transferência térmica",
+   "Serigrafia (silk-screen)",
+   "Tecelagem em jacquard",
+   "Etiqueta tecida",
+   "Chip RFID / NFC",
+   "Outro"
+  ],
+  "product": "Produto",
+  "quantity": "Quantidade (un.)",
+  "quantityPh": "Ex.: 500",
+  "selectProduct": "Selecione um produto…",
+  "sending": "Enviando…",
+  "submit": "Solicitar Cotação Direto da Fábrica",
+  "success": "Agradecemos o contato! Sua solicitação foi enviada. Responderemos com os preços e a cotação do frete para seu endereço."
+ },
+ "home": {
+  "allGuides": "Todos os guias de compra →",
+  "catalogEyebrow": "Catálogo",
+  "catalogH2": "Produtos mais procurados e preços iniciais",
+  "catalogP": "Preços unitários em USD na fábrica (EXW). O frete é cotado conforme o endereço de entrega.",
+  "craftEyebrow": "Fabricação e Qualidade",
+  "craftH2": "Quatro processos de personalização",
+  "craftP": "Não sabe qual processo combina melhor com sua arte? Envie o arquivo e indicaremos a técnica na prévia gratuita.",
+  "crafts": [
+   [
+    "Sublimação por transferência térmica",
+    "Arte colorida de ponta a ponta, com qualidade fotográfica. Ideal para degradês, estampas e logotipos detalhados."
+   ],
+   [
+    "Serigrafia (silk-screen)",
+    "Logotipos nítidos em uma ou mais cores, com o acabamento clássico dos brindes promocionais."
+   ],
+   [
+    "Tecelagem em jacquard",
+    "Seu logotipo é tecido na própria fita — a opção premium e mais durável."
+   ],
+   [
+    "Etiquetas tecidas e chips",
+    "Personalização de pulseiras com etiquetas tecidas e chips RFID/NFC opcionais para controle de acesso e pagamentos sem dinheiro em espécie."
+   ]
+  ],
+  "ctaMockup": "Solicitar uma Prévia Gratuita da Arte",
+  "ctaQuote": "Solicitar Cotação Direto da Fábrica",
+  "eyebrow": "Atacado e OEM · Dongguan, China",
+  "faqEyebrow": "Perguntas Frequentes",
+  "faqH2": "O que os compradores perguntam primeiro",
+  "faqs": [
+   [
+    "Qual é a quantidade mínima por pedido?",
+    "O pedido mínimo é de 100 unidades para a maioria dos produtos e de 300 para pulseiras elásticas para eventos. Se precisar de várias artes, consulte nossa equipe para confirmar como o mínimo se aplica ao seu pedido."
+   ],
+   [
+    "Vocês cobram taxa de preparação?",
+    "Não cobramos taxa de preparação para artes padrão. Para artes fora do padrão, confirmamos eventuais taxas na cotação antes de você fechar o pedido."
+   ],
+   [
+    "Posso ver como vai ficar minha arte antes da produção?",
+    "Sim. Enviamos uma prévia gratuita da arte para sua aprovação antes de iniciar a produção. As condições para amostras físicas são confirmadas na cotação."
+   ],
+   [
+    "Posso comprar direto, sem passar pelo Alibaba?",
+    "Sim. Fale diretamente com nossa equipe para solicitar uma cotação de atacado ou OEM da nossa fábrica em Dongguan. São os mesmos produtos, com atendimento direto e preços publicados neste site."
+   ],
+   [
+    "Como vocês calculam o frete?",
+    "Os preços deste site são na fábrica (EXW). Envie seu endereço de entrega (país, cidade e CEP) junto com a solicitação. Cotamos o frete para o destino exato e respondemos com um valor total."
+   ],
+   [
+    "Quais arquivos de arte vocês precisam?",
+    "Arquivos vetoriais (AI, EPS, PDF, SVG) proporcionam o resultado mais nítido. PNG em alta resolução também funciona. Envie o que tiver e orientaremos você na etapa da prévia."
+   ]
+  ],
+  "guidesEyebrow": "Guias de Compra",
+  "guidesH2": "O que saber antes de fazer seu pedido",
+  "guidesP": "Materiais, técnicas de impressão, pedidos mínimos e preços de fábrica para quem compra no atacado e está comparando fornecedores.",
+  "h1": "Cordões, Pulseiras e Alças Personalizados — Direto da Nossa Fábrica em Dongguan",
+  "heroAlt": "Cordões personalizados para crachá, pulseiras para eventos e uma cinta para mala com trava TSA",
+  "linesEyebrow": "Linhas de Produtos",
+  "linesH2": "Quatro linhas principais, feitas sob encomenda",
+  "linesP": "Cada produto é personalizado com seu logotipo, suas cores e as ferragens escolhidas. Os preços por faixa de quantidade estão publicados na página de cada produto — não é preciso pedir uma tabela de preços.",
+  "pcs": "un.",
+  "point1a": "Sem taxa de preparação",
+  "point1b": "para artes padrão",
+  "point2a": "Prévia gratuita",
+  "point2b": "antes da produção",
+  "point3": "Controle de qualidade antes do envio",
+  "pricingEyebrow": "Preços Transparentes",
+  "pricingH2": "Preços por faixa de quantidade, sem taxas ocultas",
+  "pricingP": "Dois exemplos do catálogo. Cada página de produto apresenta as mesmas faixas de 100 / 500 / 1,000 unidades. O preço final é confirmado na cotação, conforme a arte e as especificações.",
+  "processEyebrow": "Pedidos",
+  "processH2": "Como funciona um pedido personalizado",
+  "qc": [
+   "Conferência do posicionamento da arte e do alinhamento da impressão com a prévia aprovada",
+   "Comparação das cores com a arte confirmada",
+   "Teste de funcionamento das ferragens: mosquetões, fivelas, fechos de segurança e travas",
+   "Inspeção das costuras e das bordas das fitas",
+   "Contagem das unidades e conferência da embalagem antes de lacrar as caixas",
+   "Testes de leitura por amostragem em pedidos com chips RFID/NFC"
+  ],
+  "qcH3": "Verificações de qualidade antes do envio",
+  "quantity": "Quantidade",
+  "quoteEyebrow": "Solicite uma Cotação",
+  "quoteH2": "Envie produto, quantidade e endereço e receba um valor total",
+  "quoteP": "Diga o que você precisa e onde devemos entregar. Respondemos com os preços dos produtos, uma prévia gratuita da arte e o valor do frete para seu endereço.",
+  "readGuide": "Ler guia →",
+  "seeAll": "Ver todos os 23 produtos →",
+  "shippingNote": "O frete não está incluso e é cotado conforme o endereço de entrega. Informe país, cidade e CEP na solicitação para receber um valor total.",
+  "steps": [
+   [
+    "Envie os dados do pedido",
+    "Informe o tipo de produto, a quantidade, a arte e o endereço de entrega."
+   ],
+   [
+    "Confira a cotação",
+    "Confirme as especificações, os preços dos produtos e o valor do frete para seu endereço."
+   ],
+   [
+    "Aprove a prévia",
+    "Confira a prévia gratuita da arte e confirme o layout final."
+   ],
+   [
+    "Início da produção",
+    "Fabricamos seu pedido conforme as especificações aprovadas."
+   ],
+   [
+    "Inspeção e envio",
+    "Conferimos seu pedido antes do envio e enviamos os dados de rastreamento."
+   ]
+  ],
+  "sub": "A Diya Custom Straps fabrica cordões para crachá, pulseiras para eventos, cintas para malas e cordões para celular personalizados para compradores de atacado e OEM. Pedidos a partir de 100 unidades, com prévia gratuita da arte e sem taxa de preparação para artes padrão.",
+  "unitPrice": "Preço unitário na fábrica (EXW)",
+  "viewProducts": "Ver produtos e preços →",
+  "why": [
+   [
+    "100 un.",
+    "Pedido mínimo de 100 unidades",
+    "Comece com um pedido menor para um evento, um lançamento de produto ou uma nova arte, sem precisar se comprometer com milhares de unidades."
+   ],
+   [
+    "$0",
+    "Sem taxa de preparação",
+    "Artes padrão não têm taxa de preparação. Se a sua arte fugir do padrão, confirmamos eventuais cobranças na cotação."
+   ],
+   [
+    "Grátis",
+    "Prévia gratuita da arte",
+    "Veja exatamente como sua arte ficará antes de autorizar a produção."
+   ],
+   [
+    "PT",
+    "Atendimento em português",
+    "Converse sobre especificações, arte e detalhes do pedido diretamente com nossa equipe, sem intermediários."
+   ],
+   [
+    "CQ",
+    "Inspeção antes do envio",
+    "Inspecionamos seu pedido antes do envio e cotamos o frete com base no seu endereço de entrega."
+   ]
+  ],
+  "whyEyebrow": "Por que escolher a Diya",
+  "whyH2": "Compre direto da fábrica",
+  "whyP": "Compare com qualquer anúncio de marketplace: a diferença está no pedido mínimo de 100 unidades, nos preços publicados e em uma equipe que responde no seu idioma com uma prévia da arte, não com uma tabela de preços em PDF."
+ },
+ "meta": {
+  "contactDesc": "Cote cordões, pulseiras e alças personalizados direto da fábrica. Informe produto, quantidade e endereço para receber preço, frete e prévia grátis da arte.",
+  "contactTitle": "Contato e Solicitação de Cotação",
+  "defaultTitle": "Diya Custom Straps — Cordões, Pulseiras e Alças Personalizados no Atacado",
+  "homeDesc": "Cordões, pulseiras e cintas para malas personalizados direto de Dongguan. Atacado e OEM a partir de 100 unidades, com prévia grátis da arte.",
+  "productsDesc": "23 produtos personalizados no atacado: cordões, pulseiras, cintas para malas, alças e mais. Preços por quantidade na fábrica (EXW) a partir de 100 unidades.",
+  "productsTitle": "Produtos e Preços de Atacado"
+ },
+ "nav": {
+  "blog": "Blog",
+  "contact": "Contato",
+  "lanyards": "Cordões para Crachá",
+  "luggage": "Cintas para Malas",
+  "menu": "Menu",
+  "products": "Produtos",
+  "quote": "Solicitar Cotação",
+  "wristbands": "Pulseiras"
+ },
+ "productsPage": {
+  "all": "Todos os produtos",
+  "h1": "Produtos e preços de atacado",
+  "intro": "Todos os preços são unitários, em USD na fábrica (EXW), para a quantidade indicada. O frete é cotado conforme o endereço de entrega. Versões premium ou com largura maior são cotadas individualmente. Consulte a página de cada produto.",
+  "showing": "Exibindo {n} de {total} produtos"
+ },
+ "units": {
+  "pair": "par",
+  "pc": "un.",
+  "set": "conjunto"
+ },
+ "products": {
+  "custom-printed-lanyards": {
+   "name": "Cordões para Crachá Personalizados com Estampa",
+   "short": "Fita de poliéster com estampa colorida por transferência térmica ou serigrafia, com opções de gancho metálico, fecho de segurança e fivela.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Serigrafia"
+   ],
+   "options": [
+    "Larguras de 15 / 20 / 25 mm (confirmadas na cotação)",
+    "Mosquetão metálico tipo lagosta / gancho giratório",
+    "Fecho de segurança que se solta sob tração",
+    "Fivela destacável"
+   ]
+  },
+  "jacquard-woven-lanyards": {
+   "name": "Cordões para Crachá em Jacquard",
+   "short": "Seu logotipo é tecido na própria fita, com acabamento durável e premium para cordões de crachá de equipes e congressos.",
+   "processes": [
+    "Tecelagem jacquard"
+   ],
+   "options": [
+    "Larguras padrão de 20 / 25 mm",
+    "Versão larga de 32 mm sob cotação conforme a especificação",
+    "Mosquetão tipo bico de águia ou lagosta"
+   ],
+   "premiumNote": "A versão larga de jacquard de 32 mm é cotada conforme a especificação."
+  },
+  "keychain-wrist-lanyards": {
+   "name": "Chaveiros de Pulso Personalizados",
+   "short": "Alças curtas de pulso estampadas, com mosquetão em D ou argola para chaves, uma opção já consagrada como brinde promocional.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Serigrafia",
+    "Tecelagem jacquard"
+   ],
+   "options": [
+    "Larguras de 20 / 25 mm",
+    "Mosquetão em D / mosquetão tipo lagosta / argola espiral para chaves"
+   ]
+  },
+  "clear-pvc-id-card-holders": {
+   "name": "Porta-crachás de PVC Transparente",
+   "short": "Porta-crachás de PVC transparente para cartões de identificação e de acesso de tamanho padrão, na horizontal ou na vertical.",
+   "processes": [
+    "Produto de estoque",
+    "Impressão opcional do logotipo (veja a versão personalizada)"
+   ],
+   "options": [
+    "Horizontal / vertical",
+    "Compatível com cartões de identificação padrão (medida exata confirmada na cotação)"
+   ]
+  },
+  "printed-pvc-id-card-holders": {
+   "name": "Porta-crachás de PVC com Logotipo",
+   "short": "Porta-crachás de PVC com seu logotipo impresso na moldura. Combine com cordões personalizados para montar um kit completo de identificação.",
+   "processes": [
+    "Impressão do logotipo na moldura"
+   ],
+   "options": [
+    "Horizontal / vertical",
+    "Opções de cores da moldura confirmadas na cotação"
+   ]
+  },
+  "pu-leather-id-card-holders": {
+   "name": "Porta-crachás de Couro Sintético PU",
+   "short": "Porta-crachás de couro sintético PU em cores de estoque, para uma apresentação mais formal de equipes e visitantes.",
+   "processes": [
+    "Produto de estoque"
+   ],
+   "options": [
+    "Cores de estoque confirmadas na cotação",
+    "Pode ser combinado com cordão"
+   ],
+   "premiumNote": "As versões em couro legítimo são cotadas conforme a especificação."
+  },
+  "custom-pu-leather-id-holders": {
+   "name": "Porta-crachás Personalizados de Couro Sintético PU",
+   "short": "Porta-crachás de couro sintético PU com seu logotipo impresso ou em baixo-relevo, para brindes corporativos, hotéis e eventos premium.",
+   "processes": [
+    "Impressão UV / digital",
+    "Gravação em baixo-relevo (confirmada na cotação)"
+   ],
+   "options": [
+    "Cor e disposição dos compartimentos para cartões confirmadas na cotação"
+   ],
+   "premiumNote": "As versões em couro legítimo são cotadas conforme a especificação."
+  },
+  "elastic-event-wristbands": {
+   "name": "Pulseiras Elásticas para Eventos",
+   "short": "Pulseiras de tecido elástico com marca estampada ou tecida e fecho deslizante seguro, para festivais, espaços de eventos e acesso VIP.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Tecelagem jacquard",
+    "Etiqueta tecida"
+   ],
+   "options": [
+    "Larguras de 13 / 15 / 20 / 25 mm",
+    "Tamanho único com ajuste elástico",
+    "Fecho deslizante tipo conta"
+   ]
+  },
+  "rfid-nfc-wristbands": {
+   "name": "Pulseiras RFID / NFC",
+   "short": "Pulseiras elásticas ou tecidas com chip RFID/NFC integrado para controle de acesso, pagamentos sem dinheiro em espécie e check-in.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Tecelagem jacquard",
+    "Encapsulamento do chip"
+   ],
+   "options": [
+    "Tipo de chip confirmado na cotação (por exemplo, da linha NTAG / MIFARE)",
+    "Numeração impressa ou código QR sob solicitação"
+   ],
+   "premiumNote": "As opções de chips premium são cotadas conforme a especificação. Informe seu sistema e os requisitos do chip."
+  },
+  "disposable-woven-wristbands": {
+   "name": "Pulseiras Descartáveis com Etiqueta Tecida",
+   "short": "Pulseiras econômicas de uso único com etiqueta tecida, para eventos de um dia, piscinas, parques e ações promocionais.",
+   "processes": [
+    "Etiqueta tecida",
+    "Impressão por transferência térmica"
+   ],
+   "options": [
+    "Fecho adesivo ou tipo conta, confirmado na cotação"
+   ]
+  },
+  "printed-luggage-straps": {
+   "name": "Cintas Personalizadas para Malas",
+   "short": "Cintas largas de fita estampada que facilitam a identificação imediata das malas, para marcas do setor de viagens, companhias aéreas e kits promocionais.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Serigrafia"
+   ],
+   "options": [
+    "Largura padrão de 50 mm (confirmada na cotação)",
+    "Fivela de engate rápido"
+   ]
+  },
+  "tsa-lock-luggage-straps": {
+   "name": "Cintas para Malas com Trava TSA",
+   "short": "Cintas personalizadas para malas com trava de combinação aceita pela TSA, para proteger a bagagem e divulgar sua marca.",
+   "processes": [
+    "Sublimação por transferência térmica"
+   ],
+   "options": [
+    "Largura de 50 mm, comprimento confirmado na cotação",
+    "Trava TSA com senha",
+    "Comprimento ajustável"
+   ]
+  },
+  "tsa-cross-luggage-straps": {
+   "name": "Cintas em X para Malas com Trava TSA",
+   "short": "Cintas duplas cruzadas com trava TSA para máxima firmeza na fixação de malas grandes.",
+   "processes": [
+    "Sublimação por transferência térmica"
+   ],
+   "options": [
+    "Configuração cruzada (X)",
+    "Trava TSA com senha"
+   ]
+  },
+  "combination-lock-luggage-straps": {
+   "name": "Cintas para Malas com Trava de Senha",
+   "short": "Cintas estampadas para malas com fivela e trava padrão de 3 dígitos.",
+   "processes": [
+    "Sublimação por transferência térmica"
+   ],
+   "options": [
+    "Trava com senha de 3 dígitos",
+    "Largura e comprimento confirmados na cotação"
+   ]
+  },
+  "crossbody-phone-lanyards": {
+   "name": "Alças Transversais para Celular",
+   "short": "Alças transversais ajustáveis com adaptador de fixação para levar o celular com as mãos livres, destinadas ao varejo, a eventos e a viagens.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Serigrafia"
+   ],
+   "options": [
+    "Comprimento ajustável",
+    "Adaptador de fixação para celular incluso",
+    "Componentes de metal ou plástico"
+   ],
+   "premiumNote": "As versões com alça de ombro larga em fita tecida e os kits com bolsinha são cotados conforme a especificação."
+  },
+  "flat-phone-straps": {
+   "name": "Alças de Fita Plana para Celular",
+   "short": "Alças simples de fita plana para celular, com marca estampada e adaptador de fixação.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Serigrafia"
+   ],
+   "options": [
+    "Regulagem simples ou dupla, confirmada na cotação"
+   ]
+  },
+  "adjustable-phone-straps": {
+   "name": "Alças Ajustáveis para Celular",
+   "short": "Alças para celular com comprimento ajustável, para uso no pescoço ou na transversal.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Tecelagem jacquard"
+   ],
+   "options": [
+    "Passador de regulagem",
+    "Opções de fivela destacável"
+   ],
+   "premiumNote": "As versões com alça de ombro larga em fita tecida são cotadas conforme a especificação."
+  },
+  "custom-camera-straps": {
+   "name": "Alças Personalizadas para Câmeras",
+   "short": "Alças de pescoço estampadas ou tecidas para câmeras, com conectores de engate rápido, para marcas de câmeras, estúdios e varejistas.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Tecelagem jacquard"
+   ],
+   "options": [
+    "Largura e acolchoamento confirmados na cotação",
+    "Fivelas de engate rápido"
+   ]
+  },
+  "custom-dog-collars": {
+   "name": "Coleiras Personalizadas para Cachorros",
+   "short": "Coleiras de poliéster para cachorros, estampadas com sua arte ou logotipo, nos tamanhos XS–L.",
+   "processes": [
+    "Sublimação por transferência térmica"
+   ],
+   "options": [
+    "Tamanhos XS / S / M / L",
+    "Fivela de abertura lateral e argola em D"
+   ]
+  },
+  "dog-collar-leash-sets": {
+   "name": "Kits de Coleira e Guia para Cachorros",
+   "short": "Kits de coleira e guia com estampas combinando, para marcas do segmento pet e ações no varejo.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Tecelagem jacquard"
+   ],
+   "options": [
+    "Mesma estampa na coleira e na guia",
+    "Kits com peitoral cotados conforme a especificação"
+   ],
+   "premiumNote": "Os kits com peitoral são cotados conforme a especificação."
+  },
+  "custom-printed-shoelaces": {
+   "name": "Cadarços Personalizados com Estampa",
+   "short": "Cadarços planos estampados com logotipos, degradês ou padrões, para marcas, equipes e ações promocionais.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Impressão digital"
+   ],
+   "options": [
+    "Comprimentos confirmados na cotação",
+    "Ponteiras de metal ou plástico"
+   ]
+  },
+  "custom-ribbons": {
+   "name": "Fitas Personalizadas",
+   "short": "Fitas decorativas estampadas e fitas de premiação com gancho, para cerimônias, embalagens e ações promocionais.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Serigrafia"
+   ],
+   "options": [
+    "Largura e comprimento confirmados na cotação",
+    "Fixação por gancho ou presilha"
+   ]
+  },
+  "webbing-belts": {
+   "name": "Cintos de Fita Personalizados",
+   "short": "Cintos de fita personalizados com marca estampada ou tecida e opções de fivela metálica.",
+   "processes": [
+    "Sublimação por transferência térmica",
+    "Tecelagem jacquard"
+   ],
+   "options": [
+    "Modelos de fivela confirmados na cotação"
+   ]
+  }
+ }
+}

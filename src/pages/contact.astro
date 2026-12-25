@@ -1,17 +1,4 @@
 ---
-import Base from '../layouts/Base.astro';
-import InquiryForm from '../components/InquiryForm.astro';
-import { SITE } from '../data/site.js';
+import ContactPage from '../components/ContactPage.astro';
 ---
-<Base title="Contact & Request a Quote" description="Request a factory quote for custom lanyards, wristbands and straps. Send product, quantity and delivery address — we reply with pricing, a free artwork mockup, and shipping to your address.">
-  <div class="wrap">
-    <div class="page-head">
-      <h1>Request a factory quote</h1>
-      <p>Send product + quantity + delivery address and we reply with one total price including shipping, plus a free artwork mockup. No setup fee on standard designs.</p>
-      <p style="margin-top:16px">Email: <a href={`mailto:${SITE.email}`}><b>{SITE.email}</b></a> · WhatsApp: <a href={SITE.whatsappLink} target="_blank" rel="noopener"><b>{SITE.whatsapp}</b></a> · Dongguan, China</p>
-    </div>
-    <section style="padding-top:34px;max-width:880px">
-      <InquiryForm />
-    </section>
-  </div>
-</Base>
+<ContactPage lang="en" />

@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductCard from './ProductCard.astro';
+import { PRODUCTS, fromPrice, money } from '../data/products.js';
+import { SITE } from '../data/site.js';
+import { dict, prefix, fill, localizeProduct } from '../i18n/index.js';
+const { p: base, lang = 'en' } = Astro.props;
+const t = dict(lang); const d = t.detail; const pre = prefix(lang);
+const p = localizeProduct(base, lang);
+const cat = t.categories[p.category];
+const from = fromPrice(p);
+const related = PRODUCTS.filter(x => x.category === p.category && x.slug !== p.slug).slice(0, 4);
+const images = [p.image, ...(p.gallery || [])];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: p.name,
+  description: p.short,
+  image: new URL(p.image, SITE.domain).href,
+  brand: { '@type': 'Brand', name: SITE.name },
+  category: cat.name,
+  ...(p.tiers ? {
+    offers: {
+      '@type': 'AggregateOffer',
+      priceCurrency: 'USD',
+      lowPrice: p.tiers[p.tiers.length - 1][1].toFixed(2),
+      highPrice: p.tiers[0][1].toFixed(2),
+      offerCount: p.tiers.length,
+      availability: 'https://schema.org/InStock',
+      description: fill(d.offerDesc, { price: money(p.tiers[0][1]), unit: t.units[p.unit], moq: p.tiers[0][0] }),
+    },
+  } : {}),
+};
+const desc = (from
+  ? fill(d.descFrom, { name: p.name, price: money(from), unit: t.units[p.unit], moq: p.tiers[0][0] })
+  : fill(d.descQuote, { name: p.name })) + ' ' + p.short;
+---
+<Base lang={lang} title={p.name} description={desc} image={p.image} jsonLd={jsonLd}>
+  <div class="wrap">
+    <p class="crumb"><a href={`${pre}/products/`}>{t.nav.products}</a> / <a href={`${pre}/products/?cat=${p.category}`}>{cat.name}</a> / {p.name}</p>
+    <div class="detail">
+      <div>
+        <div class="main-img"><img id="main-img" src={p.image} alt={p.name} /></div>
+        {images.length > 1 && (
+          <div class="thumbs">
+            {images.map((src, i) => (
+              <button class={i === 0 ? 'active' : ''} data-src={src} aria-label={fill(d.viewImage, { n: i + 1 })}>
+                <img src={src} alt={`${p.name} ${i + 1}`} loading="lazy" />
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+      <div>
+        <span class="cat" style="font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)">{cat.name}</span>
+        <h1>{p.name}</h1>
+        <p class="lead">{p.short}</p>
+        {from
+          ? <p class="from-line num">{d.from} <b>{money(from)}</b> / {t.units[p.unit]} <span style="color:var(--gray)">{fill(d.atPcs, { moq: p.tiers[0][0].toLocaleString() })}</span></p>
+          : <p class="from-line"><b style="font-size:24px">{d.priceOnRequest}</b></p>}
+        <p class="note" style="margin:0 0 20px">{d.exworksNote}</p>
+
+        {p.tiers && (
+          <table class="price-table num">
+            <thead><tr><th>{d.quantity}</th><th>{d.unitPrice}</th></tr></thead>
+            <tbody>{p.tiers.map(([q, price]) => <tr><td>{q.toLocaleString()}+ {d.pcs}</td><td class="price">{money(price)} / {t.units[p.unit]}</td></tr>)}</tbody>
+          </table>
+        )}
+        {p.premiumNote && <p class="note">{p.premiumNote}</p>}
+
+        <ul class="spec-list">
+          <li><b>{d.processes}</b><span>{p.processes.join(' · ')}</span></li>
+          <li><b>{d.options}</b><span>{p.options.join(' · ')}</span></li>
+          <li><b>{d.minOrder}</b><span>{p.tiers ? `${p.tiers[0][0].toLocaleString()} ${d.pcs}` : d.confirmedInQuote}</span></li>
+          <li><b>{d.artwork}</b><span>{d.artworkVal}</span></li>
+          <li><b>{d.specs}</b><span>{d.specsVal}</span></li>
+        </ul>
+
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a class="btn" href={`${pre}/contact/?product=${encodeURIComponent(base.name)}`}>{d.quoteThis}</a>
+          <a class="btn ghost" href={`${pre}/products/`}>{d.backCatalog}</a>
+        </div>
+      </div>
+    </div>
+
+    {related.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head" style="margin-bottom:22px"><h2 style="font-size:28px">{fill(d.moreIn, { cat: cat.name })}</h2></div>
+        <div class="grid">{related.map(r => <ProductCard p={r} lang={lang} />)}</div>
+      </section>
+    )}
+  </div>
+  <script>
+    const main = document.getElementById('main-img');
+    document.querySelectorAll('.thumbs button').forEach(b => b.addEventListener('click', () => {
+      main.src = b.dataset.src;
+      document.querySelectorAll('.thumbs button').forEach(x => x.classList.toggle('active', x === b));
+    }));
+  </script>
+</Base>

@@ -1,70 +1,68 @@
 ---
 import { SITE } from '../data/site.js';
 import { PRODUCTS } from '../data/products.js';
-const { preselect = '' } = Astro.props;
+import { dict, localizeProduct } from '../i18n/index.js';
+const { preselect = '', lang = 'en' } = Astro.props;
+const t = dict(lang);
+const f = t.form;
 ---
-<form class="form-card" id="inquiry-form" data-endpoint={SITE.inquiryEndpoint} novalidate>
+<form class="form-card" id="inquiry-form" data-endpoint={SITE.inquiryEndpoint} data-lang={lang}
+  data-err={f.errRequired} data-sending={f.sending} data-success={f.success} data-fail={f.fail} data-submit={f.submit} novalidate>
   <div class="form-grid">
     <div class="field">
-      <label for="f-product">Product <span class="req">*</span></label>
+      <label for="f-product">{f.product} <span class="req">*</span></label>
       <select id="f-product" name="product" required>
-        <option value="">Select a product…</option>
-        {PRODUCTS.map(p => <option value={p.name} selected={p.name === preselect}>{p.name}</option>)}
-        <option value="Other / not sure yet">Other / not sure yet</option>
+        <option value="">{f.selectProduct}</option>
+        {PRODUCTS.map(p => <option value={p.name} selected={p.name === preselect}>{localizeProduct(p, lang).name}</option>)}
+        <option value="Other / not sure yet">{f.other}</option>
       </select>
     </div>
     <div class="field">
-      <label for="f-qty">Quantity (pcs) <span class="req">*</span></label>
-      <input id="f-qty" name="quantity" type="number" min="1" inputmode="numeric" placeholder="e.g. 500" required />
+      <label for="f-qty">{f.quantity} <span class="req">*</span></label>
+      <input id="f-qty" name="quantity" type="number" min="1" inputmode="numeric" placeholder={f.quantityPh} required />
     </div>
     <div class="field">
-      <label for="f-process">Customization process</label>
+      <label for="f-process">{f.process}</label>
       <select id="f-process" name="process">
-        <option value="">Not sure — advise me</option>
-        <option>Heat-transfer sublimation</option>
-        <option>Silk screen printing</option>
-        <option>Jacquard weaving</option>
-        <option>Woven label</option>
-        <option>RFID / NFC chip</option>
-        <option>Other</option>
+        <option value="">{f.processAdvise}</option>
+        {f.processes.map((label, i) => <option value={['Heat-transfer sublimation','Silk screen printing','Jacquard weaving','Woven label','RFID / NFC chip','Other'][i]}>{label}</option>)}
       </select>
     </div>
     <div class="field">
-      <label for="f-country">Destination country <span class="req">*</span></label>
-      <input id="f-country" name="country" type="text" autocomplete="country-name" placeholder="e.g. United States" required />
+      <label for="f-country">{f.country} <span class="req">*</span></label>
+      <input id="f-country" name="country" type="text" autocomplete="country-name" placeholder={f.countryPh} required />
     </div>
     <div class="field">
-      <label for="f-city">City</label>
-      <input id="f-city" name="city" type="text" autocomplete="address-level2" placeholder="Delivery city" />
+      <label for="f-city">{f.city}</label>
+      <input id="f-city" name="city" type="text" autocomplete="address-level2" placeholder={f.cityPh} />
     </div>
     <div class="field">
-      <label for="f-postal">Postal code</label>
-      <input id="f-postal" name="postalCode" type="text" autocomplete="postal-code" placeholder="ZIP / postal code" />
+      <label for="f-postal">{f.postal}</label>
+      <input id="f-postal" name="postalCode" type="text" autocomplete="postal-code" placeholder={f.postalPh} />
     </div>
     <div class="field">
-      <label for="f-name">Your name <span class="req">*</span></label>
+      <label for="f-name">{f.name} <span class="req">*</span></label>
       <input id="f-name" name="name" type="text" autocomplete="name" required />
     </div>
     <div class="field">
-      <label for="f-contact">Email or WhatsApp <span class="req">*</span></label>
-      <input id="f-contact" name="contact" type="text" autocomplete="email" placeholder="you@company.com or +1 …" required />
+      <label for="f-contact">{f.contact} <span class="req">*</span></label>
+      <input id="f-contact" name="contact" type="text" autocomplete="email" placeholder={f.contactPh} required />
     </div>
     <div class="field full">
-      <label for="f-msg">Message</label>
-      <textarea id="f-msg" name="message" rows="4" placeholder="Size, colors, logo details, target date — anything that helps us quote accurately. Shipping is quoted from your delivery address, so the more complete it is, the more accurate the total."></textarea>
+      <label for="f-msg">{f.message}</label>
+      <textarea id="f-msg" name="message" rows="4" placeholder={f.messagePh}></textarea>
     </div>
     <div class="hp" aria-hidden="true">
       <label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
     </div>
   </div>
-  <button class="btn" type="submit" style="margin-top:20px">Request a Factory Quote</button>
-  <p class="note">Send product + quantity + delivery address and we reply with a total price including shipping. No setup fee on standard designs; free artwork mockup before production.</p>
+  <button class="btn" type="submit" style="margin-top:20px">{f.submit}</button>
+  <p class="note">{f.note}</p>
   <div class="form-msg" id="form-msg" role="status"></div>
 </form>
 <script>
   const form = document.getElementById('inquiry-form');
   const msg = document.getElementById('form-msg');
-  // Prefill product from ?product= when arriving from a product page.
   const q = new URLSearchParams(location.search).get('product');
   const sel = document.getElementById('f-product');
   if (q && sel && [...sel.options].some(o => o.value === q)) sel.value = q;
@@ -73,30 +71,30 @@ const { preselect = '' } = Astro.props;
     e.preventDefault();
     msg.className = 'form-msg'; msg.textContent = '';
     const data = Object.fromEntries(new FormData(form).entries());
-    if (data.website) return; // honeypot
+    if (data.website) return;
     const missing = ['product', 'quantity', 'country', 'name', 'contact'].filter(k => !String(data[k] || '').trim());
     if (missing.length) {
       msg.className = 'form-msg err';
-      msg.textContent = 'Please complete the required fields: product, quantity, destination country, your name, and email or WhatsApp.';
+      msg.textContent = form.dataset.err;
       return;
     }
     const btn = form.querySelector('button[type=submit]');
-    btn.disabled = true; btn.textContent = 'Sending…';
+    btn.disabled = true; btn.textContent = form.dataset.sending;
     try {
       const res = await fetch(form.dataset.endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...data, source: location.href, submittedAt: new Date().toISOString() }),
+        body: JSON.stringify({ ...data, lang: form.dataset.lang, source: location.href, submittedAt: new Date().toISOString() }),
       });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       msg.className = 'form-msg ok';
-      msg.textContent = 'Thank you — your inquiry has been sent. We will reply with pricing and a shipping quote for your address.';
+      msg.textContent = form.dataset.success;
       form.reset();
     } catch {
       msg.className = 'form-msg err';
-      msg.textContent = 'Sending failed. Please try again in a moment, or contact us directly by email or WhatsApp.';
+      msg.textContent = form.dataset.fail;
     } finally {
-      btn.disabled = false; btn.textContent = 'Request a Factory Quote';
+      btn.disabled = false; btn.textContent = form.dataset.submit;
     }
   });
 </script>

@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import InquiryForm from './InquiryForm.astro';
+import { SITE } from '../data/site.js';
+import { dict } from '../i18n/index.js';
+const { lang = 'en' } = Astro.props;
+const t = dict(lang);
+---
+<Base lang={lang} title={t.meta.contactTitle} description={t.meta.contactDesc}>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>{t.contact.h1}</h1>
+      <p>{t.contact.intro}</p>
+      <p style="margin-top:16px">Email: <a href={`mailto:${SITE.email}`}><b>{SITE.email}</b></a> · WhatsApp: <a href={SITE.whatsappLink} target="_blank" rel="noopener"><b>{SITE.whatsapp}</b></a> · Dongguan, China</p>
+    </div>
+    <section style="padding-top:34px;max-width:880px">
+      <InquiryForm lang={lang} />
+    </section>
+  </div>
+</Base>

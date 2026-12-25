@@ -1,20 +1,27 @@
 ---
-import { CATEGORIES } from '../data/site.js';
 import { fromPrice, money } from '../data/products.js';
-const { p } = Astro.props;
-const cat = CATEGORIES.find(c => c.id === p.category);
+import { dict, prefix, fill, localizeProduct } from '../i18n/index.js';
+const { p: base, lang = 'en' } = Astro.props;
+const t = dict(lang);
+const p = localizeProduct(base, lang);
+const cat = t.categories[p.category];
 const from = fromPrice(p);
 const moq = p.tiers ? p.tiers[0][0] : null;
+const href = `${prefix(lang)}/products/${p.slug}/`;
 ---
 <article class="pcard" data-cat={p.category}>
-  <a class="ph" href={`/products/${p.slug}/`}><img src={p.image} alt={p.name} loading="lazy" /></a>
+  <a class="ph" href={href}><img src={p.image} alt={p.name} loading="lazy" /></a>
   <div class="bd">
-    <span class="cat">{cat.name.replace('Custom ', '')}</span>
-    <h3><a href={`/products/${p.slug}/`}>{p.name}</a></h3>
+    <span class="cat">{cat.short}</span>
+    <h3><a href={href}>{p.name}</a></h3>
     <div class="from num">
       {from
-        ? <><small>From</small><b>{money(from)}</b> / {p.unit}<small>at {moq.toLocaleString()}+ pcs · ex-works</small></>
-        : <><b style="font-size:17px">Price on request</b><small>Quoted by specification · ex-works</small></>}
+        ? <><small>{t.card.from}</small><b>{money(from)}</b> / {t.units[p.unit]}<small>{fill(t.card.atPcs, { moq: moq.toLocaleString() })}</small></>
+        : <><b style="font-size:17px">{t.card.priceOnRequest}</b><small>{t.card.quotedBySpec}</small></>}
+    </div>
+    <div class="card-actions">
+      <a class="btn small ghost" href={href}>{t.card.viewDetails}</a>
+      <a class="btn small" href={`${prefix(lang)}/contact/?product=${encodeURIComponent(base.name)}`}>{t.card.getQuote}</a>
     </div>
   </div>
 </article>

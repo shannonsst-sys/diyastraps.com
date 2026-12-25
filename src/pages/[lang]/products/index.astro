@@ -1,0 +1,9 @@
+---
+import ProductsIndex from '../../../components/ProductsIndex.astro';
+import { LOCALIZED_LANGS } from '../../../i18n/index.js';
+export function getStaticPaths() {
+  return LOCALIZED_LANGS.map(lang => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+---
+<ProductsIndex lang={lang} />

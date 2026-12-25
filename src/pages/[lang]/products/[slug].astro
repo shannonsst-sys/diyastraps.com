@@ -1,0 +1,11 @@
+---
+import ProductDetail from '../../../components/ProductDetail.astro';
+import { PRODUCTS } from '../../../data/products.js';
+import { LOCALIZED_LANGS } from '../../../i18n/index.js';
+export function getStaticPaths() {
+  return LOCALIZED_LANGS.flatMap(lang => PRODUCTS.map(p => ({ params: { lang, slug: p.slug }, props: { p } })));
+}
+const { lang } = Astro.params;
+const { p } = Astro.props;
+---
+<ProductDetail p={p} lang={lang} />

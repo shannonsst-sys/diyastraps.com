@@ -1,20 +1,29 @@
 ---
 import '../styles/global.css';
 import { SITE, CATEGORIES } from '../data/site.js';
+import { dict, prefix, LANGS, LOCALIZED_LANGS, isRtl } from '../i18n/index.js';
 import { getCollection } from 'astro:content';
 const latestPosts = (await getCollection('blog')).sort((a, b) => b.data.date - a.data.date).slice(0, 3);
-const { title, description, image = '/images/hero-premium.jpg', jsonLd = null } = Astro.props;
+const { title, description, image = '/images/hero-premium.jpg', jsonLd = null, lang = 'en', localized = true } = Astro.props;
+const t = dict(lang);
+const pre = prefix(lang);
 const canonical = new URL(Astro.url.pathname, SITE.domain).href;
-const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom Lanyards, Wristbands & Straps Wholesale`;
+const fullTitle = title ? `${title} | ${SITE.name}` : t.meta.defaultTitle;
+// Path without language prefix, for hreflang + language switcher.
+const basePath = Astro.url.pathname.replace(new RegExp(`^/(${LOCALIZED_LANGS.join('|')})(?=/|$)`), '') || '/';
+const altHref = (code) => new URL((code === 'en' ? '' : `/${code}`) + basePath, SITE.domain).href;
+const curLang = LANGS.find(l => l.code === lang);
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang} dir={isRtl(lang) ? 'rtl' : 'ltr'}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  {localized && LANGS.map(l => <link rel="alternate" hreflang={l.code} href={altHref(l.code)} />)}
+  {localized && <link rel="alternate" hreflang="x-default" href={altHref('en')} />}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content={SITE.name} />
   <meta property="og:title" content={fullTitle} />
@@ -31,17 +40,23 @@ const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom L
 <body>
   <header class="site">
     <div class="wrap nav">
-      <a class="logo" href="/">Diya <span>Custom Straps</span></a>
-      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <a class="logo" href={`${pre}/`}>Diya <span>Custom Straps</span></a>
+      <button class="burger" id="burger" aria-label={t.nav.menu}>☰</button>
       <nav id="mainnav">
-        <a href="/products/">Products</a>
-        <a href="/products/?cat=lanyards">Lanyards</a>
-        <a href="/products/?cat=wristbands">Wristbands</a>
-        <a href="/products/?cat=luggage">Luggage Straps</a>
-        <a href="/blog/">Blog</a>
-        <a href="/contact/">Contact</a>
+        <a href={`${pre}/products/`}>{t.nav.products}</a>
+        <a href={`${pre}/products/?cat=lanyards`}>{t.nav.lanyards}</a>
+        <a href={`${pre}/products/?cat=wristbands`}>{t.nav.wristbands}</a>
+        <a href={`${pre}/products/?cat=luggage`}>{t.nav.luggage}</a>
+        <a href="/blog/">{t.nav.blog}</a>
+        <a href={`${pre}/contact/`}>{t.nav.contact}</a>
       </nav>
-      <a class="btn" href="/contact/">Request a Quote</a>
+      <details class="lang-switch">
+        <summary>{curLang.label} ▾</summary>
+        <div class="lang-menu">
+          {LANGS.map(l => <a href={localized ? (l.code === 'en' ? '' : `/${l.code}`) + basePath : (l.code === 'en' ? '/' : `/${l.code}/`)} hreflang={l.code} class={l.code === lang ? 'active' : ''}>{l.label}</a>)}
+        </div>
+      </details>
+      <a class="btn" href={`${pre}/contact/`}>{t.nav.quote}</a>
     </div>
   </header>
   <main><slot /></main>
@@ -50,35 +65,42 @@ const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom L
       <div class="foot-grid">
         <div>
           <h4>Diya Custom Straps</h4>
-          <p style="max-width:380px;font-size:15px">Custom lanyards, event wristbands, luggage straps and phone lanyards, manufactured to order in Dongguan, China. Wholesale &amp; OEM from 100 pieces.</p>
+          <p style="max-width:380px;font-size:15px">{t.footer.about}</p>
           <p style="margin-top:14px;font-size:15px">Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a><br />WhatsApp: <a href={SITE.whatsappLink} target="_blank" rel="noopener">{SITE.whatsapp}</a></p>
         </div>
         <div>
-          <h4>Products</h4>
-          {CATEGORIES.map(c => <a href={`/products/?cat=${c.id}`}>{c.name}</a>)}
+          <h4>{t.footer.products}</h4>
+          {CATEGORIES.map(c => <a href={`${pre}/products/?cat=${c.id}`}>{t.categories[c.id].name}</a>)}
         </div>
         <div>
-          <h4>Ordering</h4>
-          <a href="/products/">All products &amp; pricing</a>
-          <a href="/contact/">Request a factory quote</a>
-          <a href="/#process">How custom orders work</a>
-          <a href="/#faq">FAQ</a>
+          <h4>{t.footer.ordering}</h4>
+          <a href={`${pre}/products/`}>{t.footer.allProducts}</a>
+          <a href={`${pre}/contact/`}>{t.footer.requestQuote}</a>
+          <a href={`${pre}/#process`}>{t.footer.howItWorks}</a>
+          <a href={`${pre}/#faq`}>FAQ</a>
         </div>
         <div>
-          <h4>Buying Guides</h4>
+          <h4>{t.footer.guides}</h4>
           {latestPosts.map(p => <a href={`/blog/${p.id}/`}>{p.data.title}</a>)}
-          <a href="/blog/">All guides →</a>
+          <a href="/blog/">{t.footer.allGuides}</a>
         </div>
       </div>
       <div class="foot-bottom">
         <span>© {new Date().getFullYear()} Diya Custom Straps · Dongguan, China</span>
-        <span>Prices are ex-works USD. Shipping is quoted by destination address.</span>
+        <span>{t.footer.pricesNote}</span>
       </div>
     </div>
   </footer>
+  <a class="wa-float" href={SITE.whatsappLink} target="_blank" rel="noopener" aria-label={t.card.whatsapp} title={t.card.whatsapp}>
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.6 28l6.3-1.6c1.5.8 3.3 1.3 5.1 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.7 1 1-3.6-.2-.4c-1-1.5-1.5-3.2-1.5-5C6.7 9.8 10.9 5.7 16 5.7s9.3 4.1 9.3 9.2-4.2 9.8-9.3 9.8zm5.1-7.3c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-4-5.4-4.7-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.3-.7.3-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
   <script>
     document.getElementById('burger')?.addEventListener('click', () =>
       document.getElementById('mainnav')?.classList.toggle('open'));
+    document.addEventListener('click', (e) => {
+      const d = document.querySelector('.lang-switch');
+      if (d && d.open && !d.contains(e.target)) d.open = false;
+    });
   </script>
 </body>
 </html>

@@ -26,7 +26,7 @@ const jsonLd = {
   mainEntityOfPage: new URL(`/blog/${post.id}/`, SITE.domain).href,
 };
 ---
-<Base title={post.data.title} description={post.data.description} jsonLd={jsonLd}>
+<Base localized={false} title={post.data.title} description={post.data.description} jsonLd={jsonLd}>
   <article class="wrap">
     <nav class="crumb"><a href="/">Home</a> / <a href="/blog/">Buying Guides</a> / {post.data.category}</nav>
     <header class="article-head">
