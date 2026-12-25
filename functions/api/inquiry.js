@@ -1,12 +1,13 @@
 // Cloudflare Pages Function: POST /api/inquiry
-// Receives the inquiry form JSON and emails it to sales@diyastraps.com
-// via FormSubmit's AJAX endpoint (one-time activation click in the sales
-// inbox is required before the first delivery). Set INQUIRY_WEBHOOK_URL
-// in Pages environment variables to override with another relay later.
+// Emails the inquiry to sales@diyastraps.com via FormSubmit's AJAX endpoint.
+// FormSubmit can take ~60s to respond, so delivery runs in ctx.waitUntil
+// (with one retry) and the form gets an immediate acceptance response.
+// One-time activation click in the sales inbox is required before the
+// first delivery. Set INQUIRY_WEBHOOK_URL in Pages env vars to override.
 
 const INBOX = 'sales@diyastraps.com';
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, ctx }) {
   let data;
   try {
     data = await request.json();
@@ -19,17 +20,20 @@ export async function onRequestPost({ request, env }) {
   if (missing.length) return json({ ok: false, error: 'missing: ' + missing.join(',') }, 422);
 
   const payload = { ...data, receivedAt: new Date().toISOString() };
+  ctx.waitUntil(deliver(payload, env).catch((e) => console.error('inquiry delivery failed', e)));
+  return json({ ok: true });
+}
 
+async function deliver(data, env) {
   if (env.INQUIRY_WEBHOOK_URL) {
     const res = await fetch(env.INQUIRY_WEBHOOK_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
+      body: JSON.stringify(data),
     });
-    if (!res.ok) return json({ ok: false, error: 'forward failed: ' + res.status }, 502);
-    return json({ ok: true });
+    if (!res.ok) throw new Error('webhook ' + res.status);
+    return;
   }
-
   const subject = `[Diya Inquiry] ${data.product} x ${data.quantity} — ${data.country}${data.lang && data.lang !== 'en' ? ' (' + data.lang + ')' : ''}`;
   const fields = {
     _subject: subject,
@@ -46,19 +50,26 @@ export async function onRequestPost({ request, env }) {
     Message: data.message || '-',
     Language: data.lang || 'en',
     Source: data.source || '-',
-    'Received at': payload.receivedAt,
+    'Received at': data.receivedAt,
   };
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(data.contact).trim())) {
     fields._replyto = String(data.contact).trim();
   }
-  const res = await fetch(`https://formsubmit.co/ajax/${INBOX}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-    body: JSON.stringify(fields),
-  });
-  const body = await res.text().catch(() => '');
-  if (!res.ok) return json({ ok: false, error: 'mail relay failed: ' + res.status, detail: body.slice(0, 200) }, 502);
-  return json({ ok: true });
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${INBOX}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(fields),
+      });
+      const text = await res.text().catch(() => '');
+      console.log('formsubmit attempt', attempt, res.status, text.slice(0, 200));
+      if (res.ok) return;
+    } catch (e) {
+      console.error('formsubmit attempt', attempt, 'error', e);
+    }
+  }
+  throw new Error('formsubmit delivery failed after retries');
 }
 
 function json(body, status = 200) {
