@@ -1,6 +1,8 @@
 ---
 import '../styles/global.css';
 import { SITE, CATEGORIES } from '../data/site.js';
+import { getCollection } from 'astro:content';
+const latestPosts = (await getCollection('blog')).sort((a, b) => b.data.date - a.data.date).slice(0, 3);
 const { title, description, image = '/images/hero-premium.jpg', jsonLd = null } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.domain).href;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom Lanyards, Wristbands & Straps Wholesale`;
@@ -36,6 +38,7 @@ const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom L
         <a href="/products/?cat=lanyards">Lanyards</a>
         <a href="/products/?cat=wristbands">Wristbands</a>
         <a href="/products/?cat=luggage">Luggage Straps</a>
+        <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
       </nav>
       <a class="btn" href="/contact/">Request a Quote</a>
@@ -60,6 +63,11 @@ const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Custom L
           <a href="/contact/">Request a factory quote</a>
           <a href="/#process">How custom orders work</a>
           <a href="/#faq">FAQ</a>
+        </div>
+        <div>
+          <h4>Buying Guides</h4>
+          {latestPosts.map(p => <a href={`/blog/${p.id}/`}>{p.data.title}</a>)}
+          <a href="/blog/">All guides →</a>
         </div>
       </div>
       <div class="foot-bottom">

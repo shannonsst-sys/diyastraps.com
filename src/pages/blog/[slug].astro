@@ -1,0 +1,57 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import { getCollection, render } from 'astro:content';
+import { PRODUCTS } from '../../data/products.js';
+import { SITE } from '../../data/site.js';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map(p => ({ params: { slug: p.id }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const related = post.data.related.map(s => PRODUCTS.find(p => p.slug === s)).filter(Boolean);
+const dateStr = post.data.date.toISOString().slice(0, 10);
+const fmt = post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: dateStr,
+  dateModified: dateStr,
+  author: { '@type': 'Organization', name: SITE.name },
+  publisher: { '@type': 'Organization', name: SITE.name },
+  mainEntityOfPage: new URL(`/blog/${post.id}/`, SITE.domain).href,
+};
+---
+<Base title={post.data.title} description={post.data.description} jsonLd={jsonLd}>
+  <article class="wrap">
+    <nav class="crumb"><a href="/">Home</a> / <a href="/blog/">Buying Guides</a> / {post.data.category}</nav>
+    <header class="article-head">
+      <span class="cat">{post.data.category}</span>
+      <h1>{post.data.title}</h1>
+      <p class="ameta">By Diya Custom Straps · <time datetime={dateStr}>{fmt}</time></p>
+    </header>
+    <div class="prose">
+      <Content />
+    </div>
+    <div class="article-cta">
+      <h2>Get a factory quote for your design</h2>
+      <p>Send your product, quantity and delivery address. We reply with tier pricing, a free artwork mockup, and shipping quoted to your address — from 100 pieces, no setup fee on standard designs.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a class="btn" href="/contact/">Request a Factory Quote</a>
+        <a class="btn ghost" href={SITE.whatsappLink} target="_blank" rel="noopener">WhatsApp {SITE.whatsapp}</a>
+      </div>
+    </div>
+    {related.length > 0 && (
+      <section style="padding:8px 0 72px">
+        <div class="sec-head" style="margin-bottom:24px"><h2 style="font-size:28px">Related products</h2></div>
+        <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
+          {related.map(p => <ProductCard p={p} />)}
+        </div>
+      </section>
+    )}
+  </article>
+</Base>

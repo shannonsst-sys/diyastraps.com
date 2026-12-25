@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog')).sort((a, b) => b.data.date - a.data.date);
+const fmt = d => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title="Buying Guides" description="Wholesale buying guides for custom lanyards, event wristbands, luggage straps and phone lanyards — materials, printing, MOQs and factory pricing explained.">
+  <div class="wrap page-head">
+    <h1>Buying Guides</h1>
+    <p>Practical guides for wholesale and OEM buyers: how custom lanyards, wristbands and straps are made, what to specify, and what they cost at factory-direct pricing.</p>
+  </div>
+  <section style="padding-top:36px">
+    <div class="wrap">
+      <div class="blog-grid">
+        {posts.map(p => (
+          <article class="bcard">
+            <span class="cat">{p.data.category}</span>
+            <h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
+            <p>{p.data.description}</p>
+            <div class="bmeta"><time datetime={p.data.date.toISOString().slice(0, 10)}>{fmt(p.data.date)}</time><a class="go" href={`/blog/${p.id}/`}>Read guide →</a></div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
