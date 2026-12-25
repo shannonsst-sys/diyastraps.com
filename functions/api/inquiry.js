@@ -7,7 +7,7 @@
 
 const INBOX = 'sales@diyastraps.com';
 
-export async function onRequestPost({ request, env, ctx }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   let data;
   try {
     data = await request.json();
@@ -20,7 +20,7 @@ export async function onRequestPost({ request, env, ctx }) {
   if (missing.length) return json({ ok: false, error: 'missing: ' + missing.join(',') }, 422);
 
   const payload = { ...data, receivedAt: new Date().toISOString() };
-  ctx.waitUntil(deliver(payload, env).catch((e) => console.error('inquiry delivery failed', e)));
+  waitUntil(deliver(payload, env).catch((e) => console.error('inquiry delivery failed', e)));
   return json({ ok: true });
 }
 
