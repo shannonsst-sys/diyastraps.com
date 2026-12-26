@@ -1,571 +1,701 @@
 {
- "card": {
-  "atPcs": "dès {moq} pièces · départ usine",
-  "from": "À partir de",
-  "priceOnRequest": "Prix sur demande",
-  "quotedBySpec": "Sur devis selon les spécifications · départ usine",
-  "viewDetails": "Voir les détails",
-  "getQuote": "Demander un devis",
-  "whatsapp": "Discuter sur WhatsApp"
- },
- "categories": {
-  "lanyards": {
-   "blurb": "Personnalisez vos tours de cou pour les badges du personnel, les badges de congrès et les pass événementiels.",
-   "name": "Tours de cou personnalisés",
-   "short": "Tours de cou"
+  "card": {
+    "atPcs": "dès {moq} pièces · départ usine",
+    "from": "À partir de",
+    "priceOnRequest": "Prix sur demande",
+    "quotedBySpec": "Sur devis selon les spécifications · départ usine",
+    "viewDetails": "Voir les détails",
+    "getQuote": "Demander un devis",
+    "whatsapp": "Discuter sur WhatsApp"
   },
-  "luggage": {
-   "blurb": "Aidez vos clients à repérer leurs bagages grâce à des sangles à votre marque, destinées aux programmes de voyage, à la vente au détail et aux kits promotionnels.",
-   "name": "Sangles de bagage personnalisées",
-   "short": "Sangles de bagage"
+  "categories": {
+    "lanyards": {
+      "blurb": "Personnalisez vos tours de cou pour les badges du personnel, les badges de congrès et les pass événementiels.",
+      "name": "Tours de cou personnalisés",
+      "short": "Tours de cou"
+    },
+    "luggage": {
+      "blurb": "Aidez vos clients à repérer leurs bagages grâce à des sangles à votre marque, destinées aux programmes de voyage, à la vente au détail et aux kits promotionnels.",
+      "name": "Sangles de bagage personnalisées",
+      "short": "Sangles de bagage"
+    },
+    "more": {
+      "blurb": "Sangles pour appareils photo, colliers et laisses pour chiens, lacets, rubans et ceintures en sangle, fabriqués sur commande.",
+      "name": "Autres sangles et accessoires personnalisés",
+      "short": "Autres sangles"
+    },
+    "phone": {
+      "blurb": "Gardez votre téléphone à portée de main avec des cordons à votre marque, à vendre en boutique, à distribuer lors d’événements ou à offrir.",
+      "name": "Cordons de téléphone personnalisés",
+      "short": "Cordons de téléphone"
+    },
+    "wristbands": {
+      "blurb": "Créez des bracelets personnalisés pour contrôler les entrées, identifier les invités et promouvoir vos événements.",
+      "name": "Bracelets événementiels personnalisés",
+      "short": "Bracelets événementiels"
+    }
   },
-  "more": {
-   "blurb": "Sangles pour appareils photo, colliers et laisses pour chiens, lacets, rubans et ceintures en sangle, fabriqués sur commande.",
-   "name": "Autres sangles et accessoires personnalisés",
-   "short": "Autres sangles"
+  "contact": {
+    "h1": "Demandez un devis direct usine",
+    "intro": "Indiquez le produit, la quantité et l’adresse de livraison. Nous vous répondons avec un prix total, livraison comprise, et une maquette gratuite. Aucun frais de mise en production pour les modèles standard."
   },
-  "phone": {
-   "blurb": "Gardez votre téléphone à portée de main avec des cordons à votre marque, à vendre en boutique, à distribuer lors d’événements ou à offrir.",
-   "name": "Cordons de téléphone personnalisés",
-   "short": "Cordons de téléphone"
+  "detail": {
+    "artwork": "Visuel",
+    "artworkVal": "Maquette gratuite avant fabrication ; aucun frais de mise en production pour les modèles standard",
+    "atPcs": "dès {moq} pièces",
+    "backCatalog": "Retour au catalogue",
+    "confirmedInQuote": "Confirmé dans le devis",
+    "descFrom": "{name} en gros dès {price}/{unit} à partir de {moq} pièces.",
+    "descQuote": "{name} — prix direct usine.",
+    "exworksNote": "Prix départ usine. Les frais de livraison sont calculés selon l’adresse de destination. Indiquez le pays, la ville et le code postal dans votre demande pour obtenir un prix total.",
+    "from": "À partir de",
+    "minOrder": "Commande minimale",
+    "moreIn": "Autres produits — {cat}",
+    "offerDesc": "Tarifs de gros dégressifs départ usine dès {price}/{unit} à partir de {moq} pièces. Frais de livraison sur devis selon l’adresse de destination.",
+    "options": "Options",
+    "pcs": "pcs",
+    "priceOnRequest": "Prix sur demande",
+    "processes": "Techniques de personnalisation",
+    "quantity": "Quantité",
+    "quoteThis": "Demander un devis pour ce produit",
+    "specs": "Spécifications",
+    "specsVal": "Dimensions exactes, matière et accessoires de fixation confirmés dans le devis",
+    "unitPrice": "Prix unitaire (départ usine)",
+    "viewImage": "Voir l’image {n}"
   },
-  "wristbands": {
-   "blurb": "Créez des bracelets personnalisés pour contrôler les entrées, identifier les invités et promouvoir vos événements.",
-   "name": "Bracelets événementiels personnalisés",
-   "short": "Bracelets événementiels"
+  "footer": {
+    "about": "Tours de cou, bracelets événementiels, sangles de bagage et cordons de téléphone personnalisés, fabriqués sur commande à Dongguan, en Chine. Vente en gros et OEM dès 100 pièces.",
+    "allGuides": "Tous les guides →",
+    "allProducts": "Tous les produits et tarifs",
+    "guides": "Guides d’achat",
+    "howItWorks": "Comment passer une commande personnalisée",
+    "ordering": "Commander",
+    "pricesNote": "Prix en USD, départ usine. Frais de livraison sur devis selon l’adresse de destination.",
+    "products": "Produits",
+    "requestQuote": "Demander un devis direct usine"
+  },
+  "form": {
+    "city": "Ville",
+    "cityPh": "Ville de livraison",
+    "contact": "E-mail ou WhatsApp",
+    "contactPh": "vous@entreprise.com ou +1 …",
+    "country": "Pays de destination",
+    "countryPh": "Ex. : France",
+    "errRequired": "Veuillez renseigner les champs obligatoires : produit, quantité, pays de destination, votre nom et votre e-mail ou numéro WhatsApp.",
+    "fail": "Échec de l’envoi. Réessayez dans un instant ou contactez-nous directement par e-mail ou WhatsApp.",
+    "message": "Message",
+    "messagePh": "Dimensions, couleurs, détails du logo, date souhaitée : indiquez tout ce qui peut nous aider à établir un devis précis. Plus votre adresse de livraison est complète, plus le prix total sera précis.",
+    "name": "Votre nom",
+    "note": "Indiquez le produit, la quantité et l’adresse de livraison. Nous vous répondons avec un prix total, livraison comprise. Maquette gratuite avant fabrication et aucun frais de mise en production pour les modèles standard.",
+    "other": "Autre / je ne sais pas encore",
+    "postal": "Code postal",
+    "postalPh": "Code postal",
+    "process": "Technique de personnalisation",
+    "processAdvise": "Je ne sais pas — conseillez-moi",
+    "processes": [
+      "Sublimation par transfert thermique",
+      "Sérigraphie",
+      "Tissage jacquard",
+      "Étiquette tissée",
+      "Puce RFID / NFC",
+      "Autre"
+    ],
+    "product": "Produit",
+    "quantity": "Quantité (pcs)",
+    "quantityPh": "Ex. : 500",
+    "selectProduct": "Sélectionnez un produit…",
+    "sending": "Envoi en cours…",
+    "submit": "Demander un devis direct usine",
+    "success": "Merci, votre demande a bien été envoyée. Nous vous communiquerons les prix et les frais de livraison à votre adresse."
+  },
+  "home": {
+    "allGuides": "Tous les guides d’achat →",
+    "catalogEyebrow": "Catalogue",
+    "catalogH2": "Produits les plus demandés et prix de départ",
+    "catalogP": "Prix unitaires en USD, départ usine. Frais de livraison sur devis selon l’adresse de destination.",
+    "craftEyebrow": "Savoir-faire et qualité",
+    "craftH2": "Quatre techniques de personnalisation",
+    "craftP": "Vous hésitez sur la technique adaptée à votre visuel ? Envoyez-le-nous : nous vous conseillerons lors de la préparation de votre maquette gratuite.",
+    "crafts": [
+      [
+        "Sublimation par transfert thermique",
+        "Impression en couleur de qualité photo sur toute la surface. Idéale pour les dégradés, les motifs et les logos détaillés."
+      ],
+      [
+        "Sérigraphie",
+        "Des logos nets, en une ou plusieurs couleurs, avec le rendu classique des objets promotionnels."
+      ],
+      [
+        "Tissage jacquard",
+        "Votre logo est tissé directement dans la sangle : c’est l’option haut de gamme la plus durable."
+      ],
+      [
+        "Étiquettes tissées et puces",
+        "Personnalisation des bracelets avec une étiquette tissée et, en option, des puces RFID/NFC pour le contrôle d’accès et le paiement sans espèces."
+      ]
+    ],
+    "ctaMockup": "Demander une maquette gratuite",
+    "ctaQuote": "Demander un devis direct usine",
+    "eyebrow": "Vente en gros et OEM · Dongguan, Chine",
+    "faqEyebrow": "FAQ",
+    "faqH2": "Les premières questions des acheteurs",
+    "faqs": [
+      [
+        "Quelle est la quantité minimale de commande ?",
+        "La plupart des produits sont disponibles dès 100 pièces (300 pour les bracelets événementiels élastiques). Si vous souhaitez plusieurs visuels, demandez-nous comment ce minimum s’applique à votre commande."
+      ],
+      [
+        "Facturez-vous des frais de mise en production ?",
+        "Les modèles standard ne donnent lieu à aucuns frais de mise en production. Pour les modèles hors standard, nous indiquons les éventuels frais dans votre devis avant tout engagement."
+      ],
+      [
+        "Puis-je voir le rendu de mon visuel avant la fabrication ?",
+        "Oui. Nous vous soumettons une maquette gratuite pour validation avant de lancer la fabrication. Les conditions relatives aux échantillons physiques sont précisées dans le devis."
+      ],
+      [
+        "Puis-je commander directement sans passer par Alibaba ?",
+        "Oui. Contactez notre équipe pour obtenir un devis de gros ou OEM directement auprès de notre usine de Dongguan : vous retrouvez les mêmes produits, échangez sans intermédiaire et pouvez consulter les tarifs sur ce site."
+      ],
+      [
+        "Comment calculez-vous les frais de livraison ?",
+        "Les prix affichés sont départ usine. Indiquez votre adresse de livraison (pays, ville et code postal) dans votre demande. Nous calculons les frais pour cette destination et vous communiquons un seul prix total."
+      ],
+      [
+        "Quels fichiers faut-il fournir pour mon visuel ?",
+        "Les fichiers vectoriels (AI, EPS, PDF, SVG) offrent le rendu le plus net. Les fichiers PNG haute résolution conviennent aussi. Envoyez-nous les fichiers dont vous disposez : nous vous conseillerons lors de la préparation de la maquette."
+      ]
+    ],
+    "guidesEyebrow": "Guides d’achat",
+    "guidesH2": "À lire avant de commander",
+    "guidesP": "Matières, techniques d’impression, quantités minimales et prix usine : des guides pour les acheteurs en gros qui comparent les fournisseurs.",
+    "h1": "Tours de cou, bracelets et sangles personnalisés — en direct de notre usine de Dongguan",
+    "heroAlt": "Tours de cou personnalisés, bracelets événementiels et sangle de bagage TSA",
+    "linesEyebrow": "Gammes de produits",
+    "linesH2": "Quatre gammes principales, fabriquées sur commande",
+    "linesP": "Chaque produit est personnalisé avec votre logo, vos couleurs et les accessoires de fixation de votre choix. Les tarifs dégressifs sont affichés sur chaque fiche produit : inutile de demander une grille tarifaire.",
+    "pcs": "pcs",
+    "point1a": "Aucun frais de mise en production",
+    "point1b": "pour les modèles standard",
+    "point2a": "Maquette gratuite",
+    "point2b": "avant fabrication",
+    "point3": "Contrôle qualité avant expédition",
+    "pricingEyebrow": "Tarifs transparents",
+    "pricingH2": "Tarifs dégressifs affichés, sans frais cachés",
+    "pricingP": "Voici deux exemples tirés du catalogue. Chaque fiche produit affiche les mêmes paliers de 100 / 500 / 1,000 pièces. Le prix final est confirmé dans le devis selon le visuel et les spécifications.",
+    "processEyebrow": "Commander",
+    "processH2": "Les étapes d’une commande personnalisée",
+    "qc": [
+      "Vérification du positionnement du visuel et du repérage de l’impression par rapport à la maquette approuvée",
+      "Comparaison des couleurs avec le visuel validé",
+      "Vérification du fonctionnement des mousquetons, boucles, attaches de sécurité et verrous",
+      "Inspection des coutures et des bords des sangles",
+      "Comptage des pièces et vérification de l’emballage avant fermeture des cartons",
+      "Contrôle par sondage de la lisibilité des puces sur les commandes RFID/NFC"
+    ],
+    "qcH3": "Contrôles qualité avant expédition",
+    "quantity": "Quantité",
+    "quoteEyebrow": "Obtenir un devis",
+    "quoteH2": "Indiquez le produit, la quantité et l’adresse : recevez un prix total",
+    "quoteP": "Indiquez-nous vos besoins et votre adresse de livraison. Nous vous répondons avec le prix des produits, une maquette gratuite et les frais de livraison à votre adresse.",
+    "readGuide": "Lire le guide →",
+    "seeAll": "Voir les 23 produits →",
+    "shippingNote": "La livraison n’est pas incluse dans les prix affichés. Indiquez le pays, la ville et le code postal dans votre demande pour recevoir un prix total incluant la livraison.",
+    "steps": [
+      [
+        "Décrivez vos besoins",
+        "Indiquez le type de produit, la quantité et l’adresse de livraison, et joignez votre visuel."
+      ],
+      [
+        "Vérifiez votre devis",
+        "Vérifiez les spécifications, le prix des produits et les frais de livraison à votre adresse."
+      ],
+      [
+        "Validez votre maquette",
+        "Examinez la maquette gratuite et validez le visuel définitif."
+      ],
+      [
+        "Lancement de la fabrication",
+        "Nous fabriquons votre commande selon les spécifications validées."
+      ],
+      [
+        "Contrôle et expédition",
+        "Nous contrôlons votre commande avant expédition et vous communiquons les informations de suivi."
+      ]
+    ],
+    "sub": "Diya Custom Straps fabrique des tours de cou, des bracelets événementiels, des sangles de bagage et des cordons de téléphone personnalisés pour les acheteurs en gros et OEM. Commandez dès 100 pièces, avec une maquette gratuite et sans frais de mise en production pour les modèles standard.",
+    "unitPrice": "Prix unitaire (départ usine)",
+    "viewProducts": "Voir les produits et les tarifs →",
+    "why": [
+      [
+        "100 pcs",
+        "Minimum de 100 pièces",
+        "Commencez par une petite série pour un événement, un lancement de produit ou un nouveau visuel, sans vous engager sur des milliers de pièces."
+      ],
+      [
+        "$0",
+        "Aucun frais de mise en production",
+        "Les modèles standard ne donnent lieu à aucuns frais de mise en production. Pour les modèles hors standard, nous précisons les éventuels frais dans votre devis."
+      ],
+      [
+        "Gratuit",
+        "Maquette gratuite",
+        "Visualisez le rendu de votre visuel avant de donner votre accord pour la fabrication."
+      ],
+      [
+        "FR",
+        "Service en français",
+        "Échangez directement avec notre équipe sur les spécifications, les visuels et les détails de votre commande, sans intermédiaire."
+      ],
+      [
+        "CQ",
+        "Contrôle avant expédition",
+        "Nous contrôlons votre commande avant expédition et calculons les frais de livraison selon votre adresse exacte."
+      ]
+    ],
+    "whyEyebrow": "Pourquoi choisir Diya",
+    "whyH2": "Travaillez directement avec l’usine",
+    "whyP": "Comparez notre offre à celles des places de marché : un minimum de 100 pièces, des prix affichés et une équipe qui vous répond dans votre langue avec une maquette, plutôt qu’une simple grille tarifaire au format PDF."
+  },
+  "meta": {
+    "contactDesc": "Devis usine pour tours de cou, bracelets et sangles personnalisés : indiquez le produit, la quantité et l’adresse. Prix, livraison et maquette gratuite.",
+    "contactTitle": "Contact et demande de devis",
+    "defaultTitle": "Diya Custom Straps — Tours de cou, bracelets et sangles personnalisés en gros",
+    "homeDesc": "Tours de cou, bracelets, sangles de bagage et cordons de téléphone personnalisés, en direct de Dongguan. Vente en gros et OEM dès 100 pièces.",
+    "productsDesc": "23 produits personnalisables aux tarifs de gros dégressifs : tours de cou, bracelets, sangles de bagage et cordons de téléphone. Dès 100 pièces, départ usine.",
+    "productsTitle": "Produits et tarifs de gros"
+  },
+  "nav": {
+    "blog": "Blog",
+    "contact": "Contact",
+    "lanyards": "Tours de cou",
+    "luggage": "Sangles de bagage",
+    "menu": "Menu",
+    "products": "Produits",
+    "quote": "Demander un devis",
+    "wristbands": "Bracelets"
+  },
+  "productsPage": {
+    "all": "Tous les produits",
+    "h1": "Produits et tarifs de gros",
+    "intro": "Tous les prix sont indiqués en USD par pièce, départ usine, pour la quantité affichée. Les frais de livraison dépendent de l’adresse de destination. Les versions haut de gamme ou de grande largeur font l’objet d’un devis spécifique. Consultez chaque fiche produit.",
+    "showing": "{n} produits affichés sur {total}"
+  },
+  "units": {
+    "pair": "paire",
+    "pc": "pièce",
+    "set": "lot"
+  },
+  "products": {
+    "custom-printed-lanyards": {
+      "name": "Tours de cou imprimés personnalisés",
+      "short": "Tours de cou en polyester avec impression en quadrichromie par transfert thermique ou marquage sérigraphique, avec options de mousqueton métallique, d’attache de sécurité et de boucle.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie"
+      ],
+      "options": [
+        "Largeurs : 15 / 20 / 25 mm (à confirmer sur devis)",
+        "Mousqueton métallique de type pince / crochet pivotant",
+        "Attache de sécurité anti-étranglement",
+        "Boucle détachable"
+      ]
+    },
+    "jacquard-woven-lanyards": {
+      "name": "Tours de cou personnalisés tissés jacquard",
+      "short": "Votre logo est tissé directement dans la sangle, pour une finition haut de gamme et durable, adaptée aux badges du personnel et des participants aux conférences.",
+      "processes": [
+        "Tissage jacquard"
+      ],
+      "options": [
+        "Largeurs standard : 20 / 25 mm",
+        "Version large de 32 mm sur devis selon le cahier des charges",
+        "Mousqueton à bec d’aigle ou de type pince"
+      ],
+      "premiumNote": "La version jacquard large de 32 mm fait l’objet d’un devis selon le cahier des charges."
+    },
+    "keychain-wrist-lanyards": {
+      "name": "Dragonnes porte-clés personnalisées",
+      "short": "Dragonnes courtes imprimées avec mousqueton en D ou anneau porte-clés, un objet publicitaire qui a fait ses preuves.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie",
+        "Tissage jacquard"
+      ],
+      "options": [
+        "Largeurs : 20 / 25 mm",
+        "Mousqueton en D / mousqueton de type pince / anneau brisé porte-clés"
+      ]
+    },
+    "clear-pvc-id-card-holders": {
+      "name": "Porte-badges transparents en PVC",
+      "short": "Porte-badges transparents en PVC pour cartes d’identification et d’accès au format standard, en orientation horizontale ou verticale.",
+      "processes": [
+        "Article en stock",
+        "Impression du logo en option (voir la version imprimée)"
+      ],
+      "options": [
+        "Horizontal / vertical",
+        "Pour cartes d’identification standard (dimensions exactes à confirmer sur devis)"
+      ]
+    },
+    "printed-pvc-id-card-holders": {
+      "name": "Porte-badges personnalisés en PVC imprimé",
+      "short": "Porte-badges en PVC avec votre logo imprimé sur le cadre, à associer à des tours de cou personnalisés pour former un kit badge complet.",
+      "processes": [
+        "Impression du logo sur le cadre"
+      ],
+      "options": [
+        "Horizontal / vertical",
+        "Coloris du cadre à confirmer sur devis"
+      ]
+    },
+    "pu-leather-id-card-holders": {
+      "name": "Porte-badges en simili cuir PU",
+      "short": "Porte-badges en simili cuir PU dans les coloris disponibles en stock, pour une présentation plus habillée des badges du personnel et des visiteurs.",
+      "processes": [
+        "Article en stock"
+      ],
+      "options": [
+        "Coloris en stock à confirmer sur devis",
+        "Tour de cou assorti en option"
+      ],
+      "premiumNote": "Les versions en cuir véritable font l’objet d’un devis selon le cahier des charges."
+    },
+    "custom-pu-leather-id-holders": {
+      "name": "Porte-badges personnalisés en simili cuir PU",
+      "short": "Porte-badges en simili cuir PU avec votre logo imprimé ou marqué en creux, pour les cadeaux d’entreprise, l’hôtellerie et les événements haut de gamme.",
+      "processes": [
+        "Impression UV / numérique",
+        "Marquage en creux (à confirmer sur devis)"
+      ],
+      "options": [
+        "Coloris et disposition du logement de la carte à confirmer sur devis"
+      ],
+      "premiumNote": "Les versions en cuir véritable font l’objet d’un devis selon le cahier des charges."
+    },
+    "elastic-event-wristbands": {
+      "name": "Bracelets événementiels élastiques",
+      "short": "Bracelets en tissu extensible avec marquage imprimé ou tissé et fermoir coulissant sécurisé, pour les festivals, les salles événementielles et les accès VIP.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Tissage jacquard",
+        "Étiquette tissée"
+      ],
+      "options": [
+        "Largeurs : 13 / 15 / 20 / 25 mm",
+        "Taille unique extensible",
+        "Fermoir à perle coulissante"
+      ]
+    },
+    "rfid-nfc-wristbands": {
+      "name": "Bracelets RFID / NFC",
+      "short": "Bracelets élastiques ou tissés avec puce RFID/NFC intégrée, pour le contrôle d’accès, le paiement sans espèces et l’enregistrement à l’arrivée.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Tissage jacquard",
+        "Encapsulation de la puce"
+      ],
+      "options": [
+        "Type de puce à confirmer sur devis (p. ex. gamme NTAG / MIFARE)",
+        "Numérotation imprimée ou code QR sur demande"
+      ],
+      "premiumNote": "Les options de puces haut de gamme sont chiffrées selon le cahier des charges. Indiquez-nous votre système et le type de puce requis."
+    },
+    "disposable-woven-wristbands": {
+      "name": "Bracelets tissés à usage unique",
+      "short": "Bracelets économiques à usage unique avec étiquette tissée, pour les événements d’une journée, les piscines, les parcs et les opérations promotionnelles.",
+      "processes": [
+        "Étiquette tissée",
+        "Impression par transfert thermique"
+      ],
+      "options": [
+        "Fermeture adhésive ou à perle, à confirmer sur devis"
+      ]
+    },
+    "printed-luggage-straps": {
+      "name": "Sangles de valise personnalisées imprimées",
+      "short": "Sangles larges imprimées pour repérer les bagages au premier coup d’œil, destinées aux marques du secteur du voyage, aux compagnies aériennes et aux kits promotionnels.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie"
+      ],
+      "options": [
+        "Largeur standard : 50 mm (à confirmer sur devis)",
+        "Boucle à ouverture rapide"
+      ]
+    },
+    "tsa-lock-luggage-straps": {
+      "name": "Sangles de valise avec serrure TSA",
+      "short": "Sangles de valise personnalisées par impression, avec serrure à code reconnue par la TSA, pour sécuriser les bagages tout en affichant votre marque.",
+      "processes": [
+        "Sublimation par transfert thermique"
+      ],
+      "options": [
+        "Largeur : 50 mm, longueur à confirmer sur devis",
+        "Serrure à code TSA",
+        "Longueur réglable"
+      ]
+    },
+    "tsa-cross-luggage-straps": {
+      "name": "Sangles de valise croisées avec serrure TSA",
+      "short": "Sangles doubles croisées avec serrure TSA pour un maintien maximal sur les grandes valises.",
+      "processes": [
+        "Sublimation par transfert thermique"
+      ],
+      "options": [
+        "Configuration croisée (X)",
+        "Serrure à code TSA"
+      ]
+    },
+    "combination-lock-luggage-straps": {
+      "name": "Sangles de valise avec boucle à code",
+      "short": "Sangles de valise imprimées avec boucle de verrouillage standard à code à 3 chiffres.",
+      "processes": [
+        "Sublimation par transfert thermique"
+      ],
+      "options": [
+        "Verrouillage à code à 3 chiffres",
+        "Largeur et longueur à confirmer sur devis"
+      ]
+    },
+    "crossbody-phone-lanyards": {
+      "name": "Bandoulières pour téléphone",
+      "short": "Sangles réglables pour porter le téléphone en bandoulière, avec languette de fixation, pour garder les mains libres. Destinées à la vente au détail, à l’événementiel et au voyage.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie"
+      ],
+      "options": [
+        "Longueur réglable",
+        "Languette de fixation pour téléphone incluse",
+        "Accessoires de fixation en métal ou en plastique"
+      ],
+      "premiumNote": "Les versions à bandoulière large tissée et les ensembles avec pochette font l’objet d’un devis selon le cahier des charges."
+    },
+    "flat-phone-straps": {
+      "name": "Cordons plats pour téléphone",
+      "short": "Cordons plats pour téléphone, avec marquage imprimé et languette de fixation.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie"
+      ],
+      "options": [
+        "Réglage simple ou double à confirmer sur devis"
+      ]
+    },
+    "adjustable-phone-straps": {
+      "name": "Cordons réglables pour téléphone",
+      "short": "Cordons pour téléphone réglables en longueur, à porter autour du cou ou en bandoulière.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Tissage jacquard"
+      ],
+      "options": [
+        "Coulisseau de réglage",
+        "Options de boucle détachable"
+      ],
+      "premiumNote": "Les versions à bandoulière large tissée font l’objet d’un devis selon le cahier des charges."
+    },
+    "custom-camera-straps": {
+      "name": "Sangles personnalisées pour appareil photo",
+      "short": "Sangles tour de cou imprimées ou tissées pour appareils photo, avec attaches à ouverture rapide, destinées aux marques, aux studios et aux revendeurs.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Tissage jacquard"
+      ],
+      "options": [
+        "Largeur et rembourrage à confirmer sur devis",
+        "Boucles à ouverture rapide"
+      ]
+    },
+    "custom-dog-collars": {
+      "name": "Colliers pour chien personnalisés",
+      "short": "Colliers pour chien en polyester imprimés avec votre motif ou votre logo, en tailles XS–L.",
+      "processes": [
+        "Sublimation par transfert thermique"
+      ],
+      "options": [
+        "Tailles XS / S / M / L",
+        "Boucle à ouverture latérale et anneau en D"
+      ]
+    },
+    "dog-collar-leash-sets": {
+      "name": "Ensembles collier et laisse pour chien",
+      "short": "Ensembles collier et laisse assortis avec impression, destinés aux marques d’accessoires pour animaux et aux gammes de vente au détail.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Tissage jacquard"
+      ],
+      "options": [
+        "Impression assortie sur le collier et la laisse",
+        "Ensembles avec harnais sur devis selon le cahier des charges"
+      ],
+      "premiumNote": "Les ensembles avec harnais font l’objet d’un devis selon le cahier des charges."
+    },
+    "custom-printed-shoelaces": {
+      "name": "Lacets personnalisés imprimés",
+      "short": "Lacets plats imprimés avec des logos, des dégradés ou des motifs, pour les marques, les équipes et les opérations promotionnelles.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Impression numérique"
+      ],
+      "options": [
+        "Longueurs à confirmer sur devis",
+        "Embouts en métal ou en plastique"
+      ]
+    },
+    "custom-ribbons": {
+      "name": "Rubans personnalisés",
+      "short": "Rubans décoratifs imprimés et rubans de récompense avec crochet, pour les cérémonies, les emballages et les opérations promotionnelles.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie"
+      ],
+      "options": [
+        "Largeur et longueur à confirmer sur devis",
+        "Fixation par crochet ou par clip"
+      ]
+    },
+    "webbing-belts": {
+      "name": "Ceintures en sangle personnalisées",
+      "short": "Ceintures en sangle personnalisées par marquage imprimé ou tissé, avec options de boucle métallique.",
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Tissage jacquard"
+      ],
+      "options": [
+        "Modèles de boucle à confirmer sur devis"
+      ]
+    },
+    "abs-id-holder-badge-reel-sets": {
+      "name": "Kits porte-cartes ID en ABS avec enrouleur",
+      "options": [
+        "Porte-carte en ABS d’environ 68 × 110 mm",
+        "Enrouleur rétractable à clip inclus",
+        "Contenu du kit confirmé dans le devis"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Porte-carte vertical en ABS rigide avec enrouleur rétractable à clip : un kit badge complet prêt à être distribué au personnel."
+    },
+    "abs-slide-id-card-holders": {
+      "name": "Porte-cartes ID en ABS à couvercle coulissant",
+      "options": [
+        "ABS rigide, environ 110 × 69 mm",
+        "Couvercle coulissant",
+        "Compatible avec les cartes ID standard (dimensions intérieures exactes confirmées dans le devis)"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Porte-cartes ID à coque rigide en ABS et couvercle coulissant pour accéder rapidement à la carte. Plus résistants que les pochettes en PVC pour un usage quotidien avec des cartes d’accès."
+    },
+    "aluminum-luggage-tags": {
+      "name": "Étiquettes de bagage en aluminium anodisé",
+      "options": [
+        "Aluminium anodisé, plusieurs coloris",
+        "Boucle en câble d’acier",
+        "Surface de gravure confirmée dans le devis"
+      ],
+      "processes": [
+        "Gravure laser (confirmée dans le devis)",
+        "Article en stock"
+      ],
+      "short": "Étiquettes de bagage en aluminium anodisé coloré, avec une face vierge à graver et une boucle en câble d’acier. Idéales pour les cadeaux de voyage haut de gamme et les programmes des compagnies aériennes."
+    },
+    "black-abs-id-card-holders": {
+      "name": "Porte-cartes ID en ABS noir",
+      "options": [
+        "ABS noir, logements pour cartes sur les deux faces",
+        "Format vertical",
+        "Nombre de cartes pouvant être insérées confirmé dans le devis"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Porte-cartes en ABS rigide noir mat, avec un logement sur chaque face pour une carte d’accès et une carte ID. Une finition sobre et professionnelle qui masque les traces d’usure."
+    },
+    "breakaway-safety-lanyards": {
+      "name": "Tours de cou avec attache de sécurité anti-étranglement",
+      "options": [
+        "Largeur 20 mm, longueur 860 + 100 mm",
+        "Attache de sécurité anti-étranglement et boucle détachable",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "processes": [
+        "Sérigraphie",
+        "Sublimation par transfert thermique"
+      ],
+      "short": "Tours de cou en polyester pour le personnel, avec une attache de sécurité qui s’ouvre sous l’effet d’une traction et une boucle détachable. Adaptés aux environnements de travail où le cordon risque de s’accrocher."
+    },
+    "matte-badge-reels": {
+      "name": "Enrouleurs de badge à finition mate",
+      "options": [
+        "Boîtier en ABS à finition mate et dépolie",
+        "Cordon rétractable de 65 cm",
+        "Clip ceinture et languette transparente"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Enrouleurs de badge rétractables en ABS mat dépoli, avec une face épurée prête à recevoir un logo. Une alternative plus soignée aux enrouleurs brillants standard pour le personnel d’entreprise."
+    },
+    "pu-leather-luggage-tags": {
+      "name": "Étiquettes de bagage en similicuir PU",
+      "options": [
+        "Similicuir PU, fenêtre à l’avant",
+        "Sangle de fixation incluse",
+        "Coloris en stock confirmés dans le devis"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Étiquettes de bagage en similicuir PU avec fenêtre ID transparente et sangle de fixation, dans des coloris classiques. Elles s’assortissent à nos sangles de bagage personnalisées."
+    },
+    "recycled-polyester-lanyards": {
+      "name": "Tours de cou en polyester à l’aspect recyclé",
+      "options": [
+        "Largeur 20 mm, longueur 900 mm",
+        "Coloris unis et sobres",
+        "Composition du matériau confirmée dans le devis"
+      ],
+      "processes": [
+        "Sublimation par transfert thermique",
+        "Sérigraphie"
+      ],
+      "short": "Tours de cou de conférence en polyester uni aux teintes sobres, avec mousqueton pivotant en métal et finition mate à l’aspect recyclé. Documentation sur le matériau confirmée dans le devis."
+    },
+    "retractable-badge-reels": {
+      "name": "Enrouleurs de badge rétractables",
+      "options": [
+        "Boîtier rond en ABS de 32 mm",
+        "Cordon rétractable de 60–70 cm",
+        "Plusieurs coloris en stock"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Enrouleurs de badge rétractables ronds en ABS, avec clip ceinture et languette transparente, pour fixer une carte ID à un tour de cou ou à une ceinture au quotidien."
+    },
+    "steel-cord-badge-reels": {
+      "name": "Enrouleurs de badge haute résistance à câble d’acier",
+      "options": [
+        "Câble d’acier, extension de 65 cm",
+        "Mousqueton en partie supérieure",
+        "Boîtier en ABS"
+      ],
+      "processes": [
+        "Article en stock",
+        "Impression du logo confirmée dans le devis"
+      ],
+      "short": "Enrouleurs de badge en ABS avec câble d’acier et mousqueton, conçus pour le travail en entrepôt, les inspections et les interventions en extérieur, où les cordons en nylon s’usent."
+    }
   }
- },
- "contact": {
-  "h1": "Demandez un devis direct usine",
-  "intro": "Indiquez le produit, la quantité et l’adresse de livraison. Nous vous répondons avec un prix total, livraison comprise, et une maquette gratuite. Aucun frais de mise en production pour les modèles standard."
- },
- "detail": {
-  "artwork": "Visuel",
-  "artworkVal": "Maquette gratuite avant fabrication ; aucun frais de mise en production pour les modèles standard",
-  "atPcs": "dès {moq} pièces",
-  "backCatalog": "Retour au catalogue",
-  "confirmedInQuote": "Confirmé dans le devis",
-  "descFrom": "{name} en gros dès {price}/{unit} à partir de {moq} pièces.",
-  "descQuote": "{name} — prix direct usine.",
-  "exworksNote": "Prix départ usine. Les frais de livraison sont calculés selon l’adresse de destination. Indiquez le pays, la ville et le code postal dans votre demande pour obtenir un prix total.",
-  "from": "À partir de",
-  "minOrder": "Commande minimale",
-  "moreIn": "Autres produits — {cat}",
-  "offerDesc": "Tarifs de gros dégressifs départ usine dès {price}/{unit} à partir de {moq} pièces. Frais de livraison sur devis selon l’adresse de destination.",
-  "options": "Options",
-  "pcs": "pcs",
-  "priceOnRequest": "Prix sur demande",
-  "processes": "Techniques de personnalisation",
-  "quantity": "Quantité",
-  "quoteThis": "Demander un devis pour ce produit",
-  "specs": "Spécifications",
-  "specsVal": "Dimensions exactes, matière et accessoires de fixation confirmés dans le devis",
-  "unitPrice": "Prix unitaire (départ usine)",
-  "viewImage": "Voir l’image {n}"
- },
- "footer": {
-  "about": "Tours de cou, bracelets événementiels, sangles de bagage et cordons de téléphone personnalisés, fabriqués sur commande à Dongguan, en Chine. Vente en gros et OEM dès 100 pièces.",
-  "allGuides": "Tous les guides →",
-  "allProducts": "Tous les produits et tarifs",
-  "guides": "Guides d’achat",
-  "howItWorks": "Comment passer une commande personnalisée",
-  "ordering": "Commander",
-  "pricesNote": "Prix en USD, départ usine. Frais de livraison sur devis selon l’adresse de destination.",
-  "products": "Produits",
-  "requestQuote": "Demander un devis direct usine"
- },
- "form": {
-  "city": "Ville",
-  "cityPh": "Ville de livraison",
-  "contact": "E-mail ou WhatsApp",
-  "contactPh": "vous@entreprise.com ou +1 …",
-  "country": "Pays de destination",
-  "countryPh": "Ex. : France",
-  "errRequired": "Veuillez renseigner les champs obligatoires : produit, quantité, pays de destination, votre nom et votre e-mail ou numéro WhatsApp.",
-  "fail": "Échec de l’envoi. Réessayez dans un instant ou contactez-nous directement par e-mail ou WhatsApp.",
-  "message": "Message",
-  "messagePh": "Dimensions, couleurs, détails du logo, date souhaitée : indiquez tout ce qui peut nous aider à établir un devis précis. Plus votre adresse de livraison est complète, plus le prix total sera précis.",
-  "name": "Votre nom",
-  "note": "Indiquez le produit, la quantité et l’adresse de livraison. Nous vous répondons avec un prix total, livraison comprise. Maquette gratuite avant fabrication et aucun frais de mise en production pour les modèles standard.",
-  "other": "Autre / je ne sais pas encore",
-  "postal": "Code postal",
-  "postalPh": "Code postal",
-  "process": "Technique de personnalisation",
-  "processAdvise": "Je ne sais pas — conseillez-moi",
-  "processes": [
-   "Sublimation par transfert thermique",
-   "Sérigraphie",
-   "Tissage jacquard",
-   "Étiquette tissée",
-   "Puce RFID / NFC",
-   "Autre"
-  ],
-  "product": "Produit",
-  "quantity": "Quantité (pcs)",
-  "quantityPh": "Ex. : 500",
-  "selectProduct": "Sélectionnez un produit…",
-  "sending": "Envoi en cours…",
-  "submit": "Demander un devis direct usine",
-  "success": "Merci, votre demande a bien été envoyée. Nous vous communiquerons les prix et les frais de livraison à votre adresse."
- },
- "home": {
-  "allGuides": "Tous les guides d’achat →",
-  "catalogEyebrow": "Catalogue",
-  "catalogH2": "Produits les plus demandés et prix de départ",
-  "catalogP": "Prix unitaires en USD, départ usine. Frais de livraison sur devis selon l’adresse de destination.",
-  "craftEyebrow": "Savoir-faire et qualité",
-  "craftH2": "Quatre techniques de personnalisation",
-  "craftP": "Vous hésitez sur la technique adaptée à votre visuel ? Envoyez-le-nous : nous vous conseillerons lors de la préparation de votre maquette gratuite.",
-  "crafts": [
-   [
-    "Sublimation par transfert thermique",
-    "Impression en couleur de qualité photo sur toute la surface. Idéale pour les dégradés, les motifs et les logos détaillés."
-   ],
-   [
-    "Sérigraphie",
-    "Des logos nets, en une ou plusieurs couleurs, avec le rendu classique des objets promotionnels."
-   ],
-   [
-    "Tissage jacquard",
-    "Votre logo est tissé directement dans la sangle : c’est l’option haut de gamme la plus durable."
-   ],
-   [
-    "Étiquettes tissées et puces",
-    "Personnalisation des bracelets avec une étiquette tissée et, en option, des puces RFID/NFC pour le contrôle d’accès et le paiement sans espèces."
-   ]
-  ],
-  "ctaMockup": "Demander une maquette gratuite",
-  "ctaQuote": "Demander un devis direct usine",
-  "eyebrow": "Vente en gros et OEM · Dongguan, Chine",
-  "faqEyebrow": "FAQ",
-  "faqH2": "Les premières questions des acheteurs",
-  "faqs": [
-   [
-    "Quelle est la quantité minimale de commande ?",
-    "La plupart des produits sont disponibles dès 100 pièces (300 pour les bracelets événementiels élastiques). Si vous souhaitez plusieurs visuels, demandez-nous comment ce minimum s’applique à votre commande."
-   ],
-   [
-    "Facturez-vous des frais de mise en production ?",
-    "Les modèles standard ne donnent lieu à aucuns frais de mise en production. Pour les modèles hors standard, nous indiquons les éventuels frais dans votre devis avant tout engagement."
-   ],
-   [
-    "Puis-je voir le rendu de mon visuel avant la fabrication ?",
-    "Oui. Nous vous soumettons une maquette gratuite pour validation avant de lancer la fabrication. Les conditions relatives aux échantillons physiques sont précisées dans le devis."
-   ],
-   [
-    "Puis-je commander directement sans passer par Alibaba ?",
-    "Oui. Contactez notre équipe pour obtenir un devis de gros ou OEM directement auprès de notre usine de Dongguan : vous retrouvez les mêmes produits, échangez sans intermédiaire et pouvez consulter les tarifs sur ce site."
-   ],
-   [
-    "Comment calculez-vous les frais de livraison ?",
-    "Les prix affichés sont départ usine. Indiquez votre adresse de livraison (pays, ville et code postal) dans votre demande. Nous calculons les frais pour cette destination et vous communiquons un seul prix total."
-   ],
-   [
-    "Quels fichiers faut-il fournir pour mon visuel ?",
-    "Les fichiers vectoriels (AI, EPS, PDF, SVG) offrent le rendu le plus net. Les fichiers PNG haute résolution conviennent aussi. Envoyez-nous les fichiers dont vous disposez : nous vous conseillerons lors de la préparation de la maquette."
-   ]
-  ],
-  "guidesEyebrow": "Guides d’achat",
-  "guidesH2": "À lire avant de commander",
-  "guidesP": "Matières, techniques d’impression, quantités minimales et prix usine : des guides pour les acheteurs en gros qui comparent les fournisseurs.",
-  "h1": "Tours de cou, bracelets et sangles personnalisés — en direct de notre usine de Dongguan",
-  "heroAlt": "Tours de cou personnalisés, bracelets événementiels et sangle de bagage TSA",
-  "linesEyebrow": "Gammes de produits",
-  "linesH2": "Quatre gammes principales, fabriquées sur commande",
-  "linesP": "Chaque produit est personnalisé avec votre logo, vos couleurs et les accessoires de fixation de votre choix. Les tarifs dégressifs sont affichés sur chaque fiche produit : inutile de demander une grille tarifaire.",
-  "pcs": "pcs",
-  "point1a": "Aucun frais de mise en production",
-  "point1b": "pour les modèles standard",
-  "point2a": "Maquette gratuite",
-  "point2b": "avant fabrication",
-  "point3": "Contrôle qualité avant expédition",
-  "pricingEyebrow": "Tarifs transparents",
-  "pricingH2": "Tarifs dégressifs affichés, sans frais cachés",
-  "pricingP": "Voici deux exemples tirés du catalogue. Chaque fiche produit affiche les mêmes paliers de 100 / 500 / 1,000 pièces. Le prix final est confirmé dans le devis selon le visuel et les spécifications.",
-  "processEyebrow": "Commander",
-  "processH2": "Les étapes d’une commande personnalisée",
-  "qc": [
-   "Vérification du positionnement du visuel et du repérage de l’impression par rapport à la maquette approuvée",
-   "Comparaison des couleurs avec le visuel validé",
-   "Vérification du fonctionnement des mousquetons, boucles, attaches de sécurité et verrous",
-   "Inspection des coutures et des bords des sangles",
-   "Comptage des pièces et vérification de l’emballage avant fermeture des cartons",
-   "Contrôle par sondage de la lisibilité des puces sur les commandes RFID/NFC"
-  ],
-  "qcH3": "Contrôles qualité avant expédition",
-  "quantity": "Quantité",
-  "quoteEyebrow": "Obtenir un devis",
-  "quoteH2": "Indiquez le produit, la quantité et l’adresse : recevez un prix total",
-  "quoteP": "Indiquez-nous vos besoins et votre adresse de livraison. Nous vous répondons avec le prix des produits, une maquette gratuite et les frais de livraison à votre adresse.",
-  "readGuide": "Lire le guide →",
-  "seeAll": "Voir les 23 produits →",
-  "shippingNote": "La livraison n’est pas incluse dans les prix affichés. Indiquez le pays, la ville et le code postal dans votre demande pour recevoir un prix total incluant la livraison.",
-  "steps": [
-   [
-    "Décrivez vos besoins",
-    "Indiquez le type de produit, la quantité et l’adresse de livraison, et joignez votre visuel."
-   ],
-   [
-    "Vérifiez votre devis",
-    "Vérifiez les spécifications, le prix des produits et les frais de livraison à votre adresse."
-   ],
-   [
-    "Validez votre maquette",
-    "Examinez la maquette gratuite et validez le visuel définitif."
-   ],
-   [
-    "Lancement de la fabrication",
-    "Nous fabriquons votre commande selon les spécifications validées."
-   ],
-   [
-    "Contrôle et expédition",
-    "Nous contrôlons votre commande avant expédition et vous communiquons les informations de suivi."
-   ]
-  ],
-  "sub": "Diya Custom Straps fabrique des tours de cou, des bracelets événementiels, des sangles de bagage et des cordons de téléphone personnalisés pour les acheteurs en gros et OEM. Commandez dès 100 pièces, avec une maquette gratuite et sans frais de mise en production pour les modèles standard.",
-  "unitPrice": "Prix unitaire (départ usine)",
-  "viewProducts": "Voir les produits et les tarifs →",
-  "why": [
-   [
-    "100 pcs",
-    "Minimum de 100 pièces",
-    "Commencez par une petite série pour un événement, un lancement de produit ou un nouveau visuel, sans vous engager sur des milliers de pièces."
-   ],
-   [
-    "$0",
-    "Aucun frais de mise en production",
-    "Les modèles standard ne donnent lieu à aucuns frais de mise en production. Pour les modèles hors standard, nous précisons les éventuels frais dans votre devis."
-   ],
-   [
-    "Gratuit",
-    "Maquette gratuite",
-    "Visualisez le rendu de votre visuel avant de donner votre accord pour la fabrication."
-   ],
-   [
-    "FR",
-    "Service en français",
-    "Échangez directement avec notre équipe sur les spécifications, les visuels et les détails de votre commande, sans intermédiaire."
-   ],
-   [
-    "CQ",
-    "Contrôle avant expédition",
-    "Nous contrôlons votre commande avant expédition et calculons les frais de livraison selon votre adresse exacte."
-   ]
-  ],
-  "whyEyebrow": "Pourquoi choisir Diya",
-  "whyH2": "Travaillez directement avec l’usine",
-  "whyP": "Comparez notre offre à celles des places de marché : un minimum de 100 pièces, des prix affichés et une équipe qui vous répond dans votre langue avec une maquette, plutôt qu’une simple grille tarifaire au format PDF."
- },
- "meta": {
-  "contactDesc": "Devis usine pour tours de cou, bracelets et sangles personnalisés : indiquez le produit, la quantité et l’adresse. Prix, livraison et maquette gratuite.",
-  "contactTitle": "Contact et demande de devis",
-  "defaultTitle": "Diya Custom Straps — Tours de cou, bracelets et sangles personnalisés en gros",
-  "homeDesc": "Tours de cou, bracelets, sangles de bagage et cordons de téléphone personnalisés, en direct de Dongguan. Vente en gros et OEM dès 100 pièces.",
-  "productsDesc": "23 produits personnalisables aux tarifs de gros dégressifs : tours de cou, bracelets, sangles de bagage et cordons de téléphone. Dès 100 pièces, départ usine.",
-  "productsTitle": "Produits et tarifs de gros"
- },
- "nav": {
-  "blog": "Blog",
-  "contact": "Contact",
-  "lanyards": "Tours de cou",
-  "luggage": "Sangles de bagage",
-  "menu": "Menu",
-  "products": "Produits",
-  "quote": "Demander un devis",
-  "wristbands": "Bracelets"
- },
- "productsPage": {
-  "all": "Tous les produits",
-  "h1": "Produits et tarifs de gros",
-  "intro": "Tous les prix sont indiqués en USD par pièce, départ usine, pour la quantité affichée. Les frais de livraison dépendent de l’adresse de destination. Les versions haut de gamme ou de grande largeur font l’objet d’un devis spécifique. Consultez chaque fiche produit.",
-  "showing": "{n} produits affichés sur {total}"
- },
- "units": {
-  "pair": "paire",
-  "pc": "pièce",
-  "set": "lot"
- },
- "products": {
-  "custom-printed-lanyards": {
-   "name": "Tours de cou imprimés personnalisés",
-   "short": "Tours de cou en polyester avec impression en quadrichromie par transfert thermique ou marquage sérigraphique, avec options de mousqueton métallique, d’attache de sécurité et de boucle.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Sérigraphie"
-   ],
-   "options": [
-    "Largeurs : 15 / 20 / 25 mm (à confirmer sur devis)",
-    "Mousqueton métallique de type pince / crochet pivotant",
-    "Attache de sécurité anti-étranglement",
-    "Boucle détachable"
-   ]
-  },
-  "jacquard-woven-lanyards": {
-   "name": "Tours de cou personnalisés tissés jacquard",
-   "short": "Votre logo est tissé directement dans la sangle, pour une finition haut de gamme et durable, adaptée aux badges du personnel et des participants aux conférences.",
-   "processes": [
-    "Tissage jacquard"
-   ],
-   "options": [
-    "Largeurs standard : 20 / 25 mm",
-    "Version large de 32 mm sur devis selon le cahier des charges",
-    "Mousqueton à bec d’aigle ou de type pince"
-   ],
-   "premiumNote": "La version jacquard large de 32 mm fait l’objet d’un devis selon le cahier des charges."
-  },
-  "keychain-wrist-lanyards": {
-   "name": "Dragonnes porte-clés personnalisées",
-   "short": "Dragonnes courtes imprimées avec mousqueton en D ou anneau porte-clés, un objet publicitaire qui a fait ses preuves.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Sérigraphie",
-    "Tissage jacquard"
-   ],
-   "options": [
-    "Largeurs : 20 / 25 mm",
-    "Mousqueton en D / mousqueton de type pince / anneau brisé porte-clés"
-   ]
-  },
-  "clear-pvc-id-card-holders": {
-   "name": "Porte-badges transparents en PVC",
-   "short": "Porte-badges transparents en PVC pour cartes d’identification et d’accès au format standard, en orientation horizontale ou verticale.",
-   "processes": [
-    "Article en stock",
-    "Impression du logo en option (voir la version imprimée)"
-   ],
-   "options": [
-    "Horizontal / vertical",
-    "Pour cartes d’identification standard (dimensions exactes à confirmer sur devis)"
-   ]
-  },
-  "printed-pvc-id-card-holders": {
-   "name": "Porte-badges personnalisés en PVC imprimé",
-   "short": "Porte-badges en PVC avec votre logo imprimé sur le cadre, à associer à des tours de cou personnalisés pour former un kit badge complet.",
-   "processes": [
-    "Impression du logo sur le cadre"
-   ],
-   "options": [
-    "Horizontal / vertical",
-    "Coloris du cadre à confirmer sur devis"
-   ]
-  },
-  "pu-leather-id-card-holders": {
-   "name": "Porte-badges en simili cuir PU",
-   "short": "Porte-badges en simili cuir PU dans les coloris disponibles en stock, pour une présentation plus habillée des badges du personnel et des visiteurs.",
-   "processes": [
-    "Article en stock"
-   ],
-   "options": [
-    "Coloris en stock à confirmer sur devis",
-    "Tour de cou assorti en option"
-   ],
-   "premiumNote": "Les versions en cuir véritable font l’objet d’un devis selon le cahier des charges."
-  },
-  "custom-pu-leather-id-holders": {
-   "name": "Porte-badges personnalisés en simili cuir PU",
-   "short": "Porte-badges en simili cuir PU avec votre logo imprimé ou marqué en creux, pour les cadeaux d’entreprise, l’hôtellerie et les événements haut de gamme.",
-   "processes": [
-    "Impression UV / numérique",
-    "Marquage en creux (à confirmer sur devis)"
-   ],
-   "options": [
-    "Coloris et disposition du logement de la carte à confirmer sur devis"
-   ],
-   "premiumNote": "Les versions en cuir véritable font l’objet d’un devis selon le cahier des charges."
-  },
-  "elastic-event-wristbands": {
-   "name": "Bracelets événementiels élastiques",
-   "short": "Bracelets en tissu extensible avec marquage imprimé ou tissé et fermoir coulissant sécurisé, pour les festivals, les salles événementielles et les accès VIP.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Tissage jacquard",
-    "Étiquette tissée"
-   ],
-   "options": [
-    "Largeurs : 13 / 15 / 20 / 25 mm",
-    "Taille unique extensible",
-    "Fermoir à perle coulissante"
-   ]
-  },
-  "rfid-nfc-wristbands": {
-   "name": "Bracelets RFID / NFC",
-   "short": "Bracelets élastiques ou tissés avec puce RFID/NFC intégrée, pour le contrôle d’accès, le paiement sans espèces et l’enregistrement à l’arrivée.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Tissage jacquard",
-    "Encapsulation de la puce"
-   ],
-   "options": [
-    "Type de puce à confirmer sur devis (p. ex. gamme NTAG / MIFARE)",
-    "Numérotation imprimée ou code QR sur demande"
-   ],
-   "premiumNote": "Les options de puces haut de gamme sont chiffrées selon le cahier des charges. Indiquez-nous votre système et le type de puce requis."
-  },
-  "disposable-woven-wristbands": {
-   "name": "Bracelets tissés à usage unique",
-   "short": "Bracelets économiques à usage unique avec étiquette tissée, pour les événements d’une journée, les piscines, les parcs et les opérations promotionnelles.",
-   "processes": [
-    "Étiquette tissée",
-    "Impression par transfert thermique"
-   ],
-   "options": [
-    "Fermeture adhésive ou à perle, à confirmer sur devis"
-   ]
-  },
-  "printed-luggage-straps": {
-   "name": "Sangles de valise personnalisées imprimées",
-   "short": "Sangles larges imprimées pour repérer les bagages au premier coup d’œil, destinées aux marques du secteur du voyage, aux compagnies aériennes et aux kits promotionnels.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Sérigraphie"
-   ],
-   "options": [
-    "Largeur standard : 50 mm (à confirmer sur devis)",
-    "Boucle à ouverture rapide"
-   ]
-  },
-  "tsa-lock-luggage-straps": {
-   "name": "Sangles de valise avec serrure TSA",
-   "short": "Sangles de valise personnalisées par impression, avec serrure à code reconnue par la TSA, pour sécuriser les bagages tout en affichant votre marque.",
-   "processes": [
-    "Sublimation par transfert thermique"
-   ],
-   "options": [
-    "Largeur : 50 mm, longueur à confirmer sur devis",
-    "Serrure à code TSA",
-    "Longueur réglable"
-   ]
-  },
-  "tsa-cross-luggage-straps": {
-   "name": "Sangles de valise croisées avec serrure TSA",
-   "short": "Sangles doubles croisées avec serrure TSA pour un maintien maximal sur les grandes valises.",
-   "processes": [
-    "Sublimation par transfert thermique"
-   ],
-   "options": [
-    "Configuration croisée (X)",
-    "Serrure à code TSA"
-   ]
-  },
-  "combination-lock-luggage-straps": {
-   "name": "Sangles de valise avec boucle à code",
-   "short": "Sangles de valise imprimées avec boucle de verrouillage standard à code à 3 chiffres.",
-   "processes": [
-    "Sublimation par transfert thermique"
-   ],
-   "options": [
-    "Verrouillage à code à 3 chiffres",
-    "Largeur et longueur à confirmer sur devis"
-   ]
-  },
-  "crossbody-phone-lanyards": {
-   "name": "Bandoulières pour téléphone",
-   "short": "Sangles réglables pour porter le téléphone en bandoulière, avec languette de fixation, pour garder les mains libres. Destinées à la vente au détail, à l’événementiel et au voyage.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Sérigraphie"
-   ],
-   "options": [
-    "Longueur réglable",
-    "Languette de fixation pour téléphone incluse",
-    "Accessoires de fixation en métal ou en plastique"
-   ],
-   "premiumNote": "Les versions à bandoulière large tissée et les ensembles avec pochette font l’objet d’un devis selon le cahier des charges."
-  },
-  "flat-phone-straps": {
-   "name": "Cordons plats pour téléphone",
-   "short": "Cordons plats pour téléphone, avec marquage imprimé et languette de fixation.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Sérigraphie"
-   ],
-   "options": [
-    "Réglage simple ou double à confirmer sur devis"
-   ]
-  },
-  "adjustable-phone-straps": {
-   "name": "Cordons réglables pour téléphone",
-   "short": "Cordons pour téléphone réglables en longueur, à porter autour du cou ou en bandoulière.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Tissage jacquard"
-   ],
-   "options": [
-    "Coulisseau de réglage",
-    "Options de boucle détachable"
-   ],
-   "premiumNote": "Les versions à bandoulière large tissée font l’objet d’un devis selon le cahier des charges."
-  },
-  "custom-camera-straps": {
-   "name": "Sangles personnalisées pour appareil photo",
-   "short": "Sangles tour de cou imprimées ou tissées pour appareils photo, avec attaches à ouverture rapide, destinées aux marques, aux studios et aux revendeurs.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Tissage jacquard"
-   ],
-   "options": [
-    "Largeur et rembourrage à confirmer sur devis",
-    "Boucles à ouverture rapide"
-   ]
-  },
-  "custom-dog-collars": {
-   "name": "Colliers pour chien personnalisés",
-   "short": "Colliers pour chien en polyester imprimés avec votre motif ou votre logo, en tailles XS–L.",
-   "processes": [
-    "Sublimation par transfert thermique"
-   ],
-   "options": [
-    "Tailles XS / S / M / L",
-    "Boucle à ouverture latérale et anneau en D"
-   ]
-  },
-  "dog-collar-leash-sets": {
-   "name": "Ensembles collier et laisse pour chien",
-   "short": "Ensembles collier et laisse assortis avec impression, destinés aux marques d’accessoires pour animaux et aux gammes de vente au détail.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Tissage jacquard"
-   ],
-   "options": [
-    "Impression assortie sur le collier et la laisse",
-    "Ensembles avec harnais sur devis selon le cahier des charges"
-   ],
-   "premiumNote": "Les ensembles avec harnais font l’objet d’un devis selon le cahier des charges."
-  },
-  "custom-printed-shoelaces": {
-   "name": "Lacets personnalisés imprimés",
-   "short": "Lacets plats imprimés avec des logos, des dégradés ou des motifs, pour les marques, les équipes et les opérations promotionnelles.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Impression numérique"
-   ],
-   "options": [
-    "Longueurs à confirmer sur devis",
-    "Embouts en métal ou en plastique"
-   ]
-  },
-  "custom-ribbons": {
-   "name": "Rubans personnalisés",
-   "short": "Rubans décoratifs imprimés et rubans de récompense avec crochet, pour les cérémonies, les emballages et les opérations promotionnelles.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Sérigraphie"
-   ],
-   "options": [
-    "Largeur et longueur à confirmer sur devis",
-    "Fixation par crochet ou par clip"
-   ]
-  },
-  "webbing-belts": {
-   "name": "Ceintures en sangle personnalisées",
-   "short": "Ceintures en sangle personnalisées par marquage imprimé ou tissé, avec options de boucle métallique.",
-   "processes": [
-    "Sublimation par transfert thermique",
-    "Tissage jacquard"
-   ],
-   "options": [
-    "Modèles de boucle à confirmer sur devis"
-   ]
-  }
- }
 }

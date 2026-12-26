@@ -1,571 +1,701 @@
 {
- "card": {
-  "atPcs": "desde {moq} pzas. · precio en fábrica",
-  "from": "Desde",
-  "priceOnRequest": "Precio a cotizar",
-  "quotedBySpec": "Cotización según especificaciones · precio en fábrica",
-  "viewDetails": "Ver detalles",
-  "getQuote": "Pedir cotización",
-  "whatsapp": "Chatear por WhatsApp"
- },
- "categories": {
-  "lanyards": {
-   "blurb": "Personaliza con tu marca los cordones para credenciales del personal, gafetes de congresos y pases para eventos.",
-   "name": "Lanyards personalizados",
-   "short": "Lanyards"
+  "card": {
+    "atPcs": "desde {moq} pzas. · precio en fábrica",
+    "from": "Desde",
+    "priceOnRequest": "Precio a cotizar",
+    "quotedBySpec": "Cotización según especificaciones · precio en fábrica",
+    "viewDetails": "Ver detalles",
+    "getQuote": "Pedir cotización",
+    "whatsapp": "Chatear por WhatsApp"
   },
-  "luggage": {
-   "blurb": "Facilita la identificación del equipaje con correas con tu marca para programas de viajes, venta minorista y kits promocionales.",
-   "name": "Correas para equipaje personalizadas",
-   "short": "Correas para equipaje"
+  "categories": {
+    "lanyards": {
+      "blurb": "Personaliza con tu marca los cordones para credenciales del personal, gafetes de congresos y pases para eventos.",
+      "name": "Lanyards personalizados",
+      "short": "Lanyards"
+    },
+    "luggage": {
+      "blurb": "Facilita la identificación del equipaje con correas con tu marca para programas de viajes, venta minorista y kits promocionales.",
+      "name": "Correas para equipaje personalizadas",
+      "short": "Correas para equipaje"
+    },
+    "more": {
+      "blurb": "Correas para cámaras, collares y correas para perros, cordones para zapatos, cintas y cinturones de cinta tejida, fabricados bajo pedido.",
+      "name": "Más correas personalizadas",
+      "short": "Más correas"
+    },
+    "phone": {
+      "blurb": "Mantén el celular a mano con cordones con tu marca para venta minorista, eventos y obsequios promocionales.",
+      "name": "Cordones para celular personalizados",
+      "short": "Cordones para celular"
+    },
+    "wristbands": {
+      "blurb": "Personaliza pulseras con tu marca para controlar el acceso, identificar a los asistentes y promocionar eventos.",
+      "name": "Pulseras para eventos personalizadas",
+      "short": "Pulseras para eventos"
+    }
   },
-  "more": {
-   "blurb": "Correas para cámaras, collares y correas para perros, cordones para zapatos, cintas y cinturones de cinta tejida, fabricados bajo pedido.",
-   "name": "Más correas personalizadas",
-   "short": "Más correas"
+  "contact": {
+    "h1": "Solicita una cotización directa de fábrica",
+    "intro": "Envíanos el producto, la cantidad y la dirección de entrega. Te responderemos con un precio total que incluye el envío y una vista previa gratuita de tu diseño. Los diseños estándar no tienen costo de preparación."
   },
-  "phone": {
-   "blurb": "Mantén el celular a mano con cordones con tu marca para venta minorista, eventos y obsequios promocionales.",
-   "name": "Cordones para celular personalizados",
-   "short": "Cordones para celular"
+  "detail": {
+    "artwork": "Diseño",
+    "artworkVal": "Vista previa gratuita antes de producir; sin costo de preparación para diseños estándar",
+    "atPcs": "desde {moq} pzas.",
+    "backCatalog": "Volver al catálogo",
+    "confirmedInQuote": "Se confirma en la cotización",
+    "descFrom": "{name} al por mayor desde {price}/{unit} en pedidos de {moq} pzas. o más.",
+    "descQuote": "{name} — precio directo de fábrica.",
+    "exworksNote": "Precio en fábrica. El envío se cotiza según la dirección de entrega. Incluye el país, la ciudad y el código postal en tu solicitud para recibir un precio total.",
+    "from": "Desde",
+    "minOrder": "Pedido mínimo",
+    "moreIn": "Más en {cat}",
+    "offerDesc": "Precios mayoristas en fábrica por volumen, desde {price}/{unit} en pedidos de {moq} pzas. o más. El envío se cotiza según la dirección de entrega.",
+    "options": "Opciones",
+    "pcs": "pzas.",
+    "priceOnRequest": "Precio a cotizar",
+    "processes": "Técnicas de personalización",
+    "quantity": "Cantidad",
+    "quoteThis": "Solicitar una cotización para este producto",
+    "specs": "Especificaciones",
+    "specsVal": "Las medidas exactas, el material y los herrajes se confirman en la cotización",
+    "unitPrice": "Precio unitario (en fábrica)",
+    "viewImage": "Ver imagen {n}"
   },
-  "wristbands": {
-   "blurb": "Personaliza pulseras con tu marca para controlar el acceso, identificar a los asistentes y promocionar eventos.",
-   "name": "Pulseras para eventos personalizadas",
-   "short": "Pulseras para eventos"
+  "footer": {
+    "about": "Lanyards, pulseras para eventos, correas para equipaje y cordones para celular personalizados y fabricados bajo pedido en Dongguan, China. Venta al por mayor y OEM desde 100 piezas.",
+    "allGuides": "Todas las guías →",
+    "allProducts": "Todos los productos y precios",
+    "guides": "Guías de compra",
+    "howItWorks": "Cómo hacer un pedido personalizado",
+    "ordering": "Pedidos",
+    "pricesNote": "Los precios en fábrica se expresan en USD. El envío se cotiza según la dirección de entrega.",
+    "products": "Productos",
+    "requestQuote": "Solicita una cotización directa de fábrica"
+  },
+  "form": {
+    "city": "Ciudad",
+    "cityPh": "Ciudad de entrega",
+    "contact": "Correo electrónico o WhatsApp",
+    "contactPh": "tu@empresa.com o +1 …",
+    "country": "País de destino",
+    "countryPh": "p. ej., México",
+    "errRequired": "Completa los campos obligatorios: producto, cantidad, país de destino, tu nombre y correo electrónico o WhatsApp.",
+    "fail": "No se pudo enviar la solicitud. Vuelve a intentarlo en un momento o contáctanos directamente por correo electrónico o WhatsApp.",
+    "message": "Mensaje",
+    "messagePh": "Medidas, colores, detalles del logo, fecha deseada: incluye todo lo que nos ayude a cotizar con precisión. El envío se cotiza según tu dirección de entrega. Cuanto más completa sea, más preciso será el precio total.",
+    "name": "Tu nombre",
+    "note": "Envíanos el producto, la cantidad y la dirección de entrega. Te responderemos con un precio total que incluye el envío. Sin costo de preparación para diseños estándar y con una vista previa gratuita antes de producir.",
+    "other": "Otro / Aún no lo sé",
+    "postal": "Código postal",
+    "postalPh": "ZIP / código postal",
+    "process": "Técnica de personalización",
+    "processAdvise": "No estoy seguro, necesito asesoría",
+    "processes": [
+      "Sublimación por transferencia térmica",
+      "Serigrafía",
+      "Tejido jacquard",
+      "Etiqueta tejida",
+      "Chip RFID / NFC",
+      "Otra"
+    ],
+    "product": "Producto",
+    "quantity": "Cantidad (pzas.)",
+    "quantityPh": "p. ej., 500",
+    "selectProduct": "Selecciona un producto…",
+    "sending": "Enviando…",
+    "submit": "Solicitar una cotización directa de fábrica",
+    "success": "Gracias. Tu solicitud se ha enviado. Te responderemos con los precios y el costo de envío a tu dirección."
+  },
+  "home": {
+    "allGuides": "Todas las guías de compra →",
+    "catalogEyebrow": "Catálogo",
+    "catalogH2": "Productos populares y precios desde",
+    "catalogP": "Precios en fábrica por pieza, en USD. El envío se cotiza según la dirección de entrega.",
+    "craftEyebrow": "Fabricación y calidad",
+    "craftH2": "Cuatro técnicas de personalización",
+    "craftP": "¿No sabes qué técnica conviene para tu diseño? Envíanoslo y te recomendaremos una al enviarte la vista previa gratuita.",
+    "crafts": [
+      [
+        "Sublimación por transferencia térmica",
+        "Impresión a todo color con calidad fotográfica de borde a borde. Ideal para degradados, patrones y logos con mucho detalle."
+      ],
+      [
+        "Serigrafía",
+        "Logos nítidos de uno o varios colores con un acabado promocional clásico."
+      ],
+      [
+        "Tejido jacquard",
+        "El logo se teje directamente en la correa: la opción prémium más duradera."
+      ],
+      [
+        "Etiquetas tejidas y chips",
+        "Identifica tus pulseras con una etiqueta tejida y agrega, de forma opcional, chips RFID/NFC para control de acceso y pagos sin efectivo."
+      ]
+    ],
+    "ctaMockup": "Solicitar una vista previa gratuita del diseño",
+    "ctaQuote": "Solicitar una cotización directa de fábrica",
+    "eyebrow": "Venta al por mayor y OEM · Dongguan, China",
+    "faqEyebrow": "Preguntas frecuentes",
+    "faqH2": "Lo primero que preguntan los compradores",
+    "faqs": [
+      [
+        "¿Cuál es el pedido mínimo?",
+        "La mayoría de los productos se pueden pedir desde 100 piezas (las pulseras elásticas para eventos, desde 300). Si necesitas varios diseños, consúltanos cómo se aplica el mínimo a tu pedido."
+      ],
+      [
+        "¿Cobran un costo de preparación?",
+        "Los diseños estándar no tienen costo de preparación. Para diseños no estándar, detallamos cualquier cargo de preparación en la cotización antes de que confirmes el pedido."
+      ],
+      [
+        "¿Puedo ver mi diseño antes de la producción?",
+        "Sí. Te enviamos una vista previa gratuita del diseño para que la apruebes antes de iniciar la producción. Las condiciones para las muestras físicas se confirman en la cotización."
+      ],
+      [
+        "¿Puedo hacer un pedido directo sin usar Alibaba?",
+        "Sí. Contacta directamente a nuestro equipo para obtener una cotización mayorista u OEM de nuestra fábrica en Dongguan: los mismos productos, comunicación directa y precios publicados en este sitio."
+      ],
+      [
+        "¿Cómo calculan el costo de envío?",
+        "Los precios de este sitio son en fábrica. Incluye tu dirección de entrega (país, ciudad y código postal) en la solicitud. Cotizaremos el envío a tu destino exacto para darte un precio total en una sola respuesta."
+      ],
+      [
+        "¿En qué formato debo enviar el diseño?",
+        "Los archivos vectoriales (AI, EPS, PDF, SVG) dan el resultado más nítido. También sirven los archivos PNG de alta resolución. Envíanos lo que tengas y te asesoraremos al preparar la vista previa."
+      ]
+    ],
+    "guidesEyebrow": "Guías de compra",
+    "guidesH2": "Lee esto antes de hacer tu pedido",
+    "guidesP": "Materiales, métodos de impresión, cantidades mínimas y precios de fábrica para compradores mayoristas que comparan proveedores.",
+    "h1": "Lanyards, pulseras y correas personalizadas, directo de nuestra fábrica en Dongguan",
+    "heroAlt": "Lanyards personalizados, pulseras para eventos y una correa TSA para equipaje",
+    "linesEyebrow": "Líneas de productos",
+    "linesH2": "Cuatro líneas principales, fabricadas bajo pedido",
+    "linesP": "Personalizamos cada producto con tu logo, tus colores y los herrajes que elijas. Consulta los precios por volumen en la página de cada producto sin tener que pedir una lista.",
+    "pcs": "pzas.",
+    "point1a": "Sin costo de preparación",
+    "point1b": "en diseños estándar",
+    "point2a": "Vista previa gratuita",
+    "point2b": "antes de la producción",
+    "point3": "Control de calidad antes del envío",
+    "pricingEyebrow": "Precios transparentes",
+    "pricingH2": "Precios por volumen publicados, sin cargos ocultos",
+    "pricingP": "Dos ejemplos del catálogo. Cada página de producto muestra los mismos niveles de cantidad: 100 / 500 / 1,000 piezas. El precio final se confirma en la cotización según el diseño y las especificaciones.",
+    "processEyebrow": "Pedidos",
+    "processH2": "Cómo hacer un pedido personalizado",
+    "qc": [
+      "Verificación de la posición del diseño y la alineación de la impresión con la vista previa aprobada",
+      "Comparación de los colores con el diseño confirmado",
+      "Prueba de funcionamiento de ganchos, hebillas, cierres de seguridad y candados",
+      "Inspección de las costuras y los bordes de la cinta tejida",
+      "Conteo de unidades y revisión del empaque antes de sellar las cajas",
+      "Pruebas de lectura de chips por muestreo en pedidos con RFID/NFC"
+    ],
+    "qcH3": "Controles de calidad antes del envío",
+    "quantity": "Cantidad",
+    "quoteEyebrow": "Cotización",
+    "quoteH2": "Envíanos el producto, la cantidad y la dirección para recibir un precio total",
+    "quoteP": "Dinos qué necesitas y a dónde debemos enviarlo. Te responderemos con el precio de los productos, una vista previa gratuita del diseño y el costo de envío a tu dirección.",
+    "readGuide": "Leer la guía →",
+    "seeAll": "Ver los 23 productos →",
+    "shippingNote": "El envío no está incluido y se cotiza según tu dirección de entrega. Incluye el país, la ciudad y el código postal en tu solicitud para recibir un precio total.",
+    "steps": [
+      [
+        "Envíanos los detalles de tu pedido",
+        "Indícanos el tipo de producto, la cantidad y la dirección de entrega, y comparte tu diseño."
+      ],
+      [
+        "Revisa tu cotización",
+        "Confirma las especificaciones, el precio de los productos y el costo de envío a tu dirección."
+      ],
+      [
+        "Aprueba la vista previa",
+        "Revisa la vista previa gratuita y confirma el diseño final."
+      ],
+      [
+        "Iniciamos la producción",
+        "Fabricamos tu pedido según las especificaciones aprobadas."
+      ],
+      [
+        "Inspeccionamos y enviamos",
+        "Revisamos tu pedido antes de enviarlo y te compartimos los datos de seguimiento."
+      ]
+    ],
+    "sub": "Diya Custom Straps fabrica lanyards, pulseras para eventos, correas para equipaje y cordones para celular personalizados para compradores mayoristas y OEM. Haz tu pedido desde 100 piezas, con una vista previa gratuita del diseño y sin costo de preparación para diseños estándar.",
+    "unitPrice": "Precio unitario (en fábrica)",
+    "viewProducts": "Ver productos y precios →",
+    "why": [
+      [
+        "100 pzas.",
+        "Pedido mínimo de 100 piezas",
+        "Empieza con un pedido pequeño para un evento, un lanzamiento de producto o un diseño nuevo, sin comprometerte a comprar miles de piezas."
+      ],
+      [
+        "$0",
+        "Sin costo de preparación",
+        "Los diseños estándar no tienen costo de preparación. Si tu diseño no es estándar, te confirmaremos cualquier cargo en la cotización antes de que hagas el pedido."
+      ],
+      [
+        "Gratis",
+        "Vista previa gratuita del diseño",
+        "Revisa cómo quedará tu diseño antes de autorizar la producción."
+      ],
+      [
+        "ES",
+        "Atención en español",
+        "Habla de las especificaciones, el diseño y los detalles del pedido directamente con nuestro equipo, sin intermediarios."
+      ],
+      [
+        "QC",
+        "Inspección antes del envío",
+        "Inspeccionamos tu pedido antes de enviarlo y cotizamos el envío según tu dirección de entrega."
+      ]
+    ],
+    "whyEyebrow": "Por qué elegir Diya",
+    "whyH2": "Trabaja directamente con la fábrica",
+    "whyP": "Compara nuestra oferta con cualquier anuncio en una plataforma de venta: tenemos un pedido mínimo de 100 piezas, precios publicados y un equipo que te responde en tu idioma con una vista previa del diseño, no con un PDF de precios."
+  },
+  "meta": {
+    "contactDesc": "Cotiza lanyards, pulseras y correas personalizadas de fábrica. Envía el producto, la cantidad y la dirección para recibir el precio con envío y una vista previa.",
+    "contactTitle": "Contacto y solicitud de cotización",
+    "defaultTitle": "Diya Custom Straps — Lanyards, pulseras y correas personalizadas al por mayor",
+    "homeDesc": "Lanyards, pulseras y correas personalizadas de fábrica en Dongguan. Venta al por mayor y OEM desde 100 piezas, con vista previa gratuita del diseño.",
+    "productsDesc": "23 productos personalizados: lanyards, pulseras para eventos, correas para equipaje y más. Consulta los precios mayoristas en fábrica desde 100 piezas.",
+    "productsTitle": "Productos y precios al por mayor"
+  },
+  "nav": {
+    "blog": "Blog",
+    "contact": "Contacto",
+    "lanyards": "Lanyards",
+    "luggage": "Correas para equipaje",
+    "menu": "Menú",
+    "products": "Productos",
+    "quote": "Solicitar cotización",
+    "wristbands": "Pulseras"
+  },
+  "productsPage": {
+    "all": "Todos los productos",
+    "h1": "Productos y precios al por mayor",
+    "intro": "Todos los precios son en fábrica, en USD por pieza para la cantidad indicada. El envío se cotiza según la dirección de entrega. Las versiones prémium o de mayor ancho se cotizan por separado. Consulta la página de cada producto.",
+    "showing": "Se muestran {n} de {total} productos"
+  },
+  "units": {
+    "pair": "par",
+    "pc": "pza.",
+    "set": "juego"
+  },
+  "products": {
+    "custom-printed-lanyards": {
+      "name": "Lanyards personalizados impresos",
+      "short": "Cintas de poliéster con impresión a todo color por transferencia térmica o serigrafía, con opciones de gancho metálico, cierre de seguridad y hebilla.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía"
+      ],
+      "options": [
+        "Anchos de 15 / 20 / 25 mm (se confirman en la cotización)",
+        "Mosquetón metálico / gancho giratorio",
+        "Hebilla de seguridad que se abre con un tirón",
+        "Hebilla desmontable"
+      ]
+    },
+    "jacquard-woven-lanyards": {
+      "name": "Lanyards tejidos en jacquard",
+      "short": "Tu logotipo se teje directamente en la cinta para darles un acabado duradero y de alta calidad a los lanyards para personal y conferencias.",
+      "processes": [
+        "Tejido jacquard"
+      ],
+      "options": [
+        "Anchos estándar de 20 / 25 mm",
+        "Versión ancha de 32 mm cotizada según las especificaciones",
+        "Gancho tipo pico de águila o mosquetón"
+      ],
+      "premiumNote": "La versión ancha de jacquard de 32 mm se cotiza según las especificaciones."
+    },
+    "keychain-wrist-lanyards": {
+      "name": "Llaveros con cinta de muñeca",
+      "short": "Cintas cortas impresas para la muñeca, con mosquetón en D o argolla para llaves. Un artículo promocional de eficacia comprobada.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía",
+        "Tejido jacquard"
+      ],
+      "options": [
+        "Anchos de 20 / 25 mm",
+        "Mosquetón en D / mosquetón tipo langosta / argolla partida para llaves"
+      ]
+    },
+    "clear-pvc-id-card-holders": {
+      "name": "Portagafetes de PVC transparente",
+      "short": "Portagafetes transparentes de PVC para credenciales y tarjetas de acceso de tamaño estándar, en formato horizontal o vertical.",
+      "processes": [
+        "Producto de inventario",
+        "Logotipo impreso opcional (ver la versión impresa)"
+      ],
+      "options": [
+        "Horizontal / vertical",
+        "Compatible con credenciales de tamaño estándar (las medidas exactas se confirman en la cotización)"
+      ]
+    },
+    "printed-pvc-id-card-holders": {
+      "name": "Portagafetes de PVC impresos",
+      "short": "Portagafetes de PVC con tu logotipo impreso en el marco. Combínalos con lanyards personalizados para armar un juego completo de identificación.",
+      "processes": [
+        "Impresión del logotipo en el marco"
+      ],
+      "options": [
+        "Horizontal / vertical",
+        "Los colores disponibles para el marco se confirman en la cotización"
+      ]
+    },
+    "pu-leather-id-card-holders": {
+      "name": "Portagafetes de cuero sintético PU",
+      "short": "Portagafetes de cuero sintético PU en colores de inventario, para dar una presentación más formal al personal y a los visitantes.",
+      "processes": [
+        "Producto de inventario"
+      ],
+      "options": [
+        "Los colores en inventario se confirman en la cotización",
+        "Opción de combinar con un lanyard"
+      ],
+      "premiumNote": "Las versiones de cuero genuino se cotizan según las especificaciones."
+    },
+    "custom-pu-leather-id-holders": {
+      "name": "Portagafetes personalizados de cuero sintético PU",
+      "short": "Portagafetes de cuero sintético PU con tu logotipo impreso o grabado en bajo relieve, para regalos corporativos, hoteles y eventos exclusivos.",
+      "processes": [
+        "Impresión UV / digital",
+        "Grabado en bajo relieve (se confirma en la cotización)"
+      ],
+      "options": [
+        "El color y la disposición de las ranuras para tarjetas se confirman en la cotización"
+      ],
+      "premiumNote": "Las versiones de cuero genuino se cotizan según las especificaciones."
+    },
+    "elastic-event-wristbands": {
+      "name": "Pulseras elásticas para eventos",
+      "short": "Pulseras de tela elástica con tu marca impresa o tejida y cierre deslizante seguro, para festivales, recintos y acceso VIP.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Tejido jacquard",
+        "Etiqueta tejida"
+      ],
+      "options": [
+        "Anchos de 13 / 15 / 20 / 25 mm",
+        "Talla única elástica",
+        "Cierre con cuenta deslizante"
+      ]
+    },
+    "rfid-nfc-wristbands": {
+      "name": "Pulseras RFID / NFC",
+      "short": "Pulseras elásticas o tejidas con chip RFID/NFC integrado para control de acceso, pagos sin efectivo y registro de asistentes.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Tejido jacquard",
+        "Encapsulado del chip"
+      ],
+      "options": [
+        "El tipo de chip se confirma en la cotización (p. ej., de la familia NTAG / MIFARE)",
+        "Numeración impresa o código QR a solicitud"
+      ],
+      "premiumNote": "Los chips de gama alta se cotizan según las especificaciones. Indícanos qué sistema utilizas y qué chip necesitas."
+    },
+    "disposable-woven-wristbands": {
+      "name": "Pulseras tejidas desechables",
+      "short": "Pulseras económicas de un solo uso con etiqueta tejida, para eventos de un día, piscinas, parques y promociones.",
+      "processes": [
+        "Etiqueta tejida",
+        "Impresión por transferencia térmica"
+      ],
+      "options": [
+        "El cierre adhesivo o con cuenta se confirma en la cotización"
+      ]
+    },
+    "printed-luggage-straps": {
+      "name": "Correas impresas para equipaje",
+      "short": "Correas anchas de tela impresa para reconocer el equipaje de inmediato. Ideales para marcas de viajes, aerolíneas y kits promocionales.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía"
+      ],
+      "options": [
+        "Ancho estándar de 50 mm (se confirma en la cotización)",
+        "Hebilla de liberación rápida"
+      ]
+    },
+    "tsa-lock-luggage-straps": {
+      "name": "Correas para equipaje con candado TSA",
+      "short": "Correas para equipaje con impresión personalizada y candado de combinación aceptado por la TSA. Seguridad y visibilidad de marca en una sola correa.",
+      "processes": [
+        "Sublimación por transferencia térmica"
+      ],
+      "options": [
+        "Ancho de 50 mm; el largo se confirma en la cotización",
+        "Candado de combinación TSA",
+        "Largo ajustable"
+      ]
+    },
+    "tsa-cross-luggage-straps": {
+      "name": "Correas cruzadas para equipaje con candado TSA",
+      "short": "Correas dobles cruzadas con candado TSA para una máxima sujeción en maletas grandes.",
+      "processes": [
+        "Sublimación por transferencia térmica"
+      ],
+      "options": [
+        "Configuración en cruz (X)",
+        "Candado de combinación TSA"
+      ]
+    },
+    "combination-lock-luggage-straps": {
+      "name": "Correas para equipaje con cierre de combinación",
+      "short": "Correas impresas para equipaje con hebilla de bloqueo de combinación estándar de 3 dígitos.",
+      "processes": [
+        "Sublimación por transferencia térmica"
+      ],
+      "options": [
+        "Cierre de combinación de 3 dígitos",
+        "El ancho y el largo se confirman en la cotización"
+      ]
+    },
+    "crossbody-phone-lanyards": {
+      "name": "Correas cruzadas para celular",
+      "short": "Correas cruzadas ajustables con pestaña de sujeción para llevar el celular con las manos libres. Para tiendas, eventos y viajes.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía"
+      ],
+      "options": [
+        "Largo ajustable",
+        "Incluye pestaña de sujeción para celular",
+        "Herrajes de metal o plástico"
+      ],
+      "premiumNote": "Las versiones con correa ancha tejida para el hombro y los conjuntos con estuche se cotizan según las especificaciones."
+    },
+    "flat-phone-straps": {
+      "name": "Correas planas para celular",
+      "short": "Correas sencillas de cinta plana para celular, con tu marca impresa y pestaña de sujeción.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía"
+      ],
+      "options": [
+        "El ajuste sencillo o doble se confirma en la cotización"
+      ]
+    },
+    "adjustable-phone-straps": {
+      "name": "Correas ajustables para celular",
+      "short": "Correas de largo ajustable para llevar el celular al cuello o cruzado sobre el cuerpo.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Tejido jacquard"
+      ],
+      "options": [
+        "Ajuste deslizante",
+        "Opciones de hebilla desmontable"
+      ],
+      "premiumNote": "Las versiones con correa ancha tejida para el hombro se cotizan según las especificaciones."
+    },
+    "custom-camera-straps": {
+      "name": "Correas personalizadas para cámaras",
+      "short": "Correas de cuello para cámaras, impresas o tejidas, con conectores de liberación rápida, para marcas de cámaras, estudios y tiendas.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Tejido jacquard"
+      ],
+      "options": [
+        "El ancho y el acolchado se confirman en la cotización",
+        "Hebillas de liberación rápida"
+      ]
+    },
+    "custom-dog-collars": {
+      "name": "Collares personalizados para perros",
+      "short": "Collares de poliéster para perros con tu diseño o logotipo impreso, en tallas XS–L.",
+      "processes": [
+        "Sublimación por transferencia térmica"
+      ],
+      "options": [
+        "Tallas XS / S / M / L",
+        "Hebilla de liberación lateral y argolla en D"
+      ]
+    },
+    "dog-collar-leash-sets": {
+      "name": "Juegos de collar y correa para perros",
+      "short": "Juegos de collar y correa con estampados a juego para marcas de productos para mascotas y programas de venta minorista.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Tejido jacquard"
+      ],
+      "options": [
+        "Mismo estampado en el collar y la correa",
+        "Juegos con arnés cotizados según las especificaciones"
+      ],
+      "premiumNote": "Los juegos con arnés se cotizan según las especificaciones."
+    },
+    "custom-printed-shoelaces": {
+      "name": "Cordones personalizados impresos para calzado",
+      "short": "Cordones planos impresos con logotipos, degradados o patrones, para marcas, equipos y promociones.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Impresión digital"
+      ],
+      "options": [
+        "Los largos se confirman en la cotización",
+        "Puntas de metal o plástico"
+      ]
+    },
+    "custom-ribbons": {
+      "name": "Cintas personalizadas",
+      "short": "Tiras de cinta impresas y cintas de premiación con gancho, para ceremonias, empaques y promociones.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía"
+      ],
+      "options": [
+        "El ancho y el largo se confirman en la cotización",
+        "Sujeción con gancho o clip"
+      ]
+    },
+    "webbing-belts": {
+      "name": "Cinturones de cinta tejida",
+      "short": "Cinturones personalizados de cinta tejida, con tu marca impresa o tejida y opciones de hebilla metálica.",
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Tejido jacquard"
+      ],
+      "options": [
+        "Los estilos de hebilla se confirman en la cotización"
+      ]
+    },
+    "abs-id-holder-badge-reel-sets": {
+      "name": "Juegos de portatarjetas ID de ABS con clip retráctil",
+      "options": [
+        "Portatarjetas de ABS de aprox. 68 × 110 mm",
+        "Clip retráctil incluido",
+        "Contenido del juego por confirmar en la cotización"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Portatarjetas vertical de ABS rígido con clip retráctil: un juego completo de identificación listo para entregar al personal."
+    },
+    "abs-slide-id-card-holders": {
+      "name": "Portatarjetas ID de ABS con tapa deslizante",
+      "options": [
+        "ABS rígido, aprox. 110 × 69 mm",
+        "Diseño con tapa deslizante",
+        "Compatible con tarjetas ID estándar (dimensiones interiores exactas por confirmar en la cotización)"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Portatarjetas ID de ABS rígido con tapa deslizante para acceder rápidamente a la tarjeta. Más resistentes que las fundas de PVC para el uso diario de tarjetas de acceso."
+    },
+    "aluminum-luggage-tags": {
+      "name": "Etiquetas para equipaje de aluminio anodizado",
+      "options": [
+        "Aluminio anodizado en varios colores",
+        "Lazo de cable de acero",
+        "Área de grabado por confirmar en la cotización"
+      ],
+      "processes": [
+        "Grabado láser (por confirmar en la cotización)",
+        "Producto en stock"
+      ],
+      "short": "Etiquetas para equipaje de aluminio anodizado en color, con superficie lisa para grabado y lazo de cable de acero. Ideales para regalos de viaje de alta gama y programas de aerolíneas."
+    },
+    "black-abs-id-card-holders": {
+      "name": "Portatarjetas ID de ABS negro",
+      "options": [
+        "ABS negro, con ranuras en ambos lados",
+        "Formato vertical",
+        "Capacidad de tarjetas por confirmar en la cotización"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Portatarjetas de ABS rígido en negro mate, con ranuras en ambos lados para llevar una tarjeta de acceso y una tarjeta ID. Su acabado sobrio disimula el desgaste."
+    },
+    "breakaway-safety-lanyards": {
+      "name": "Cintas portacredenciales con cierre de seguridad",
+      "options": [
+        "Ancho de 20 mm, largo de 860 + 100 mm",
+        "Cierre de seguridad de liberación por tirón y hebilla desmontable",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "processes": [
+        "Serigrafía",
+        "Sublimación por transferencia térmica"
+      ],
+      "short": "Cintas portacredenciales de poliéster para el personal, con un cierre de seguridad que se abre al tirar de la cinta y una hebilla desmontable. Indicadas para entornos de trabajo con riesgo de enganche."
+    },
+    "matte-badge-reels": {
+      "name": "Portacredenciales retráctiles con acabado mate",
+      "options": [
+        "Carcasa de ABS con acabado mate esmerilado",
+        "Cordón retráctil de 65 cm",
+        "Clip para cinturón y tira transparente"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Portacredenciales retráctiles de ABS con acabado mate esmerilado y un frente liso listo para personalizar con un logotipo. Una alternativa más elegante a los modelos básicos brillantes para el personal de empresa."
+    },
+    "pu-leather-luggage-tags": {
+      "name": "Etiquetas para equipaje de cuero sintético PU",
+      "options": [
+        "Cuero sintético PU con ventana frontal",
+        "Correa de sujeción incluida",
+        "Colores en stock por confirmar en la cotización"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Etiquetas para equipaje de cuero sintético PU con ventana transparente para tarjeta ID y correa de sujeción. Disponibles en colores clásicos que combinan con nuestras correas personalizadas para equipaje."
+    },
+    "recycled-polyester-lanyards": {
+      "name": "Cintas portacredenciales de poliéster con aspecto de material reciclado",
+      "options": [
+        "Ancho de 20 mm, largo de 900 mm",
+        "Colores lisos en tonos apagados",
+        "Composición del material por confirmar en la cotización"
+      ],
+      "processes": [
+        "Sublimación por transferencia térmica",
+        "Serigrafía"
+      ],
+      "short": "Cintas portacredenciales de poliéster para congresos, en tonos lisos apagados, con gancho metálico giratorio y acabado mate que imita el aspecto de un material reciclado. Documentación del material por confirmar en la cotización."
+    },
+    "retractable-badge-reels": {
+      "name": "Portacredenciales retráctiles",
+      "options": [
+        "Carcasa redonda de ABS de 32 mm",
+        "Cordón retráctil de 60–70 cm",
+        "Varios colores en stock"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Portacredenciales retráctiles de ABS con carcasa redonda, clip para cinturón y tira transparente. Una solución de uso diario para llevar la tarjeta ID en una cinta portacredenciales o en el cinturón."
+    },
+    "steel-cord-badge-reels": {
+      "name": "Portacredenciales retráctiles de alta resistencia con cable de acero",
+      "options": [
+        "Cable de acero con extensión de 65 cm",
+        "Mosquetón en la parte superior",
+        "Carcasa de ABS"
+      ],
+      "processes": [
+        "Producto en stock",
+        "Impresión del logotipo por confirmar en la cotización"
+      ],
+      "short": "Portacredenciales retráctiles de ABS con cable de acero y mosquetón, diseñados para almacenes, tareas de inspección y trabajos al aire libre donde los cordones de nailon se desgastan."
+    }
   }
- },
- "contact": {
-  "h1": "Solicita una cotización directa de fábrica",
-  "intro": "Envíanos el producto, la cantidad y la dirección de entrega. Te responderemos con un precio total que incluye el envío y una vista previa gratuita de tu diseño. Los diseños estándar no tienen costo de preparación."
- },
- "detail": {
-  "artwork": "Diseño",
-  "artworkVal": "Vista previa gratuita antes de producir; sin costo de preparación para diseños estándar",
-  "atPcs": "desde {moq} pzas.",
-  "backCatalog": "Volver al catálogo",
-  "confirmedInQuote": "Se confirma en la cotización",
-  "descFrom": "{name} al por mayor desde {price}/{unit} en pedidos de {moq} pzas. o más.",
-  "descQuote": "{name} — precio directo de fábrica.",
-  "exworksNote": "Precio en fábrica. El envío se cotiza según la dirección de entrega. Incluye el país, la ciudad y el código postal en tu solicitud para recibir un precio total.",
-  "from": "Desde",
-  "minOrder": "Pedido mínimo",
-  "moreIn": "Más en {cat}",
-  "offerDesc": "Precios mayoristas en fábrica por volumen, desde {price}/{unit} en pedidos de {moq} pzas. o más. El envío se cotiza según la dirección de entrega.",
-  "options": "Opciones",
-  "pcs": "pzas.",
-  "priceOnRequest": "Precio a cotizar",
-  "processes": "Técnicas de personalización",
-  "quantity": "Cantidad",
-  "quoteThis": "Solicitar una cotización para este producto",
-  "specs": "Especificaciones",
-  "specsVal": "Las medidas exactas, el material y los herrajes se confirman en la cotización",
-  "unitPrice": "Precio unitario (en fábrica)",
-  "viewImage": "Ver imagen {n}"
- },
- "footer": {
-  "about": "Lanyards, pulseras para eventos, correas para equipaje y cordones para celular personalizados y fabricados bajo pedido en Dongguan, China. Venta al por mayor y OEM desde 100 piezas.",
-  "allGuides": "Todas las guías →",
-  "allProducts": "Todos los productos y precios",
-  "guides": "Guías de compra",
-  "howItWorks": "Cómo hacer un pedido personalizado",
-  "ordering": "Pedidos",
-  "pricesNote": "Los precios en fábrica se expresan en USD. El envío se cotiza según la dirección de entrega.",
-  "products": "Productos",
-  "requestQuote": "Solicita una cotización directa de fábrica"
- },
- "form": {
-  "city": "Ciudad",
-  "cityPh": "Ciudad de entrega",
-  "contact": "Correo electrónico o WhatsApp",
-  "contactPh": "tu@empresa.com o +1 …",
-  "country": "País de destino",
-  "countryPh": "p. ej., México",
-  "errRequired": "Completa los campos obligatorios: producto, cantidad, país de destino, tu nombre y correo electrónico o WhatsApp.",
-  "fail": "No se pudo enviar la solicitud. Vuelve a intentarlo en un momento o contáctanos directamente por correo electrónico o WhatsApp.",
-  "message": "Mensaje",
-  "messagePh": "Medidas, colores, detalles del logo, fecha deseada: incluye todo lo que nos ayude a cotizar con precisión. El envío se cotiza según tu dirección de entrega. Cuanto más completa sea, más preciso será el precio total.",
-  "name": "Tu nombre",
-  "note": "Envíanos el producto, la cantidad y la dirección de entrega. Te responderemos con un precio total que incluye el envío. Sin costo de preparación para diseños estándar y con una vista previa gratuita antes de producir.",
-  "other": "Otro / Aún no lo sé",
-  "postal": "Código postal",
-  "postalPh": "ZIP / código postal",
-  "process": "Técnica de personalización",
-  "processAdvise": "No estoy seguro, necesito asesoría",
-  "processes": [
-   "Sublimación por transferencia térmica",
-   "Serigrafía",
-   "Tejido jacquard",
-   "Etiqueta tejida",
-   "Chip RFID / NFC",
-   "Otra"
-  ],
-  "product": "Producto",
-  "quantity": "Cantidad (pzas.)",
-  "quantityPh": "p. ej., 500",
-  "selectProduct": "Selecciona un producto…",
-  "sending": "Enviando…",
-  "submit": "Solicitar una cotización directa de fábrica",
-  "success": "Gracias. Tu solicitud se ha enviado. Te responderemos con los precios y el costo de envío a tu dirección."
- },
- "home": {
-  "allGuides": "Todas las guías de compra →",
-  "catalogEyebrow": "Catálogo",
-  "catalogH2": "Productos populares y precios desde",
-  "catalogP": "Precios en fábrica por pieza, en USD. El envío se cotiza según la dirección de entrega.",
-  "craftEyebrow": "Fabricación y calidad",
-  "craftH2": "Cuatro técnicas de personalización",
-  "craftP": "¿No sabes qué técnica conviene para tu diseño? Envíanoslo y te recomendaremos una al enviarte la vista previa gratuita.",
-  "crafts": [
-   [
-    "Sublimación por transferencia térmica",
-    "Impresión a todo color con calidad fotográfica de borde a borde. Ideal para degradados, patrones y logos con mucho detalle."
-   ],
-   [
-    "Serigrafía",
-    "Logos nítidos de uno o varios colores con un acabado promocional clásico."
-   ],
-   [
-    "Tejido jacquard",
-    "El logo se teje directamente en la correa: la opción prémium más duradera."
-   ],
-   [
-    "Etiquetas tejidas y chips",
-    "Identifica tus pulseras con una etiqueta tejida y agrega, de forma opcional, chips RFID/NFC para control de acceso y pagos sin efectivo."
-   ]
-  ],
-  "ctaMockup": "Solicitar una vista previa gratuita del diseño",
-  "ctaQuote": "Solicitar una cotización directa de fábrica",
-  "eyebrow": "Venta al por mayor y OEM · Dongguan, China",
-  "faqEyebrow": "Preguntas frecuentes",
-  "faqH2": "Lo primero que preguntan los compradores",
-  "faqs": [
-   [
-    "¿Cuál es el pedido mínimo?",
-    "La mayoría de los productos se pueden pedir desde 100 piezas (las pulseras elásticas para eventos, desde 300). Si necesitas varios diseños, consúltanos cómo se aplica el mínimo a tu pedido."
-   ],
-   [
-    "¿Cobran un costo de preparación?",
-    "Los diseños estándar no tienen costo de preparación. Para diseños no estándar, detallamos cualquier cargo de preparación en la cotización antes de que confirmes el pedido."
-   ],
-   [
-    "¿Puedo ver mi diseño antes de la producción?",
-    "Sí. Te enviamos una vista previa gratuita del diseño para que la apruebes antes de iniciar la producción. Las condiciones para las muestras físicas se confirman en la cotización."
-   ],
-   [
-    "¿Puedo hacer un pedido directo sin usar Alibaba?",
-    "Sí. Contacta directamente a nuestro equipo para obtener una cotización mayorista u OEM de nuestra fábrica en Dongguan: los mismos productos, comunicación directa y precios publicados en este sitio."
-   ],
-   [
-    "¿Cómo calculan el costo de envío?",
-    "Los precios de este sitio son en fábrica. Incluye tu dirección de entrega (país, ciudad y código postal) en la solicitud. Cotizaremos el envío a tu destino exacto para darte un precio total en una sola respuesta."
-   ],
-   [
-    "¿En qué formato debo enviar el diseño?",
-    "Los archivos vectoriales (AI, EPS, PDF, SVG) dan el resultado más nítido. También sirven los archivos PNG de alta resolución. Envíanos lo que tengas y te asesoraremos al preparar la vista previa."
-   ]
-  ],
-  "guidesEyebrow": "Guías de compra",
-  "guidesH2": "Lee esto antes de hacer tu pedido",
-  "guidesP": "Materiales, métodos de impresión, cantidades mínimas y precios de fábrica para compradores mayoristas que comparan proveedores.",
-  "h1": "Lanyards, pulseras y correas personalizadas, directo de nuestra fábrica en Dongguan",
-  "heroAlt": "Lanyards personalizados, pulseras para eventos y una correa TSA para equipaje",
-  "linesEyebrow": "Líneas de productos",
-  "linesH2": "Cuatro líneas principales, fabricadas bajo pedido",
-  "linesP": "Personalizamos cada producto con tu logo, tus colores y los herrajes que elijas. Consulta los precios por volumen en la página de cada producto sin tener que pedir una lista.",
-  "pcs": "pzas.",
-  "point1a": "Sin costo de preparación",
-  "point1b": "en diseños estándar",
-  "point2a": "Vista previa gratuita",
-  "point2b": "antes de la producción",
-  "point3": "Control de calidad antes del envío",
-  "pricingEyebrow": "Precios transparentes",
-  "pricingH2": "Precios por volumen publicados, sin cargos ocultos",
-  "pricingP": "Dos ejemplos del catálogo. Cada página de producto muestra los mismos niveles de cantidad: 100 / 500 / 1,000 piezas. El precio final se confirma en la cotización según el diseño y las especificaciones.",
-  "processEyebrow": "Pedidos",
-  "processH2": "Cómo hacer un pedido personalizado",
-  "qc": [
-   "Verificación de la posición del diseño y la alineación de la impresión con la vista previa aprobada",
-   "Comparación de los colores con el diseño confirmado",
-   "Prueba de funcionamiento de ganchos, hebillas, cierres de seguridad y candados",
-   "Inspección de las costuras y los bordes de la cinta tejida",
-   "Conteo de unidades y revisión del empaque antes de sellar las cajas",
-   "Pruebas de lectura de chips por muestreo en pedidos con RFID/NFC"
-  ],
-  "qcH3": "Controles de calidad antes del envío",
-  "quantity": "Cantidad",
-  "quoteEyebrow": "Cotización",
-  "quoteH2": "Envíanos el producto, la cantidad y la dirección para recibir un precio total",
-  "quoteP": "Dinos qué necesitas y a dónde debemos enviarlo. Te responderemos con el precio de los productos, una vista previa gratuita del diseño y el costo de envío a tu dirección.",
-  "readGuide": "Leer la guía →",
-  "seeAll": "Ver los 23 productos →",
-  "shippingNote": "El envío no está incluido y se cotiza según tu dirección de entrega. Incluye el país, la ciudad y el código postal en tu solicitud para recibir un precio total.",
-  "steps": [
-   [
-    "Envíanos los detalles de tu pedido",
-    "Indícanos el tipo de producto, la cantidad y la dirección de entrega, y comparte tu diseño."
-   ],
-   [
-    "Revisa tu cotización",
-    "Confirma las especificaciones, el precio de los productos y el costo de envío a tu dirección."
-   ],
-   [
-    "Aprueba la vista previa",
-    "Revisa la vista previa gratuita y confirma el diseño final."
-   ],
-   [
-    "Iniciamos la producción",
-    "Fabricamos tu pedido según las especificaciones aprobadas."
-   ],
-   [
-    "Inspeccionamos y enviamos",
-    "Revisamos tu pedido antes de enviarlo y te compartimos los datos de seguimiento."
-   ]
-  ],
-  "sub": "Diya Custom Straps fabrica lanyards, pulseras para eventos, correas para equipaje y cordones para celular personalizados para compradores mayoristas y OEM. Haz tu pedido desde 100 piezas, con una vista previa gratuita del diseño y sin costo de preparación para diseños estándar.",
-  "unitPrice": "Precio unitario (en fábrica)",
-  "viewProducts": "Ver productos y precios →",
-  "why": [
-   [
-    "100 pzas.",
-    "Pedido mínimo de 100 piezas",
-    "Empieza con un pedido pequeño para un evento, un lanzamiento de producto o un diseño nuevo, sin comprometerte a comprar miles de piezas."
-   ],
-   [
-    "$0",
-    "Sin costo de preparación",
-    "Los diseños estándar no tienen costo de preparación. Si tu diseño no es estándar, te confirmaremos cualquier cargo en la cotización antes de que hagas el pedido."
-   ],
-   [
-    "Gratis",
-    "Vista previa gratuita del diseño",
-    "Revisa cómo quedará tu diseño antes de autorizar la producción."
-   ],
-   [
-    "ES",
-    "Atención en español",
-    "Habla de las especificaciones, el diseño y los detalles del pedido directamente con nuestro equipo, sin intermediarios."
-   ],
-   [
-    "QC",
-    "Inspección antes del envío",
-    "Inspeccionamos tu pedido antes de enviarlo y cotizamos el envío según tu dirección de entrega."
-   ]
-  ],
-  "whyEyebrow": "Por qué elegir Diya",
-  "whyH2": "Trabaja directamente con la fábrica",
-  "whyP": "Compara nuestra oferta con cualquier anuncio en una plataforma de venta: tenemos un pedido mínimo de 100 piezas, precios publicados y un equipo que te responde en tu idioma con una vista previa del diseño, no con un PDF de precios."
- },
- "meta": {
-  "contactDesc": "Cotiza lanyards, pulseras y correas personalizadas de fábrica. Envía el producto, la cantidad y la dirección para recibir el precio con envío y una vista previa.",
-  "contactTitle": "Contacto y solicitud de cotización",
-  "defaultTitle": "Diya Custom Straps — Lanyards, pulseras y correas personalizadas al por mayor",
-  "homeDesc": "Lanyards, pulseras y correas personalizadas de fábrica en Dongguan. Venta al por mayor y OEM desde 100 piezas, con vista previa gratuita del diseño.",
-  "productsDesc": "23 productos personalizados: lanyards, pulseras para eventos, correas para equipaje y más. Consulta los precios mayoristas en fábrica desde 100 piezas.",
-  "productsTitle": "Productos y precios al por mayor"
- },
- "nav": {
-  "blog": "Blog",
-  "contact": "Contacto",
-  "lanyards": "Lanyards",
-  "luggage": "Correas para equipaje",
-  "menu": "Menú",
-  "products": "Productos",
-  "quote": "Solicitar cotización",
-  "wristbands": "Pulseras"
- },
- "productsPage": {
-  "all": "Todos los productos",
-  "h1": "Productos y precios al por mayor",
-  "intro": "Todos los precios son en fábrica, en USD por pieza para la cantidad indicada. El envío se cotiza según la dirección de entrega. Las versiones prémium o de mayor ancho se cotizan por separado. Consulta la página de cada producto.",
-  "showing": "Se muestran {n} de {total} productos"
- },
- "units": {
-  "pair": "par",
-  "pc": "pza.",
-  "set": "juego"
- },
- "products": {
-  "custom-printed-lanyards": {
-   "name": "Lanyards personalizados impresos",
-   "short": "Cintas de poliéster con impresión a todo color por transferencia térmica o serigrafía, con opciones de gancho metálico, cierre de seguridad y hebilla.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Serigrafía"
-   ],
-   "options": [
-    "Anchos de 15 / 20 / 25 mm (se confirman en la cotización)",
-    "Mosquetón metálico / gancho giratorio",
-    "Hebilla de seguridad que se abre con un tirón",
-    "Hebilla desmontable"
-   ]
-  },
-  "jacquard-woven-lanyards": {
-   "name": "Lanyards tejidos en jacquard",
-   "short": "Tu logotipo se teje directamente en la cinta para darles un acabado duradero y de alta calidad a los lanyards para personal y conferencias.",
-   "processes": [
-    "Tejido jacquard"
-   ],
-   "options": [
-    "Anchos estándar de 20 / 25 mm",
-    "Versión ancha de 32 mm cotizada según las especificaciones",
-    "Gancho tipo pico de águila o mosquetón"
-   ],
-   "premiumNote": "La versión ancha de jacquard de 32 mm se cotiza según las especificaciones."
-  },
-  "keychain-wrist-lanyards": {
-   "name": "Llaveros con cinta de muñeca",
-   "short": "Cintas cortas impresas para la muñeca, con mosquetón en D o argolla para llaves. Un artículo promocional de eficacia comprobada.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Serigrafía",
-    "Tejido jacquard"
-   ],
-   "options": [
-    "Anchos de 20 / 25 mm",
-    "Mosquetón en D / mosquetón tipo langosta / argolla partida para llaves"
-   ]
-  },
-  "clear-pvc-id-card-holders": {
-   "name": "Portagafetes de PVC transparente",
-   "short": "Portagafetes transparentes de PVC para credenciales y tarjetas de acceso de tamaño estándar, en formato horizontal o vertical.",
-   "processes": [
-    "Producto de inventario",
-    "Logotipo impreso opcional (ver la versión impresa)"
-   ],
-   "options": [
-    "Horizontal / vertical",
-    "Compatible con credenciales de tamaño estándar (las medidas exactas se confirman en la cotización)"
-   ]
-  },
-  "printed-pvc-id-card-holders": {
-   "name": "Portagafetes de PVC impresos",
-   "short": "Portagafetes de PVC con tu logotipo impreso en el marco. Combínalos con lanyards personalizados para armar un juego completo de identificación.",
-   "processes": [
-    "Impresión del logotipo en el marco"
-   ],
-   "options": [
-    "Horizontal / vertical",
-    "Los colores disponibles para el marco se confirman en la cotización"
-   ]
-  },
-  "pu-leather-id-card-holders": {
-   "name": "Portagafetes de cuero sintético PU",
-   "short": "Portagafetes de cuero sintético PU en colores de inventario, para dar una presentación más formal al personal y a los visitantes.",
-   "processes": [
-    "Producto de inventario"
-   ],
-   "options": [
-    "Los colores en inventario se confirman en la cotización",
-    "Opción de combinar con un lanyard"
-   ],
-   "premiumNote": "Las versiones de cuero genuino se cotizan según las especificaciones."
-  },
-  "custom-pu-leather-id-holders": {
-   "name": "Portagafetes personalizados de cuero sintético PU",
-   "short": "Portagafetes de cuero sintético PU con tu logotipo impreso o grabado en bajo relieve, para regalos corporativos, hoteles y eventos exclusivos.",
-   "processes": [
-    "Impresión UV / digital",
-    "Grabado en bajo relieve (se confirma en la cotización)"
-   ],
-   "options": [
-    "El color y la disposición de las ranuras para tarjetas se confirman en la cotización"
-   ],
-   "premiumNote": "Las versiones de cuero genuino se cotizan según las especificaciones."
-  },
-  "elastic-event-wristbands": {
-   "name": "Pulseras elásticas para eventos",
-   "short": "Pulseras de tela elástica con tu marca impresa o tejida y cierre deslizante seguro, para festivales, recintos y acceso VIP.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Tejido jacquard",
-    "Etiqueta tejida"
-   ],
-   "options": [
-    "Anchos de 13 / 15 / 20 / 25 mm",
-    "Talla única elástica",
-    "Cierre con cuenta deslizante"
-   ]
-  },
-  "rfid-nfc-wristbands": {
-   "name": "Pulseras RFID / NFC",
-   "short": "Pulseras elásticas o tejidas con chip RFID/NFC integrado para control de acceso, pagos sin efectivo y registro de asistentes.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Tejido jacquard",
-    "Encapsulado del chip"
-   ],
-   "options": [
-    "El tipo de chip se confirma en la cotización (p. ej., de la familia NTAG / MIFARE)",
-    "Numeración impresa o código QR a solicitud"
-   ],
-   "premiumNote": "Los chips de gama alta se cotizan según las especificaciones. Indícanos qué sistema utilizas y qué chip necesitas."
-  },
-  "disposable-woven-wristbands": {
-   "name": "Pulseras tejidas desechables",
-   "short": "Pulseras económicas de un solo uso con etiqueta tejida, para eventos de un día, piscinas, parques y promociones.",
-   "processes": [
-    "Etiqueta tejida",
-    "Impresión por transferencia térmica"
-   ],
-   "options": [
-    "El cierre adhesivo o con cuenta se confirma en la cotización"
-   ]
-  },
-  "printed-luggage-straps": {
-   "name": "Correas impresas para equipaje",
-   "short": "Correas anchas de tela impresa para reconocer el equipaje de inmediato. Ideales para marcas de viajes, aerolíneas y kits promocionales.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Serigrafía"
-   ],
-   "options": [
-    "Ancho estándar de 50 mm (se confirma en la cotización)",
-    "Hebilla de liberación rápida"
-   ]
-  },
-  "tsa-lock-luggage-straps": {
-   "name": "Correas para equipaje con candado TSA",
-   "short": "Correas para equipaje con impresión personalizada y candado de combinación aceptado por la TSA. Seguridad y visibilidad de marca en una sola correa.",
-   "processes": [
-    "Sublimación por transferencia térmica"
-   ],
-   "options": [
-    "Ancho de 50 mm; el largo se confirma en la cotización",
-    "Candado de combinación TSA",
-    "Largo ajustable"
-   ]
-  },
-  "tsa-cross-luggage-straps": {
-   "name": "Correas cruzadas para equipaje con candado TSA",
-   "short": "Correas dobles cruzadas con candado TSA para una máxima sujeción en maletas grandes.",
-   "processes": [
-    "Sublimación por transferencia térmica"
-   ],
-   "options": [
-    "Configuración en cruz (X)",
-    "Candado de combinación TSA"
-   ]
-  },
-  "combination-lock-luggage-straps": {
-   "name": "Correas para equipaje con cierre de combinación",
-   "short": "Correas impresas para equipaje con hebilla de bloqueo de combinación estándar de 3 dígitos.",
-   "processes": [
-    "Sublimación por transferencia térmica"
-   ],
-   "options": [
-    "Cierre de combinación de 3 dígitos",
-    "El ancho y el largo se confirman en la cotización"
-   ]
-  },
-  "crossbody-phone-lanyards": {
-   "name": "Correas cruzadas para celular",
-   "short": "Correas cruzadas ajustables con pestaña de sujeción para llevar el celular con las manos libres. Para tiendas, eventos y viajes.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Serigrafía"
-   ],
-   "options": [
-    "Largo ajustable",
-    "Incluye pestaña de sujeción para celular",
-    "Herrajes de metal o plástico"
-   ],
-   "premiumNote": "Las versiones con correa ancha tejida para el hombro y los conjuntos con estuche se cotizan según las especificaciones."
-  },
-  "flat-phone-straps": {
-   "name": "Correas planas para celular",
-   "short": "Correas sencillas de cinta plana para celular, con tu marca impresa y pestaña de sujeción.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Serigrafía"
-   ],
-   "options": [
-    "El ajuste sencillo o doble se confirma en la cotización"
-   ]
-  },
-  "adjustable-phone-straps": {
-   "name": "Correas ajustables para celular",
-   "short": "Correas de largo ajustable para llevar el celular al cuello o cruzado sobre el cuerpo.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Tejido jacquard"
-   ],
-   "options": [
-    "Ajuste deslizante",
-    "Opciones de hebilla desmontable"
-   ],
-   "premiumNote": "Las versiones con correa ancha tejida para el hombro se cotizan según las especificaciones."
-  },
-  "custom-camera-straps": {
-   "name": "Correas personalizadas para cámaras",
-   "short": "Correas de cuello para cámaras, impresas o tejidas, con conectores de liberación rápida, para marcas de cámaras, estudios y tiendas.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Tejido jacquard"
-   ],
-   "options": [
-    "El ancho y el acolchado se confirman en la cotización",
-    "Hebillas de liberación rápida"
-   ]
-  },
-  "custom-dog-collars": {
-   "name": "Collares personalizados para perros",
-   "short": "Collares de poliéster para perros con tu diseño o logotipo impreso, en tallas XS–L.",
-   "processes": [
-    "Sublimación por transferencia térmica"
-   ],
-   "options": [
-    "Tallas XS / S / M / L",
-    "Hebilla de liberación lateral y argolla en D"
-   ]
-  },
-  "dog-collar-leash-sets": {
-   "name": "Juegos de collar y correa para perros",
-   "short": "Juegos de collar y correa con estampados a juego para marcas de productos para mascotas y programas de venta minorista.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Tejido jacquard"
-   ],
-   "options": [
-    "Mismo estampado en el collar y la correa",
-    "Juegos con arnés cotizados según las especificaciones"
-   ],
-   "premiumNote": "Los juegos con arnés se cotizan según las especificaciones."
-  },
-  "custom-printed-shoelaces": {
-   "name": "Cordones personalizados impresos para calzado",
-   "short": "Cordones planos impresos con logotipos, degradados o patrones, para marcas, equipos y promociones.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Impresión digital"
-   ],
-   "options": [
-    "Los largos se confirman en la cotización",
-    "Puntas de metal o plástico"
-   ]
-  },
-  "custom-ribbons": {
-   "name": "Cintas personalizadas",
-   "short": "Tiras de cinta impresas y cintas de premiación con gancho, para ceremonias, empaques y promociones.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Serigrafía"
-   ],
-   "options": [
-    "El ancho y el largo se confirman en la cotización",
-    "Sujeción con gancho o clip"
-   ]
-  },
-  "webbing-belts": {
-   "name": "Cinturones de cinta tejida",
-   "short": "Cinturones personalizados de cinta tejida, con tu marca impresa o tejida y opciones de hebilla metálica.",
-   "processes": [
-    "Sublimación por transferencia térmica",
-    "Tejido jacquard"
-   ],
-   "options": [
-    "Los estilos de hebilla se confirman en la cotización"
-   ]
-  }
- }
 }

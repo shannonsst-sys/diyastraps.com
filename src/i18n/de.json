@@ -1,571 +1,701 @@
 {
- "card": {
-  "atPcs": "ab {moq} Stück · ab Werk",
-  "from": "Ab",
-  "priceOnRequest": "Preis auf Anfrage",
-  "quotedBySpec": "Preis je nach Spezifikation · ab Werk",
-  "viewDetails": "Details ansehen",
-  "getQuote": "Angebot anfordern",
-  "whatsapp": "Per WhatsApp chatten"
- },
- "categories": {
-  "lanyards": {
-   "blurb": "Lanyards mit Ihrem Logo für Mitarbeiterausweise, Konferenz-Badges und Veranstaltungsausweise.",
-   "name": "Individuelle Lanyards mit Logo",
-   "short": "Lanyards"
+  "card": {
+    "atPcs": "ab {moq} Stück · ab Werk",
+    "from": "Ab",
+    "priceOnRequest": "Preis auf Anfrage",
+    "quotedBySpec": "Preis je nach Spezifikation · ab Werk",
+    "viewDetails": "Details ansehen",
+    "getQuote": "Angebot anfordern",
+    "whatsapp": "Per WhatsApp chatten"
   },
-  "luggage": {
-   "blurb": "Mit Koffergurten in Ihrem Design lässt sich Gepäck leichter erkennen – ideal für Reiseprogramme, den Einzelhandel und Werbesets.",
-   "name": "Individuelle Koffergurte mit Logo",
-   "short": "Koffergurte"
+  "categories": {
+    "lanyards": {
+      "blurb": "Lanyards mit Ihrem Logo für Mitarbeiterausweise, Konferenz-Badges und Veranstaltungsausweise.",
+      "name": "Individuelle Lanyards mit Logo",
+      "short": "Lanyards"
+    },
+    "luggage": {
+      "blurb": "Mit Koffergurten in Ihrem Design lässt sich Gepäck leichter erkennen – ideal für Reiseprogramme, den Einzelhandel und Werbesets.",
+      "name": "Individuelle Koffergurte mit Logo",
+      "short": "Koffergurte"
+    },
+    "more": {
+      "blurb": "Kameragurte, Hundehalsbänder und -leinen, Schnürsenkel, Schmuckbänder und Gurtbandgürtel nach Ihren Vorgaben.",
+      "name": "Weitere individuell gefertigte Gurte und Bänder",
+      "short": "Weitere Gurte und Bänder"
+    },
+    "phone": {
+      "blurb": "Mit Handy-Lanyards mit Ihrem Logo bleibt das Smartphone griffbereit – für den Einzelhandel, Veranstaltungen und als Werbegeschenk.",
+      "name": "Individuelle Handy-Lanyards mit Logo",
+      "short": "Handy-Lanyards"
+    },
+    "wristbands": {
+      "blurb": "Event-Armbänder in Ihrem Design für die Einlasskontrolle, zur Kennzeichnung von Gästen und für Werbeaktionen bei Veranstaltungen.",
+      "name": "Individuelle Event-Armbänder mit Logo",
+      "short": "Event-Armbänder"
+    }
   },
-  "more": {
-   "blurb": "Kameragurte, Hundehalsbänder und -leinen, Schnürsenkel, Schmuckbänder und Gurtbandgürtel nach Ihren Vorgaben.",
-   "name": "Weitere individuell gefertigte Gurte und Bänder",
-   "short": "Weitere Gurte und Bänder"
+  "contact": {
+    "h1": "Angebot direkt beim Hersteller anfragen",
+    "intro": "Nennen Sie uns Produkt, Stückzahl und Lieferadresse. Sie erhalten einen Gesamtpreis inklusive Versand und eine kostenlose Designvorschau. Bei Standarddesigns fallen keine Einrichtungskosten an."
   },
-  "phone": {
-   "blurb": "Mit Handy-Lanyards mit Ihrem Logo bleibt das Smartphone griffbereit – für den Einzelhandel, Veranstaltungen und als Werbegeschenk.",
-   "name": "Individuelle Handy-Lanyards mit Logo",
-   "short": "Handy-Lanyards"
+  "detail": {
+    "artwork": "Design",
+    "artworkVal": "Kostenlose Designvorschau vor Produktionsbeginn; keine Einrichtungskosten bei Standarddesigns",
+    "atPcs": "ab {moq} Stück",
+    "backCatalog": "Zurück zum Katalog",
+    "confirmedInQuote": "Wird im Angebot bestätigt",
+    "descFrom": "{name} im Großhandel ab {price}/{unit} bei Abnahme von mindestens {moq} Stück.",
+    "descQuote": "{name} – Preise direkt vom Hersteller.",
+    "exworksNote": "Preis ab Werk. Die Versandkosten richten sich nach der Lieferadresse. Geben Sie in Ihrer Anfrage Land, Ort und Postleitzahl an, damit wir Ihnen einen Gesamtpreis nennen können.",
+    "from": "Ab",
+    "minOrder": "Mindestbestellmenge",
+    "moreIn": "Weitere Produkte in {cat}",
+    "offerDesc": "Gestaffelte Großhandelspreise ab Werk: ab {price}/{unit} bei Abnahme von mindestens {moq} Stück. Die Versandkosten richten sich nach der Lieferadresse.",
+    "options": "Optionen",
+    "pcs": "Stück",
+    "priceOnRequest": "Preis auf Anfrage",
+    "processes": "Veredelungsverfahren",
+    "quantity": "Stückzahl",
+    "quoteThis": "Angebot für dieses Produkt anfragen",
+    "specs": "Spezifikationen",
+    "specsVal": "Genaue Maße, Material und Zubehör werden im Angebot bestätigt",
+    "unitPrice": "Stückpreis (ab Werk)",
+    "viewImage": "Bild {n} ansehen"
   },
-  "wristbands": {
-   "blurb": "Event-Armbänder in Ihrem Design für die Einlasskontrolle, zur Kennzeichnung von Gästen und für Werbeaktionen bei Veranstaltungen.",
-   "name": "Individuelle Event-Armbänder mit Logo",
-   "short": "Event-Armbänder"
+  "footer": {
+    "about": "Lanyards, Event-Armbänder, Koffergurte und Handy-Lanyards nach Ihren Vorgaben, gefertigt in Dongguan, China. Großhandel und OEM ab 100 Stück.",
+    "allGuides": "Alle Ratgeber →",
+    "allProducts": "Alle Produkte und Preise",
+    "guides": "Einkaufsratgeber",
+    "howItWorks": "So läuft eine individuelle Bestellung ab",
+    "ordering": "Bestellung",
+    "pricesNote": "Preise in USD ab Werk. Die Versandkosten richten sich nach der Lieferadresse.",
+    "products": "Produkte",
+    "requestQuote": "Angebot direkt beim Hersteller anfragen"
+  },
+  "form": {
+    "city": "Ort",
+    "cityPh": "Ort der Lieferung",
+    "contact": "E-Mail oder WhatsApp",
+    "contactPh": "you@company.com oder +1 …",
+    "country": "Lieferland",
+    "countryPh": "z. B. Deutschland",
+    "errRequired": "Bitte füllen Sie die Pflichtfelder aus: Produkt, Stückzahl, Lieferland, Ihr Name und E-Mail oder WhatsApp.",
+    "fail": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es gleich noch einmal oder kontaktieren Sie uns direkt per E-Mail oder WhatsApp.",
+    "message": "Nachricht",
+    "messagePh": "Maße, Farben, Angaben zum Logo, Wunschtermin – alles, was uns bei der Angebotserstellung hilft. Wir berechnen den Versand anhand Ihrer Lieferadresse. Je vollständiger die Adresse, desto genauer der Gesamtpreis.",
+    "name": "Ihr Name",
+    "note": "Nennen Sie uns Produkt, Stückzahl und Lieferadresse. Sie erhalten einen Gesamtpreis inklusive Versand. Keine Einrichtungskosten bei Standarddesigns; kostenlose Designvorschau vor Produktionsbeginn.",
+    "other": "Sonstiges / noch nicht sicher",
+    "postal": "Postleitzahl",
+    "postalPh": "Postleitzahl",
+    "process": "Veredelungsverfahren",
+    "processAdvise": "Noch unsicher – bitte beraten Sie mich",
+    "processes": [
+      "Sublimationsdruck",
+      "Siebdruck",
+      "Jacquardwebung",
+      "Webetikett",
+      "RFID / NFC-Chip",
+      "Sonstiges"
+    ],
+    "product": "Produkt",
+    "quantity": "Menge (Stück)",
+    "quantityPh": "z. B. 500",
+    "selectProduct": "Produkt auswählen…",
+    "sending": "Wird gesendet…",
+    "submit": "Angebot direkt beim Hersteller anfragen",
+    "success": "Vielen Dank – Ihre Anfrage wurde gesendet. Sie erhalten von uns die Produktpreise und die Versandkosten für Ihre Lieferadresse."
+  },
+  "home": {
+    "allGuides": "Alle Einkaufsratgeber →",
+    "catalogEyebrow": "Katalog",
+    "catalogH2": "Beliebte Produkte und Einstiegspreise",
+    "catalogP": "Stückpreise in USD ab Werk. Die Versandkosten richten sich nach der Lieferadresse.",
+    "craftEyebrow": "Verarbeitung und Qualität",
+    "craftH2": "Vier Verfahren zur individuellen Gestaltung",
+    "craftP": "Sie sind sich nicht sicher, welches Verfahren zu Ihrem Motiv passt? Senden Sie uns Ihr Design. Zusammen mit der kostenlosen Designvorschau empfehlen wir Ihnen das passende Verfahren.",
+    "crafts": [
+      [
+        "Sublimationsdruck",
+        "Randloser Vollfarbdruck in Fotoqualität. Besonders geeignet für Farbverläufe, Muster und detailreiche Logos."
+      ],
+      [
+        "Siebdruck",
+        "Konturenscharfe ein- oder mehrfarbige Logos im klassischen Werbeartikel-Look."
+      ],
+      [
+        "Jacquardwebung",
+        "Ihr Logo wird direkt in das Band eingewebt – die langlebigste und hochwertigste Variante."
+      ],
+      [
+        "Webetiketten und Chips",
+        "Armbänder mit Webetikett in Ihrem Design, auf Wunsch mit RFID/NFC-Chips für Zutrittskontrolle und bargeldlose Zahlung."
+      ]
+    ],
+    "ctaMockup": "Kostenlose Designvorschau anfragen",
+    "ctaQuote": "Angebot direkt beim Hersteller anfragen",
+    "eyebrow": "Großhandel und OEM · Dongguan, China",
+    "faqEyebrow": "FAQ",
+    "faqH2": "Häufige Fragen von Einkäufern",
+    "faqs": [
+      [
+        "Wie hoch ist die Mindestbestellmenge?",
+        "Die meisten Produkte sind ab 100 Stück erhältlich, elastische Event-Armbänder ab 300. Wenn Sie mehrere Designs benötigen, klären wir gerne, wie die Mindestmenge für Ihre Bestellung gilt."
+      ],
+      [
+        "Fallen Einrichtungskosten an?",
+        "Bei Standarddesigns fallen keine Einrichtungskosten an. Bei Sonderdesigns weisen wir etwaige Einrichtungskosten im Angebot aus, bevor Sie bestellen."
+      ],
+      [
+        "Kann ich mein Design vor der Produktion sehen?",
+        "Ja. Vor Produktionsbeginn erhalten Sie eine kostenlose Designvorschau zur Freigabe. Die Konditionen für physische Muster bestätigen wir im Angebot."
+      ],
+      [
+        "Kann ich direkt bestellen, ohne Alibaba zu nutzen?",
+        "Ja. Fragen Sie unser Team direkt nach einem Großhandels- oder OEM-Angebot von unserem Werk in Dongguan. Sie erhalten dieselben Produkte, sprechen direkt mit uns und finden die Preise auf dieser Website."
+      ],
+      [
+        "Wie werden die Versandkosten berechnet?",
+        "Die Preise auf dieser Website gelten ab Werk. Geben Sie in Ihrer Anfrage die Lieferadresse mit Land, Ort und Postleitzahl an. Wir berechnen den Versand für diese Adresse und nennen Ihnen einen Gesamtpreis."
+      ],
+      [
+        "Welche Dateien benötigen Sie für mein Design?",
+        "Vektordateien (AI, EPS, PDF, SVG) liefern die schärfsten Ergebnisse. Hochauflösende PNG sind ebenfalls geeignet. Senden Sie uns, was Ihnen vorliegt – wir beraten Sie bei der Erstellung der Designvorschau."
+      ]
+    ],
+    "guidesEyebrow": "Einkaufsratgeber",
+    "guidesH2": "Was Sie vor der Bestellung wissen sollten",
+    "guidesP": "Materialien, Druckverfahren, Mindestbestellmengen und Werkspreise – für Großhandelseinkäufer, die Lieferanten vergleichen.",
+    "h1": "Individuelle Lanyards, Armbänder und Gurte – direkt aus unserem Werk in Dongguan",
+    "heroAlt": "Individuelle Lanyards, Event-Armbänder und ein TSA-Koffergurt",
+    "linesEyebrow": "Produktlinien",
+    "linesH2": "Vier Hauptproduktlinien, nach Ihren Vorgaben gefertigt",
+    "linesP": "Jedes Produkt wird mit Ihrem Logo, Ihren Farben und dem gewünschten Zubehör gefertigt. Die Staffelpreise stehen auf jeder Produktseite – Sie müssen keine Preisliste anfordern.",
+    "pcs": "Stück",
+    "point1a": "Keine Einrichtungskosten",
+    "point1b": "bei Standarddesigns",
+    "point2a": "Kostenlose Designvorschau",
+    "point2b": "vor Produktionsbeginn",
+    "point3": "Qualitätsprüfung vor dem Versand",
+    "pricingEyebrow": "Transparente Preise",
+    "pricingH2": "Veröffentlichte Staffelpreise ohne versteckte Gebühren",
+    "pricingP": "Zwei Beispiele aus dem Katalog. Auf jeder Produktseite stehen dieselben Mengenstaffeln: 100 / 500 / 1.000 Stück. Den endgültigen Preis bestätigen wir im Angebot auf Basis Ihres Designs und Ihrer Spezifikationen.",
+    "processEyebrow": "Bestellung",
+    "processH2": "So läuft eine individuelle Bestellung ab",
+    "qc": [
+      "Abgleich von Motivposition und Passgenauigkeit des Drucks mit der freigegebenen Designvorschau",
+      "Farbabgleich mit dem bestätigten Design",
+      "Funktionsprüfung von Karabinern, Schnallen, Sicherheitsverschlüssen und Schlössern",
+      "Prüfung der Nähte und Gurtbandkanten",
+      "Mengen- und Verpackungskontrolle vor dem Verschließen der Kartons",
+      "Stichproben zur Lesbarkeit der Chips bei RFID/NFC-Bestellungen"
+    ],
+    "qcH3": "Qualitätskontrollen vor dem Versand",
+    "quantity": "Stückzahl",
+    "quoteEyebrow": "Angebot anfragen",
+    "quoteH2": "Produkt, Stückzahl und Lieferadresse angeben – einen Gesamtpreis erhalten",
+    "quoteP": "Teilen Sie uns mit, was Sie benötigen und wohin wir liefern sollen. Sie erhalten die Produktpreise, eine kostenlose Designvorschau und die Versandkosten für Ihre Lieferadresse.",
+    "readGuide": "Ratgeber lesen →",
+    "seeAll": "Alle 23 Produkte ansehen →",
+    "shippingNote": "Der Versand ist nicht im Preis enthalten und wird anhand Ihrer Lieferadresse berechnet. Geben Sie in Ihrer Anfrage Land, Ort und Postleitzahl an, damit wir Ihnen einen Gesamtpreis nennen können.",
+    "steps": [
+      [
+        "Anforderungen mitteilen",
+        "Senden Sie uns Produkttyp, Stückzahl, Designvorlage und Lieferadresse."
+      ],
+      [
+        "Angebot prüfen",
+        "Prüfen und bestätigen Sie die Spezifikationen, Produktpreise und Versandkosten für Ihre Lieferadresse."
+      ],
+      [
+        "Designvorschau freigeben",
+        "Prüfen Sie die kostenlose Designvorschau und geben Sie das endgültige Design frei."
+      ],
+      [
+        "Produktion starten",
+        "Wir fertigen Ihre Bestellung nach den freigegebenen Spezifikationen."
+      ],
+      [
+        "Prüfen und versenden",
+        "Wir prüfen Ihre Bestellung vor dem Versand und senden Ihnen die Daten zur Sendungsverfolgung."
+      ]
+    ],
+    "sub": "Diya Custom Straps fertigt individuelle Lanyards, Event-Armbänder, Koffergurte und Handy-Lanyards für Großhandels- und OEM-Kunden. Bestellen Sie ab 100 Stück mit kostenloser Designvorschau und ohne Einrichtungskosten bei Standarddesigns.",
+    "unitPrice": "Stückpreis (ab Werk)",
+    "viewProducts": "Produkte und Preise ansehen →",
+    "why": [
+      [
+        "100 Stück",
+        "Mindestbestellmenge: 100 Stück",
+        "Starten Sie mit einer kleineren Bestellung für eine Veranstaltung, eine Produkteinführung oder ein neues Design, ohne gleich mehrere Tausend Stück abzunehmen."
+      ],
+      [
+        "$0",
+        "Keine Einrichtungskosten",
+        "Bei Standarddesigns fallen keine Einrichtungskosten an. Bei Sonderdesigns weisen wir etwaige Kosten vorab im Angebot aus."
+      ],
+      [
+        "Kostenlos",
+        "Kostenlose Designvorschau",
+        "Sehen Sie genau, wie Ihr Design aussehen wird, bevor Sie die Produktion freigeben."
+      ],
+      [
+        "DE",
+        "Deutschsprachiger Service",
+        "Besprechen Sie Spezifikationen, Design und Bestelldetails direkt mit unserem Team – ohne Zwischenhändler."
+      ],
+      [
+        "QC",
+        "Vor dem Versand geprüft",
+        "Wir prüfen Ihre Bestellung vor dem Versand und berechnen die Versandkosten anhand Ihrer tatsächlichen Lieferadresse."
+      ]
+    ],
+    "whyEyebrow": "Warum Diya",
+    "whyH2": "Arbeiten Sie direkt mit dem Hersteller",
+    "whyP": "Vergleichen Sie uns mit Angeboten auf Online-Marktplätzen: Bei uns bestellen Sie ab 100 Stück, sehen die Preise direkt auf der Website und erhalten von unserem Team eine Antwort in Ihrer Sprache mit einer Designvorschau statt einer Preisliste als PDF."
+  },
+  "meta": {
+    "contactDesc": "Angebot ab Werk für Lanyards, Armbänder und Gurte anfragen. Produkt, Menge und Lieferadresse senden und Preis, Versandkosten und kostenlose Designvorschau erhalten.",
+    "contactTitle": "Kontakt und Angebotsanfrage",
+    "defaultTitle": "Diya Custom Straps – Individuelle Lanyards, Armbänder und Gurte im Großhandel",
+    "homeDesc": "Lanyards, Event-Armbänder, Koffergurte und Handy-Lanyards direkt ab Werk in Dongguan. Großhandel und OEM ab 100 Stück mit Staffelpreisen und Designvorschau.",
+    "productsDesc": "23 Produkte mit Großhandels-Staffelpreisen: Lanyards, Event-Armbänder, Koffer- und Kameragurte, Handy-Lanyards und mehr. Ab 100 Stück ab Werk.",
+    "productsTitle": "Produkte und Großhandelspreise"
+  },
+  "nav": {
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "lanyards": "Lanyards",
+    "luggage": "Koffergurte",
+    "menu": "Menü",
+    "products": "Produkte",
+    "quote": "Angebot anfragen",
+    "wristbands": "Armbänder"
+  },
+  "productsPage": {
+    "all": "Alle Produkte",
+    "h1": "Produkte und Großhandelspreise",
+    "intro": "Alle Preise gelten in USD pro Stück ab Werk bei der angegebenen Abnahmemenge. Die Versandkosten richten sich nach der Lieferadresse. Für Premium- oder breitere Ausführungen erstellen wir individuelle Angebote. Details finden Sie auf der jeweiligen Produktseite.",
+    "showing": "{n} von {total} Produkten werden angezeigt"
+  },
+  "units": {
+    "pair": "Paar",
+    "pc": "Stück",
+    "set": "Set"
+  },
+  "products": {
+    "custom-printed-lanyards": {
+      "name": "Individuell bedruckte Lanyards",
+      "short": "Schlüsselbänder aus Polyester mit vollfarbigem Thermotransferdruck oder Siebdruck, wahlweise mit Metallhaken, Sicherheitsverschluss und Steckschnalle.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Siebdruck"
+      ],
+      "options": [
+        "Breiten 15 / 20 / 25 mm (Bestätigung im Angebot)",
+        "Metallkarabiner / Drehkarabiner",
+        "Sicherheitsverschluss mit Zugöffnung",
+        "Abnehmbare Steckschnalle"
+      ]
+    },
+    "jacquard-woven-lanyards": {
+      "name": "Gewebte Jacquard-Lanyards",
+      "short": "Ihr Logo wird direkt ins Band eingewebt – eine langlebige, hochwertige Ausführung für Mitarbeiter- und Konferenzlanyards.",
+      "processes": [
+        "Jacquard-Webung"
+      ],
+      "options": [
+        "Standardbreiten 20 / 25 mm",
+        "Breite Ausführung mit 32 mm: Angebot nach Spezifikation",
+        "Schnabelhaken oder Karabinerhaken"
+      ],
+      "premiumNote": "Für die breite Jacquard-Ausführung mit 32 mm erhalten Sie ein Angebot nach Spezifikation."
+    },
+    "keychain-wrist-lanyards": {
+      "name": "Schlüsselanhänger mit Handschlaufe",
+      "short": "Kurze bedruckte Handschlaufen mit D-Ring-Karabiner oder Schlüsselring – ein bewährter Werbeartikel.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Siebdruck",
+        "Jacquard-Webung"
+      ],
+      "options": [
+        "Breite 20 / 25 mm",
+        "D-Ring-Karabiner / Karabinerhaken / Spaltschlüsselring"
+      ]
+    },
+    "clear-pvc-id-card-holders": {
+      "name": "Transparente PVC-Ausweishüllen",
+      "short": "Transparente Ausweishüllen aus PVC für gängige Ausweis- und Zutrittskarten, im Quer- oder Hochformat.",
+      "processes": [
+        "Lagerartikel",
+        "Optional mit Logoaufdruck (siehe bedruckte Ausführung)"
+      ],
+      "options": [
+        "Querformat / Hochformat",
+        "Für gängige Ausweiskarten (genaue Maße im Angebot)"
+      ]
+    },
+    "printed-pvc-id-card-holders": {
+      "name": "Bedruckte PVC-Ausweishüllen",
+      "short": "PVC-Ausweishüllen mit Ihrem Logo auf dem Rahmen – zusammen mit individuell gestalteten Lanyards ein komplettes Ausweisset.",
+      "processes": [
+        "Logodruck auf dem Rahmen"
+      ],
+      "options": [
+        "Querformat / Hochformat",
+        "Verfügbare Rahmenfarben werden im Angebot bestätigt"
+      ]
+    },
+    "pu-leather-id-card-holders": {
+      "name": "Ausweishüllen aus PU-Kunstleder",
+      "short": "Ausweishüllen aus PU-Kunstleder in Lagerfarben für einen repräsentativen Auftritt von Mitarbeitenden und Besuchern.",
+      "processes": [
+        "Lagerartikel"
+      ],
+      "options": [
+        "Verfügbare Lagerfarben werden im Angebot bestätigt",
+        "Optional mit Lanyard kombinierbar"
+      ],
+      "premiumNote": "Für Ausführungen aus Echtleder erhalten Sie ein Angebot nach Spezifikation."
+    },
+    "custom-pu-leather-id-holders": {
+      "name": "Individuelle Ausweishüllen aus PU-Kunstleder",
+      "short": "Ausweishüllen aus PU-Kunstleder mit Ihrem Logo als Aufdruck oder Tiefprägung – für Firmengeschenke, Hotels und hochwertige Veranstaltungen.",
+      "processes": [
+        "UV- / Digitaldruck",
+        "Tiefprägung (Bestätigung im Angebot)"
+      ],
+      "options": [
+        "Farbe und Anordnung der Kartenfächer werden im Angebot bestätigt"
+      ],
+      "premiumNote": "Für Ausführungen aus Echtleder erhalten Sie ein Angebot nach Spezifikation."
+    },
+    "elastic-event-wristbands": {
+      "name": "Elastische Eventarmbänder",
+      "short": "Elastische Stoffarmbänder mit aufgedrucktem oder eingewebtem Branding und sicherem Schiebeverschluss – für Festivals, Veranstaltungsorte und VIP-Zutritt.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Jacquard-Webung",
+        "Gewebtes Etikett"
+      ],
+      "options": [
+        "Breiten 13 / 15 / 20 / 25 mm",
+        "Elastische Einheitsgröße",
+        "Schiebeperlenverschluss"
+      ]
+    },
+    "rfid-nfc-wristbands": {
+      "name": "RFID / NFC-Armbänder",
+      "short": "Elastische oder gewebte Armbänder mit integriertem RFID/NFC-Chip für Zutrittskontrolle, bargeldloses Bezahlen und Check-in.",
+      "processes": [
+        "Sublimationsdruck",
+        "Jacquardwebung",
+        "Chip-Einkapselung"
+      ],
+      "options": [
+        "Chiptyp wird im Angebot bestätigt (z. B. NTAG / MIFARE-Klasse)",
+        "Aufgedruckte Nummerierung oder QR-Code auf Anfrage"
+      ],
+      "premiumNote": "Für Premium-Chips erhalten Sie ein Angebot nach Spezifikation. Teilen Sie uns mit, welches System Sie einsetzen und welchen Chip Sie benötigen."
+    },
+    "disposable-woven-wristbands": {
+      "name": "Gewebte Einwegarmbänder",
+      "short": "Preisgünstige Einwegarmbänder mit Webetikett für Tagesveranstaltungen, Schwimmbäder, Parks und Werbeaktionen.",
+      "processes": [
+        "Gewebtes Etikett",
+        "Thermotransferdruck"
+      ],
+      "options": [
+        "Klebe- oder Perlenverschluss wird im Angebot bestätigt"
+      ]
+    },
+    "printed-luggage-straps": {
+      "name": "Bedruckte Koffergurte",
+      "short": "Breite bedruckte Gurte, mit denen sich Gepäck sofort erkennen lässt – für Reisemarken, Fluggesellschaften und Werbesets.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Siebdruck"
+      ],
+      "options": [
+        "Standardbreite 50 mm (Bestätigung im Angebot)",
+        "Schnellverschluss"
+      ]
+    },
+    "tsa-lock-luggage-straps": {
+      "name": "Koffergurte mit TSA-Zahlenschloss",
+      "short": "Individuell bedruckte Koffergurte mit TSA-anerkanntem Zahlenschloss – Sicherheit und Markenauftritt in einem Gurt.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren"
+      ],
+      "options": [
+        "Breite 50 mm, Länge wird im Angebot bestätigt",
+        "TSA-Zahlenschloss",
+        "Längenverstellbar"
+      ]
+    },
+    "tsa-cross-luggage-straps": {
+      "name": "Kofferkreuzgurte mit TSA-Schloss",
+      "short": "Über Kreuz geführte Doppelgurte mit TSA-Schloss für maximalen Halt an großen Koffern.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren"
+      ],
+      "options": [
+        "Kreuzführung (X)",
+        "TSA-Zahlenschloss"
+      ]
+    },
+    "combination-lock-luggage-straps": {
+      "name": "Koffergurte mit Zahlenschloss",
+      "short": "Bedruckte Koffergurte mit einer Schnalle mit gängigem 3-stelligem Zahlenschloss.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren"
+      ],
+      "options": [
+        "3-stelliges Zahlenschloss",
+        "Breite und Länge werden im Angebot bestätigt"
+      ]
+    },
+    "crossbody-phone-lanyards": {
+      "name": "Crossbody-Handyketten",
+      "short": "Verstellbare Handygurte zum diagonalen Umhängen, mit Einlegeadapter – für freie Hände im Einzelhandel, bei Events und auf Reisen.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Siebdruck"
+      ],
+      "options": [
+        "Längenverstellbar",
+        "Einlegeadapter fürs Handy inklusive",
+        "Beschläge aus Metall oder Kunststoff"
+      ],
+      "premiumNote": "Für breite gewebte Schultergurte und Sets mit Tasche erhalten Sie ein Angebot nach Spezifikation."
+    },
+    "flat-phone-straps": {
+      "name": "Flache Handybänder",
+      "short": "Schlichte, flache Handybänder aus Gurtband mit Markenaufdruck und Einlegeadapter.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Siebdruck"
+      ],
+      "options": [
+        "Einfache oder doppelte Längenverstellung wird im Angebot bestätigt"
+      ]
+    },
+    "adjustable-phone-straps": {
+      "name": "Verstellbare Handybänder",
+      "short": "Längenverstellbare Handybänder, die sich um den Hals oder diagonal über der Schulter tragen lassen.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Jacquard-Webung"
+      ],
+      "options": [
+        "Schieber zur Längenverstellung",
+        "Abnehmbare Steckschnallen zur Auswahl"
+      ],
+      "premiumNote": "Für breite gewebte Schultergurte erhalten Sie ein Angebot nach Spezifikation."
+    },
+    "custom-camera-straps": {
+      "name": "Individuelle Kameragurte",
+      "short": "Bedruckte oder gewebte Kameragurte zum Umhängen mit Schnellverschlüssen – für Kameramarken, Fotostudios und den Einzelhandel.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Jacquard-Webung"
+      ],
+      "options": [
+        "Breite und Polsterung werden im Angebot bestätigt",
+        "Schnellverschlüsse"
+      ]
+    },
+    "custom-dog-collars": {
+      "name": "Individuelle Hundehalsbänder",
+      "short": "Bedruckte Hundehalsbänder aus Polyester mit Ihrem Muster oder Logo, in den Größen XS–L.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren"
+      ],
+      "options": [
+        "Größen XS / S / M / L",
+        "Seitlich zu öffnende Steckschnalle und D-Ring"
+      ]
+    },
+    "dog-collar-leash-sets": {
+      "name": "Sets aus Hundehalsband und Leine",
+      "short": "Aufeinander abgestimmte, bedruckte Sets aus Halsband und Leine für Heimtiermarken und Einzelhandelssortimente.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Jacquard-Webung"
+      ],
+      "options": [
+        "Einheitlicher Aufdruck auf Halsband und Leine",
+        "Hundegeschirr-Sets: Angebot nach Spezifikation"
+      ],
+      "premiumNote": "Für Hundegeschirr-Sets erhalten Sie ein Angebot nach Spezifikation."
+    },
+    "custom-printed-shoelaces": {
+      "name": "Individuell bedruckte Schnürsenkel",
+      "short": "Flache Schnürsenkel mit aufgedruckten Logos, Farbverläufen oder Mustern – für Marken, Teams und Werbeaktionen.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Digitaldruck"
+      ],
+      "options": [
+        "Längen werden im Angebot bestätigt",
+        "Senkelenden aus Metall oder Kunststoff"
+      ]
+    },
+    "custom-ribbons": {
+      "name": "Individuell bedruckte Schmuck- und Auszeichnungsbänder",
+      "short": "Bedruckte Zierbänder und Auszeichnungsbänder mit Haken – für Feiern, Verpackungen und Werbeaktionen.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Siebdruck"
+      ],
+      "options": [
+        "Breite und Länge werden im Angebot bestätigt",
+        "Befestigung mit Haken oder Clip"
+      ]
+    },
+    "webbing-belts": {
+      "name": "Individuelle Stoffgürtel aus Gurtband",
+      "short": "Individuelle Gürtel aus Gurtband mit aufgedrucktem oder eingewebtem Branding und verschiedenen Metallschnallen zur Auswahl.",
+      "processes": [
+        "Sublimationsdruck im Thermotransferverfahren",
+        "Jacquard-Webung"
+      ],
+      "options": [
+        "Verfügbare Schnallenvarianten werden im Angebot bestätigt"
+      ]
+    },
+    "abs-id-holder-badge-reel-sets": {
+      "name": "Sets aus ABS-ID-Ausweishalter und Ausweisjojo",
+      "options": [
+        "ABS-Halter ca. 68 × 110 mm",
+        "Ausweisjojo mit Clip im Lieferumfang",
+        "Setumfang wird im Angebot bestätigt"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "Starrer ABS-Kartenhalter im Hochformat mit Ausweisjojo und Clip – ein komplettes Set zur direkten Ausgabe an Mitarbeitende."
+    },
+    "abs-slide-id-card-holders": {
+      "name": "ABS-ID-Kartenhalter mit Schiebedeckel",
+      "options": [
+        "Starres ABS, ca. 110 × 69 mm",
+        "Mit Schiebedeckel",
+        "Für Standard-ID-Karten (genaue Innenmaße werden im Angebot bestätigt)"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "Starre ID-Kartenhalter aus ABS mit Schiebedeckel für schnellen Zugriff auf die Karte – widerstandsfähiger als PVC-Hüllen im täglichen Einsatz mit Zutrittskarten."
+    },
+    "aluminum-luggage-tags": {
+      "name": "Gepäckanhänger aus eloxiertem Aluminium",
+      "options": [
+        "Eloxiertes Aluminium, mehrere Farben",
+        "Stahldrahtschlaufe",
+        "Gravurfläche wird im Angebot bestätigt"
+      ],
+      "processes": [
+        "Lasergravur (wird im Angebot bestätigt)",
+        "Lagerartikel"
+      ],
+      "short": "Farbig eloxierte Aluminium-Gepäckanhänger mit unbeschrifteter Gravurfläche und Stahldrahtschlaufe – hochwertige Reisepräsente, auch für Programme von Fluggesellschaften."
+    },
+    "black-abs-id-card-holders": {
+      "name": "Schwarze ABS-ID-Kartenhalter",
+      "options": [
+        "Schwarzes ABS, beidseitige Kartenfächer",
+        "Hochformat",
+        "Kartenkapazität wird im Angebot bestätigt"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "Starre, mattschwarze ABS-Halter mit beidseitigen Fächern für Zutrittskarte und ID-Ausweis – schlicht und professionell, mit einer Oberfläche, auf der Gebrauchsspuren weniger auffallen."
+    },
+    "breakaway-safety-lanyards": {
+      "name": "Schlüsselbänder mit Sicherheitsverschluss",
+      "options": [
+        "Breite 20 mm, Länge 860 + 100 mm",
+        "Sicherheitsverschluss und abnehmbarer Steckverschluss",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "processes": [
+        "Siebdruck",
+        "Sublimationsdruck per Wärmetransfer"
+      ],
+      "short": "Polyester-Schlüsselbänder für Mitarbeitende mit einem Sicherheitsverschluss, der sich bei Zug öffnet, und einem abnehmbaren Steckverschluss – für Arbeitsbereiche, in denen das Hängenbleiben ein Risiko darstellt."
+    },
+    "matte-badge-reels": {
+      "name": "Ausweisjojos mit matter Oberfläche",
+      "options": [
+        "Mattiertes ABS-Gehäuse",
+        "Ausziehbare Schnur, 65 cm",
+        "Gürtelclip und transparente Lasche"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "Ausweisjojos aus mattiertem ABS mit schlichter Vorderseite für den Logodruck – eine hochwertigere Alternative zu glänzenden Standardmodellen für Mitarbeitende."
+    },
+    "pu-leather-luggage-tags": {
+      "name": "Gepäckanhänger aus PU-Kunstleder",
+      "options": [
+        "PU-Kunstleder mit Sichtfenster auf der Vorderseite",
+        "Befestigungsschlaufe im Lieferumfang",
+        "Lagerfarben werden im Angebot bestätigt"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "Gepäckanhänger aus PU-Kunstleder mit transparentem Sichtfenster für die ID-Karte und Befestigungsschlaufe – in klassischen Farben, passend zu unseren individuell gestaltbaren Koffergurten."
+    },
+    "recycled-polyester-lanyards": {
+      "name": "Polyester-Schlüsselbänder in Recycling-Optik",
+      "options": [
+        "Breite 20 mm, Länge 900 mm",
+        "Einfarbig in gedeckten Farbtönen",
+        "Materialzusammensetzung wird im Angebot bestätigt"
+      ],
+      "processes": [
+        "Sublimationsdruck per Wärmetransfer",
+        "Siebdruck"
+      ],
+      "short": "Einfarbige Polyester-Schlüsselbänder für Konferenzen in gedeckten Farben, mit drehbarem Metallhaken und matter Recycling-Optik. Die Materialnachweise werden im Angebot bestätigt."
+    },
+    "retractable-badge-reels": {
+      "name": "Ausweisjojos mit Einzug",
+      "options": [
+        "Rundes ABS-Gehäuse, 32 mm",
+        "Ausziehbare Schnur, 60–70 cm",
+        "Mehrere Farben ab Lager"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "Runde ABS-Ausweisjojos mit Gürtelclip und transparenter Lasche – für die tägliche Befestigung von ID-Karten am Schlüsselband oder Gürtel."
+    },
+    "steel-cord-badge-reels": {
+      "name": "Robuste Ausweisjojos mit Stahlseil",
+      "options": [
+        "Stahlseil, Auszugslänge 65 cm",
+        "Oben angebrachter Karabinerhaken",
+        "ABS-Gehäuse"
+      ],
+      "processes": [
+        "Lagerartikel",
+        "Logodruck wird im Angebot bestätigt"
+      ],
+      "short": "ABS-Ausweisjojos mit Stahlseil und Karabinerhaken für Lager, Inspektionen und Arbeiten im Freien, bei denen Nylonschnüre schnell verschleißen."
+    }
   }
- },
- "contact": {
-  "h1": "Angebot direkt beim Hersteller anfragen",
-  "intro": "Nennen Sie uns Produkt, Stückzahl und Lieferadresse. Sie erhalten einen Gesamtpreis inklusive Versand und eine kostenlose Designvorschau. Bei Standarddesigns fallen keine Einrichtungskosten an."
- },
- "detail": {
-  "artwork": "Design",
-  "artworkVal": "Kostenlose Designvorschau vor Produktionsbeginn; keine Einrichtungskosten bei Standarddesigns",
-  "atPcs": "ab {moq} Stück",
-  "backCatalog": "Zurück zum Katalog",
-  "confirmedInQuote": "Wird im Angebot bestätigt",
-  "descFrom": "{name} im Großhandel ab {price}/{unit} bei Abnahme von mindestens {moq} Stück.",
-  "descQuote": "{name} – Preise direkt vom Hersteller.",
-  "exworksNote": "Preis ab Werk. Die Versandkosten richten sich nach der Lieferadresse. Geben Sie in Ihrer Anfrage Land, Ort und Postleitzahl an, damit wir Ihnen einen Gesamtpreis nennen können.",
-  "from": "Ab",
-  "minOrder": "Mindestbestellmenge",
-  "moreIn": "Weitere Produkte in {cat}",
-  "offerDesc": "Gestaffelte Großhandelspreise ab Werk: ab {price}/{unit} bei Abnahme von mindestens {moq} Stück. Die Versandkosten richten sich nach der Lieferadresse.",
-  "options": "Optionen",
-  "pcs": "Stück",
-  "priceOnRequest": "Preis auf Anfrage",
-  "processes": "Veredelungsverfahren",
-  "quantity": "Stückzahl",
-  "quoteThis": "Angebot für dieses Produkt anfragen",
-  "specs": "Spezifikationen",
-  "specsVal": "Genaue Maße, Material und Zubehör werden im Angebot bestätigt",
-  "unitPrice": "Stückpreis (ab Werk)",
-  "viewImage": "Bild {n} ansehen"
- },
- "footer": {
-  "about": "Lanyards, Event-Armbänder, Koffergurte und Handy-Lanyards nach Ihren Vorgaben, gefertigt in Dongguan, China. Großhandel und OEM ab 100 Stück.",
-  "allGuides": "Alle Ratgeber →",
-  "allProducts": "Alle Produkte und Preise",
-  "guides": "Einkaufsratgeber",
-  "howItWorks": "So läuft eine individuelle Bestellung ab",
-  "ordering": "Bestellung",
-  "pricesNote": "Preise in USD ab Werk. Die Versandkosten richten sich nach der Lieferadresse.",
-  "products": "Produkte",
-  "requestQuote": "Angebot direkt beim Hersteller anfragen"
- },
- "form": {
-  "city": "Ort",
-  "cityPh": "Ort der Lieferung",
-  "contact": "E-Mail oder WhatsApp",
-  "contactPh": "you@company.com oder +1 …",
-  "country": "Lieferland",
-  "countryPh": "z. B. Deutschland",
-  "errRequired": "Bitte füllen Sie die Pflichtfelder aus: Produkt, Stückzahl, Lieferland, Ihr Name und E-Mail oder WhatsApp.",
-  "fail": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es gleich noch einmal oder kontaktieren Sie uns direkt per E-Mail oder WhatsApp.",
-  "message": "Nachricht",
-  "messagePh": "Maße, Farben, Angaben zum Logo, Wunschtermin – alles, was uns bei der Angebotserstellung hilft. Wir berechnen den Versand anhand Ihrer Lieferadresse. Je vollständiger die Adresse, desto genauer der Gesamtpreis.",
-  "name": "Ihr Name",
-  "note": "Nennen Sie uns Produkt, Stückzahl und Lieferadresse. Sie erhalten einen Gesamtpreis inklusive Versand. Keine Einrichtungskosten bei Standarddesigns; kostenlose Designvorschau vor Produktionsbeginn.",
-  "other": "Sonstiges / noch nicht sicher",
-  "postal": "Postleitzahl",
-  "postalPh": "Postleitzahl",
-  "process": "Veredelungsverfahren",
-  "processAdvise": "Noch unsicher – bitte beraten Sie mich",
-  "processes": [
-   "Sublimationsdruck",
-   "Siebdruck",
-   "Jacquardwebung",
-   "Webetikett",
-   "RFID / NFC-Chip",
-   "Sonstiges"
-  ],
-  "product": "Produkt",
-  "quantity": "Menge (Stück)",
-  "quantityPh": "z. B. 500",
-  "selectProduct": "Produkt auswählen…",
-  "sending": "Wird gesendet…",
-  "submit": "Angebot direkt beim Hersteller anfragen",
-  "success": "Vielen Dank – Ihre Anfrage wurde gesendet. Sie erhalten von uns die Produktpreise und die Versandkosten für Ihre Lieferadresse."
- },
- "home": {
-  "allGuides": "Alle Einkaufsratgeber →",
-  "catalogEyebrow": "Katalog",
-  "catalogH2": "Beliebte Produkte und Einstiegspreise",
-  "catalogP": "Stückpreise in USD ab Werk. Die Versandkosten richten sich nach der Lieferadresse.",
-  "craftEyebrow": "Verarbeitung und Qualität",
-  "craftH2": "Vier Verfahren zur individuellen Gestaltung",
-  "craftP": "Sie sind sich nicht sicher, welches Verfahren zu Ihrem Motiv passt? Senden Sie uns Ihr Design. Zusammen mit der kostenlosen Designvorschau empfehlen wir Ihnen das passende Verfahren.",
-  "crafts": [
-   [
-    "Sublimationsdruck",
-    "Randloser Vollfarbdruck in Fotoqualität. Besonders geeignet für Farbverläufe, Muster und detailreiche Logos."
-   ],
-   [
-    "Siebdruck",
-    "Konturenscharfe ein- oder mehrfarbige Logos im klassischen Werbeartikel-Look."
-   ],
-   [
-    "Jacquardwebung",
-    "Ihr Logo wird direkt in das Band eingewebt – die langlebigste und hochwertigste Variante."
-   ],
-   [
-    "Webetiketten und Chips",
-    "Armbänder mit Webetikett in Ihrem Design, auf Wunsch mit RFID/NFC-Chips für Zutrittskontrolle und bargeldlose Zahlung."
-   ]
-  ],
-  "ctaMockup": "Kostenlose Designvorschau anfragen",
-  "ctaQuote": "Angebot direkt beim Hersteller anfragen",
-  "eyebrow": "Großhandel und OEM · Dongguan, China",
-  "faqEyebrow": "FAQ",
-  "faqH2": "Häufige Fragen von Einkäufern",
-  "faqs": [
-   [
-    "Wie hoch ist die Mindestbestellmenge?",
-    "Die meisten Produkte sind ab 100 Stück erhältlich, elastische Event-Armbänder ab 300. Wenn Sie mehrere Designs benötigen, klären wir gerne, wie die Mindestmenge für Ihre Bestellung gilt."
-   ],
-   [
-    "Fallen Einrichtungskosten an?",
-    "Bei Standarddesigns fallen keine Einrichtungskosten an. Bei Sonderdesigns weisen wir etwaige Einrichtungskosten im Angebot aus, bevor Sie bestellen."
-   ],
-   [
-    "Kann ich mein Design vor der Produktion sehen?",
-    "Ja. Vor Produktionsbeginn erhalten Sie eine kostenlose Designvorschau zur Freigabe. Die Konditionen für physische Muster bestätigen wir im Angebot."
-   ],
-   [
-    "Kann ich direkt bestellen, ohne Alibaba zu nutzen?",
-    "Ja. Fragen Sie unser Team direkt nach einem Großhandels- oder OEM-Angebot von unserem Werk in Dongguan. Sie erhalten dieselben Produkte, sprechen direkt mit uns und finden die Preise auf dieser Website."
-   ],
-   [
-    "Wie werden die Versandkosten berechnet?",
-    "Die Preise auf dieser Website gelten ab Werk. Geben Sie in Ihrer Anfrage die Lieferadresse mit Land, Ort und Postleitzahl an. Wir berechnen den Versand für diese Adresse und nennen Ihnen einen Gesamtpreis."
-   ],
-   [
-    "Welche Dateien benötigen Sie für mein Design?",
-    "Vektordateien (AI, EPS, PDF, SVG) liefern die schärfsten Ergebnisse. Hochauflösende PNG sind ebenfalls geeignet. Senden Sie uns, was Ihnen vorliegt – wir beraten Sie bei der Erstellung der Designvorschau."
-   ]
-  ],
-  "guidesEyebrow": "Einkaufsratgeber",
-  "guidesH2": "Was Sie vor der Bestellung wissen sollten",
-  "guidesP": "Materialien, Druckverfahren, Mindestbestellmengen und Werkspreise – für Großhandelseinkäufer, die Lieferanten vergleichen.",
-  "h1": "Individuelle Lanyards, Armbänder und Gurte – direkt aus unserem Werk in Dongguan",
-  "heroAlt": "Individuelle Lanyards, Event-Armbänder und ein TSA-Koffergurt",
-  "linesEyebrow": "Produktlinien",
-  "linesH2": "Vier Hauptproduktlinien, nach Ihren Vorgaben gefertigt",
-  "linesP": "Jedes Produkt wird mit Ihrem Logo, Ihren Farben und dem gewünschten Zubehör gefertigt. Die Staffelpreise stehen auf jeder Produktseite – Sie müssen keine Preisliste anfordern.",
-  "pcs": "Stück",
-  "point1a": "Keine Einrichtungskosten",
-  "point1b": "bei Standarddesigns",
-  "point2a": "Kostenlose Designvorschau",
-  "point2b": "vor Produktionsbeginn",
-  "point3": "Qualitätsprüfung vor dem Versand",
-  "pricingEyebrow": "Transparente Preise",
-  "pricingH2": "Veröffentlichte Staffelpreise ohne versteckte Gebühren",
-  "pricingP": "Zwei Beispiele aus dem Katalog. Auf jeder Produktseite stehen dieselben Mengenstaffeln: 100 / 500 / 1.000 Stück. Den endgültigen Preis bestätigen wir im Angebot auf Basis Ihres Designs und Ihrer Spezifikationen.",
-  "processEyebrow": "Bestellung",
-  "processH2": "So läuft eine individuelle Bestellung ab",
-  "qc": [
-   "Abgleich von Motivposition und Passgenauigkeit des Drucks mit der freigegebenen Designvorschau",
-   "Farbabgleich mit dem bestätigten Design",
-   "Funktionsprüfung von Karabinern, Schnallen, Sicherheitsverschlüssen und Schlössern",
-   "Prüfung der Nähte und Gurtbandkanten",
-   "Mengen- und Verpackungskontrolle vor dem Verschließen der Kartons",
-   "Stichproben zur Lesbarkeit der Chips bei RFID/NFC-Bestellungen"
-  ],
-  "qcH3": "Qualitätskontrollen vor dem Versand",
-  "quantity": "Stückzahl",
-  "quoteEyebrow": "Angebot anfragen",
-  "quoteH2": "Produkt, Stückzahl und Lieferadresse angeben – einen Gesamtpreis erhalten",
-  "quoteP": "Teilen Sie uns mit, was Sie benötigen und wohin wir liefern sollen. Sie erhalten die Produktpreise, eine kostenlose Designvorschau und die Versandkosten für Ihre Lieferadresse.",
-  "readGuide": "Ratgeber lesen →",
-  "seeAll": "Alle 23 Produkte ansehen →",
-  "shippingNote": "Der Versand ist nicht im Preis enthalten und wird anhand Ihrer Lieferadresse berechnet. Geben Sie in Ihrer Anfrage Land, Ort und Postleitzahl an, damit wir Ihnen einen Gesamtpreis nennen können.",
-  "steps": [
-   [
-    "Anforderungen mitteilen",
-    "Senden Sie uns Produkttyp, Stückzahl, Designvorlage und Lieferadresse."
-   ],
-   [
-    "Angebot prüfen",
-    "Prüfen und bestätigen Sie die Spezifikationen, Produktpreise und Versandkosten für Ihre Lieferadresse."
-   ],
-   [
-    "Designvorschau freigeben",
-    "Prüfen Sie die kostenlose Designvorschau und geben Sie das endgültige Design frei."
-   ],
-   [
-    "Produktion starten",
-    "Wir fertigen Ihre Bestellung nach den freigegebenen Spezifikationen."
-   ],
-   [
-    "Prüfen und versenden",
-    "Wir prüfen Ihre Bestellung vor dem Versand und senden Ihnen die Daten zur Sendungsverfolgung."
-   ]
-  ],
-  "sub": "Diya Custom Straps fertigt individuelle Lanyards, Event-Armbänder, Koffergurte und Handy-Lanyards für Großhandels- und OEM-Kunden. Bestellen Sie ab 100 Stück mit kostenloser Designvorschau und ohne Einrichtungskosten bei Standarddesigns.",
-  "unitPrice": "Stückpreis (ab Werk)",
-  "viewProducts": "Produkte und Preise ansehen →",
-  "why": [
-   [
-    "100 Stück",
-    "Mindestbestellmenge: 100 Stück",
-    "Starten Sie mit einer kleineren Bestellung für eine Veranstaltung, eine Produkteinführung oder ein neues Design, ohne gleich mehrere Tausend Stück abzunehmen."
-   ],
-   [
-    "$0",
-    "Keine Einrichtungskosten",
-    "Bei Standarddesigns fallen keine Einrichtungskosten an. Bei Sonderdesigns weisen wir etwaige Kosten vorab im Angebot aus."
-   ],
-   [
-    "Kostenlos",
-    "Kostenlose Designvorschau",
-    "Sehen Sie genau, wie Ihr Design aussehen wird, bevor Sie die Produktion freigeben."
-   ],
-   [
-    "DE",
-    "Deutschsprachiger Service",
-    "Besprechen Sie Spezifikationen, Design und Bestelldetails direkt mit unserem Team – ohne Zwischenhändler."
-   ],
-   [
-    "QC",
-    "Vor dem Versand geprüft",
-    "Wir prüfen Ihre Bestellung vor dem Versand und berechnen die Versandkosten anhand Ihrer tatsächlichen Lieferadresse."
-   ]
-  ],
-  "whyEyebrow": "Warum Diya",
-  "whyH2": "Arbeiten Sie direkt mit dem Hersteller",
-  "whyP": "Vergleichen Sie uns mit Angeboten auf Online-Marktplätzen: Bei uns bestellen Sie ab 100 Stück, sehen die Preise direkt auf der Website und erhalten von unserem Team eine Antwort in Ihrer Sprache mit einer Designvorschau statt einer Preisliste als PDF."
- },
- "meta": {
-  "contactDesc": "Angebot ab Werk für Lanyards, Armbänder und Gurte anfragen. Produkt, Menge und Lieferadresse senden und Preis, Versandkosten und kostenlose Designvorschau erhalten.",
-  "contactTitle": "Kontakt und Angebotsanfrage",
-  "defaultTitle": "Diya Custom Straps – Individuelle Lanyards, Armbänder und Gurte im Großhandel",
-  "homeDesc": "Lanyards, Event-Armbänder, Koffergurte und Handy-Lanyards direkt ab Werk in Dongguan. Großhandel und OEM ab 100 Stück mit Staffelpreisen und Designvorschau.",
-  "productsDesc": "23 Produkte mit Großhandels-Staffelpreisen: Lanyards, Event-Armbänder, Koffer- und Kameragurte, Handy-Lanyards und mehr. Ab 100 Stück ab Werk.",
-  "productsTitle": "Produkte und Großhandelspreise"
- },
- "nav": {
-  "blog": "Blog",
-  "contact": "Kontakt",
-  "lanyards": "Lanyards",
-  "luggage": "Koffergurte",
-  "menu": "Menü",
-  "products": "Produkte",
-  "quote": "Angebot anfragen",
-  "wristbands": "Armbänder"
- },
- "productsPage": {
-  "all": "Alle Produkte",
-  "h1": "Produkte und Großhandelspreise",
-  "intro": "Alle Preise gelten in USD pro Stück ab Werk bei der angegebenen Abnahmemenge. Die Versandkosten richten sich nach der Lieferadresse. Für Premium- oder breitere Ausführungen erstellen wir individuelle Angebote. Details finden Sie auf der jeweiligen Produktseite.",
-  "showing": "{n} von {total} Produkten werden angezeigt"
- },
- "units": {
-  "pair": "Paar",
-  "pc": "Stück",
-  "set": "Set"
- },
- "products": {
-  "custom-printed-lanyards": {
-   "name": "Individuell bedruckte Lanyards",
-   "short": "Schlüsselbänder aus Polyester mit vollfarbigem Thermotransferdruck oder Siebdruck, wahlweise mit Metallhaken, Sicherheitsverschluss und Steckschnalle.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Siebdruck"
-   ],
-   "options": [
-    "Breiten 15 / 20 / 25 mm (Bestätigung im Angebot)",
-    "Metallkarabiner / Drehkarabiner",
-    "Sicherheitsverschluss mit Zugöffnung",
-    "Abnehmbare Steckschnalle"
-   ]
-  },
-  "jacquard-woven-lanyards": {
-   "name": "Gewebte Jacquard-Lanyards",
-   "short": "Ihr Logo wird direkt ins Band eingewebt – eine langlebige, hochwertige Ausführung für Mitarbeiter- und Konferenzlanyards.",
-   "processes": [
-    "Jacquard-Webung"
-   ],
-   "options": [
-    "Standardbreiten 20 / 25 mm",
-    "Breite Ausführung mit 32 mm: Angebot nach Spezifikation",
-    "Schnabelhaken oder Karabinerhaken"
-   ],
-   "premiumNote": "Für die breite Jacquard-Ausführung mit 32 mm erhalten Sie ein Angebot nach Spezifikation."
-  },
-  "keychain-wrist-lanyards": {
-   "name": "Schlüsselanhänger mit Handschlaufe",
-   "short": "Kurze bedruckte Handschlaufen mit D-Ring-Karabiner oder Schlüsselring – ein bewährter Werbeartikel.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Siebdruck",
-    "Jacquard-Webung"
-   ],
-   "options": [
-    "Breite 20 / 25 mm",
-    "D-Ring-Karabiner / Karabinerhaken / Spaltschlüsselring"
-   ]
-  },
-  "clear-pvc-id-card-holders": {
-   "name": "Transparente PVC-Ausweishüllen",
-   "short": "Transparente Ausweishüllen aus PVC für gängige Ausweis- und Zutrittskarten, im Quer- oder Hochformat.",
-   "processes": [
-    "Lagerartikel",
-    "Optional mit Logoaufdruck (siehe bedruckte Ausführung)"
-   ],
-   "options": [
-    "Querformat / Hochformat",
-    "Für gängige Ausweiskarten (genaue Maße im Angebot)"
-   ]
-  },
-  "printed-pvc-id-card-holders": {
-   "name": "Bedruckte PVC-Ausweishüllen",
-   "short": "PVC-Ausweishüllen mit Ihrem Logo auf dem Rahmen – zusammen mit individuell gestalteten Lanyards ein komplettes Ausweisset.",
-   "processes": [
-    "Logodruck auf dem Rahmen"
-   ],
-   "options": [
-    "Querformat / Hochformat",
-    "Verfügbare Rahmenfarben werden im Angebot bestätigt"
-   ]
-  },
-  "pu-leather-id-card-holders": {
-   "name": "Ausweishüllen aus PU-Kunstleder",
-   "short": "Ausweishüllen aus PU-Kunstleder in Lagerfarben für einen repräsentativen Auftritt von Mitarbeitenden und Besuchern.",
-   "processes": [
-    "Lagerartikel"
-   ],
-   "options": [
-    "Verfügbare Lagerfarben werden im Angebot bestätigt",
-    "Optional mit Lanyard kombinierbar"
-   ],
-   "premiumNote": "Für Ausführungen aus Echtleder erhalten Sie ein Angebot nach Spezifikation."
-  },
-  "custom-pu-leather-id-holders": {
-   "name": "Individuelle Ausweishüllen aus PU-Kunstleder",
-   "short": "Ausweishüllen aus PU-Kunstleder mit Ihrem Logo als Aufdruck oder Tiefprägung – für Firmengeschenke, Hotels und hochwertige Veranstaltungen.",
-   "processes": [
-    "UV- / Digitaldruck",
-    "Tiefprägung (Bestätigung im Angebot)"
-   ],
-   "options": [
-    "Farbe und Anordnung der Kartenfächer werden im Angebot bestätigt"
-   ],
-   "premiumNote": "Für Ausführungen aus Echtleder erhalten Sie ein Angebot nach Spezifikation."
-  },
-  "elastic-event-wristbands": {
-   "name": "Elastische Eventarmbänder",
-   "short": "Elastische Stoffarmbänder mit aufgedrucktem oder eingewebtem Branding und sicherem Schiebeverschluss – für Festivals, Veranstaltungsorte und VIP-Zutritt.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Jacquard-Webung",
-    "Gewebtes Etikett"
-   ],
-   "options": [
-    "Breiten 13 / 15 / 20 / 25 mm",
-    "Elastische Einheitsgröße",
-    "Schiebeperlenverschluss"
-   ]
-  },
-  "rfid-nfc-wristbands": {
-   "name": "RFID / NFC-Armbänder",
-   "short": "Elastische oder gewebte Armbänder mit integriertem RFID/NFC-Chip für Zutrittskontrolle, bargeldloses Bezahlen und Check-in.",
-   "processes": [
-    "Sublimationsdruck",
-    "Jacquardwebung",
-    "Chip-Einkapselung"
-   ],
-   "options": [
-    "Chiptyp wird im Angebot bestätigt (z. B. NTAG / MIFARE-Klasse)",
-    "Aufgedruckte Nummerierung oder QR-Code auf Anfrage"
-   ],
-   "premiumNote": "Für Premium-Chips erhalten Sie ein Angebot nach Spezifikation. Teilen Sie uns mit, welches System Sie einsetzen und welchen Chip Sie benötigen."
-  },
-  "disposable-woven-wristbands": {
-   "name": "Gewebte Einwegarmbänder",
-   "short": "Preisgünstige Einwegarmbänder mit Webetikett für Tagesveranstaltungen, Schwimmbäder, Parks und Werbeaktionen.",
-   "processes": [
-    "Gewebtes Etikett",
-    "Thermotransferdruck"
-   ],
-   "options": [
-    "Klebe- oder Perlenverschluss wird im Angebot bestätigt"
-   ]
-  },
-  "printed-luggage-straps": {
-   "name": "Bedruckte Koffergurte",
-   "short": "Breite bedruckte Gurte, mit denen sich Gepäck sofort erkennen lässt – für Reisemarken, Fluggesellschaften und Werbesets.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Siebdruck"
-   ],
-   "options": [
-    "Standardbreite 50 mm (Bestätigung im Angebot)",
-    "Schnellverschluss"
-   ]
-  },
-  "tsa-lock-luggage-straps": {
-   "name": "Koffergurte mit TSA-Zahlenschloss",
-   "short": "Individuell bedruckte Koffergurte mit TSA-anerkanntem Zahlenschloss – Sicherheit und Markenauftritt in einem Gurt.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren"
-   ],
-   "options": [
-    "Breite 50 mm, Länge wird im Angebot bestätigt",
-    "TSA-Zahlenschloss",
-    "Längenverstellbar"
-   ]
-  },
-  "tsa-cross-luggage-straps": {
-   "name": "Kofferkreuzgurte mit TSA-Schloss",
-   "short": "Über Kreuz geführte Doppelgurte mit TSA-Schloss für maximalen Halt an großen Koffern.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren"
-   ],
-   "options": [
-    "Kreuzführung (X)",
-    "TSA-Zahlenschloss"
-   ]
-  },
-  "combination-lock-luggage-straps": {
-   "name": "Koffergurte mit Zahlenschloss",
-   "short": "Bedruckte Koffergurte mit einer Schnalle mit gängigem 3-stelligem Zahlenschloss.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren"
-   ],
-   "options": [
-    "3-stelliges Zahlenschloss",
-    "Breite und Länge werden im Angebot bestätigt"
-   ]
-  },
-  "crossbody-phone-lanyards": {
-   "name": "Crossbody-Handyketten",
-   "short": "Verstellbare Handygurte zum diagonalen Umhängen, mit Einlegeadapter – für freie Hände im Einzelhandel, bei Events und auf Reisen.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Siebdruck"
-   ],
-   "options": [
-    "Längenverstellbar",
-    "Einlegeadapter fürs Handy inklusive",
-    "Beschläge aus Metall oder Kunststoff"
-   ],
-   "premiumNote": "Für breite gewebte Schultergurte und Sets mit Tasche erhalten Sie ein Angebot nach Spezifikation."
-  },
-  "flat-phone-straps": {
-   "name": "Flache Handybänder",
-   "short": "Schlichte, flache Handybänder aus Gurtband mit Markenaufdruck und Einlegeadapter.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Siebdruck"
-   ],
-   "options": [
-    "Einfache oder doppelte Längenverstellung wird im Angebot bestätigt"
-   ]
-  },
-  "adjustable-phone-straps": {
-   "name": "Verstellbare Handybänder",
-   "short": "Längenverstellbare Handybänder, die sich um den Hals oder diagonal über der Schulter tragen lassen.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Jacquard-Webung"
-   ],
-   "options": [
-    "Schieber zur Längenverstellung",
-    "Abnehmbare Steckschnallen zur Auswahl"
-   ],
-   "premiumNote": "Für breite gewebte Schultergurte erhalten Sie ein Angebot nach Spezifikation."
-  },
-  "custom-camera-straps": {
-   "name": "Individuelle Kameragurte",
-   "short": "Bedruckte oder gewebte Kameragurte zum Umhängen mit Schnellverschlüssen – für Kameramarken, Fotostudios und den Einzelhandel.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Jacquard-Webung"
-   ],
-   "options": [
-    "Breite und Polsterung werden im Angebot bestätigt",
-    "Schnellverschlüsse"
-   ]
-  },
-  "custom-dog-collars": {
-   "name": "Individuelle Hundehalsbänder",
-   "short": "Bedruckte Hundehalsbänder aus Polyester mit Ihrem Muster oder Logo, in den Größen XS–L.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren"
-   ],
-   "options": [
-    "Größen XS / S / M / L",
-    "Seitlich zu öffnende Steckschnalle und D-Ring"
-   ]
-  },
-  "dog-collar-leash-sets": {
-   "name": "Sets aus Hundehalsband und Leine",
-   "short": "Aufeinander abgestimmte, bedruckte Sets aus Halsband und Leine für Heimtiermarken und Einzelhandelssortimente.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Jacquard-Webung"
-   ],
-   "options": [
-    "Einheitlicher Aufdruck auf Halsband und Leine",
-    "Hundegeschirr-Sets: Angebot nach Spezifikation"
-   ],
-   "premiumNote": "Für Hundegeschirr-Sets erhalten Sie ein Angebot nach Spezifikation."
-  },
-  "custom-printed-shoelaces": {
-   "name": "Individuell bedruckte Schnürsenkel",
-   "short": "Flache Schnürsenkel mit aufgedruckten Logos, Farbverläufen oder Mustern – für Marken, Teams und Werbeaktionen.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Digitaldruck"
-   ],
-   "options": [
-    "Längen werden im Angebot bestätigt",
-    "Senkelenden aus Metall oder Kunststoff"
-   ]
-  },
-  "custom-ribbons": {
-   "name": "Individuell bedruckte Schmuck- und Auszeichnungsbänder",
-   "short": "Bedruckte Zierbänder und Auszeichnungsbänder mit Haken – für Feiern, Verpackungen und Werbeaktionen.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Siebdruck"
-   ],
-   "options": [
-    "Breite und Länge werden im Angebot bestätigt",
-    "Befestigung mit Haken oder Clip"
-   ]
-  },
-  "webbing-belts": {
-   "name": "Individuelle Stoffgürtel aus Gurtband",
-   "short": "Individuelle Gürtel aus Gurtband mit aufgedrucktem oder eingewebtem Branding und verschiedenen Metallschnallen zur Auswahl.",
-   "processes": [
-    "Sublimationsdruck im Thermotransferverfahren",
-    "Jacquard-Webung"
-   ],
-   "options": [
-    "Verfügbare Schnallenvarianten werden im Angebot bestätigt"
-   ]
-  }
- }
 }
